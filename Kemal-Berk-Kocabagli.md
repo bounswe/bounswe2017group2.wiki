@@ -1,5 +1,8 @@
 # Who am I?
 
+[https://drive.google.com/open?id=0BwxjlJsvjKMLMmZ2VkNiWmlDY2M](https://drive.google.com/open?id=0BwxjlJsvjKMLMmZ2VkNiWmlDY2M)
+
+
 Hi! You can find my name at the top of this page. I am a computer engineering senior at Bogazici University who exchanged at UC Santa Barbara. I aim to pursue graduate studies, possibly in California in the area of Machine Learning and Data Visualization. 
 
 I've been singing as a bass in a private choir called [Chromas](https://www.facebook.com/chromaschoir/?fref=ts) for more than 2 years, so hopefully I'll be able to handle teamwork well! 
