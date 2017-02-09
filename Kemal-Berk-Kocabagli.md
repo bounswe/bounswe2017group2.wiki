@@ -2,7 +2,7 @@
 <img 
 name="self-portrait"
 src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLRlZWTGdmWHpBa3c"
-height=500
+height=480
 align=left>
 
 Hi! You can find my name at the top of this page. I am a computer engineering senior at Bogazici University who exchanged at UC Santa Barbara. I aim to pursue graduate studies, possibly in California in the area of Machine Learning and Data Visualization. 
