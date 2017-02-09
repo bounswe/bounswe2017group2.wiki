@@ -23,4 +23,7 @@ Some of the resources support all of the methods above while some of them suppor
 ##Quota Usage
 As a note, I'd like to say that this part was really interesting for me. I've seen that most API's have limits like 40 requests per minute, meaning you can't send more than 40 requests in a minute. However, YouTube has a different way of setting a limit.
 
-Every developer has a default quota of 1 million units per day. All API requests, including invalid requests, incur at least a one-point quota cost.
+Every developer has a default quota of 1 million units per day. All API requests, including invalid requests, has at least a one-point quota cost. Google calculates the quota usage by assigning a cost to each request. I'm not going to write all of the calculations, but to sum up, here are some of the things you can do with that 1.000.000 units:
+* 200,000 read operations that each retrieve two resource parts.
+* 10,000 write operations and 90,000 additional read operations that each retrieve two resource parts.
+* 400 video uploads, 1500 write operations, and 50,000 read operations that each retrieve two resource parts.
