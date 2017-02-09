@@ -12,7 +12,7 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 
 ## Research on APIs
 * [Kemal Berk Kocabagli - Facebook API](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli---Facebook-API)
-* [Elif Güler - YouTube API]()
+* [Elif Güler - YouTube API](https://github.com/bounswe/bounswe2017group2/wiki/YouTube-API)
 
 ## Meeting Notes
 [Meeting \# 1]() - 09 Feb 2017, 16:00-17:30
