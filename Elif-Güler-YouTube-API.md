@@ -115,3 +115,5 @@ API response:
  ]
 }
 ```
+
+I've learned all about the Youtube API from [here](https://developers.google.com/youtube/v3/getting-started) and if you are curious, you can check it out too!
