@@ -1,7 +1,7 @@
 # Who am I?
 <img 
 name="self-portrait"
-src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLd0FTa2Nwb296NE0"
+src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLRlZWTGdmWHpBa3c"
 height=500
 align='left'>
 
