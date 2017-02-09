@@ -1,0 +1,26 @@
+#What I've Learned
+* Like most of the API's, YouTube's API also requires an API Key for you to submit API requests.
+* You also have to create a project in the [Google Developers Console](https://console.developers.google.com/apis/library) and obtain authorization credentials to submit API requests.
+* You also have to know about JSON (JavaScript Object Notation) so that you can extract the information you need from the API response.
+
+##Resources
+"A resource is an individual data entity with a unique identifier." This is the description of a resource according to [YouTube's API](https://developers.google.com/youtube/v3/getting-started). There are several resources that you can interact with using the API. Here are some examples:
+* **channel:** Contains information about a single YouTube channel.
+* **subscription:** Contains information about a YouTube user subscription. A subscription notifies a user when new videos are added to a channel or when another user takes one of several actions on YouTube, such as uploading a video, rating a video, or commenting on a video.
+* **video:** Represents a single YouTube video.
+* **playlist:** Represents a single YouTube playlist. A playlist is a collection of videos that can be viewed sequentially and shared with other users.
+* **playlistItem:** Identifies a resource, such as a video, that is part of a playlist. The playlistItem resource also contains details that explain how the included resource is used in the playlist.
+
+##Supported Operations
+There are operations you can perform on resources to retrieve information about that resource or edit it. Some of the methods supported by the API are:
+* **list:** Retrieves (GET) a list of zero or more resources.
+* **insert:** Creates (POST) a new resource.
+* **update:** Modifies (PUT) an existing resource to reflect data in your request.
+* **delete:** Removes (DELETE) a specific resource.
+
+Some of the resources support all of the methods above while some of them support none.
+
+##Quota Usage
+As a note, I'd like to say that this part was really interesting for me. I've seen that most API's have limits like 40 requests per minute, meaning you can't send more than 40 requests in a minute. However, YouTube has a different way of setting a limit.
+
+Every developer has a default quota of 1 million units per day. All API requests, including invalid requests, incur at least a one-point quota cost.
