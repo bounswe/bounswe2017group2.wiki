@@ -5,7 +5,7 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 # Bogazici University SWE 2017 - Group 2
 
 ## Group Members
-[Kemal Berk Kocabagli]() (communicator)
+[Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli) (communicator)
 
 
 
