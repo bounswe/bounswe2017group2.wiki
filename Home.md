@@ -4,11 +4,14 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 
 # Bogazici University SWE 2017 - Group 2
 
-## Group members
+## Group Members
 [Kemal Berk Kocabagli]() (communicator)
 
 
 
-## Research on API
+## Research on APIs
 [Kemal Berk Kocabagli - Facebook API]()
+
+## Meeting Notes
+[Meeting \# 1]() - 09 Feb 2017
 
