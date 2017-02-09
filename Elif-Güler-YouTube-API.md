@@ -27,3 +27,12 @@ Every developer has a default quota of 1 million units per day. All API requests
 * 200,000 read operations that each retrieve two resource parts.
 * 10,000 write operations and 90,000 additional read operations that each retrieve two resource parts.
 * 400 video uploads, 1500 write operations, and 50,000 read operations that each retrieve two resource parts.
+
+##The Two Request Parameters: Part & Field
+
+"The API supports two request parameters that enable you to identify the resource properties that should be included in API responses."
+
+###The Part Parameter
+The part parameter is where you tell the API which parts of info of the resource you want to be returned to you. They are the JSON Objects returned. You could just say "Why should I specify a part? I could just get all the info about a resource." Well, keep in mind that every part you retrieve has quota costs! Some of the part parameters of a _video_ resource are: snippets, contentDetails, statistics, ...
+
+###The Field Parameter
