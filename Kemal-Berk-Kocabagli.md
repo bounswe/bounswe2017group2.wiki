@@ -10,6 +10,6 @@ In the future, I want to ultimately launch my own company and make a positive re
 
 # Contact
 
-LinkedIn page [here]. (https://www.linkedin.com/in/kemal-berk-kocabagli-575783101/)
+LinkedIn page [here](https://www.linkedin.com/in/kemal-berk-kocabagli-575783101/).
 
 Email: kberkkocabagli@gmail.com
