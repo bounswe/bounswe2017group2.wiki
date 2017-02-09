@@ -33,6 +33,6 @@ Every developer has a default quota of 1 million units per day. All API requests
 "The API supports two request parameters that enable you to identify the resource properties that should be included in API responses."
 
 ###The Part Parameter
-The part parameter is where you tell the API which parts of info of the resource you want to be returned to you. They are the JSON Objects returned. You could just say "Why should I specify a part? I could just get all the info about a resource." Well, keep in mind that every part you retrieve has quota costs! Some of the part parameters of a _video_ resource are: snippets, contentDetails, statistics, ...
+The part parameter is where you tell the API which parts of info of the resource you want to be returned to you. They are the JSON Objects returned. You could just say "Why should I specify a part? I could just get all the info about a resource." Well, keep in mind that every part you retrieve has quota costs! Some of the part parameters of a 'video' resource are: snippets, contentDetails, statistics, etc.
 
 ###The Field Parameter
