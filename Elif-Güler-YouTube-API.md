@@ -33,6 +33,85 @@ Every developer has a default quota of 1 million units per day. All API requests
 "The API supports two request parameters that enable you to identify the resource properties that should be included in API responses."
 
 ###The Part Parameter
-The part parameter is where you tell the API which parts of info of the resource you want to be returned to you. They are the JSON Objects returned. You could just say "Why should I specify a part? I could just get all the info about a resource." Well, keep in mind that every part you retrieve has quota costs! Some of the part parameters of a 'video' resource are: snippets, contentDetails, statistics, etc.
+The part parameter is where you tell the API which parts of info of the resource you want to be returned to you. They are the JSON Objects returned. You could just say "Why should I specify a part? I could just get all the info about a resource." Well, keep in mind that every part you retrieve has quota costs! Some of the part parameters of a video resource are: snippets, contentDetails, statistics, etc.
 
 ###The Field Parameter
+The field parameter acts the same way as a part parameter, except that it can also filter nested properties. 
+
+##An Example
+Below, you can find two example API requests for a video resource and the responses you get:
+
+This first one is the request we make using only part parameters `snippet` and `statistics`:
+
+```
+URL: https://www.googleapis.com/youtube/v3/videos?id=7lCDEYXw3mM&key=YOUR_API_KEY
+     &part=snippet,statistics
+
+API response:
+
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "\"UCBpFjp2h75_b92t44sqraUcyu0/sDAlsG9NGKfr6v5AlPZKSEZdtqA\"",
+ "videos": [
+  {
+   "id": "7lCDEYXw3mM",
+   "kind": "youtube#video",
+   "etag": "\"UCBpFjp2h75_b92t44sqraUcyu0/iYynQR8AtacsFUwWmrVaw4Smb_Q\"",
+   "snippet": {
+    "publishedAt": "2012-06-20T22:45:24.000Z",
+    "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+    "title": "Google I/O 101: Q&A On Using Google APIs",
+    "description": "Antonio Fuentes speaks to us and takes questions on working with Google APIs and OAuth 2.0.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7lCDEYXw3mM/default.jpg"
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7lCDEYXw3mM/mqdefault.jpg"
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7lCDEYXw3mM/hqdefault.jpg"
+     }
+    },
+    "categoryId": "28"
+   },
+   "statistics": {
+    "viewCount": "3057",
+    "likeCount": "25",
+    "dislikeCount": "0",
+    "favoriteCount": "17",
+    "commentCount": "12"
+   }
+  }
+ ]
+}
+```
+
+In the second example, we can see that by adding `id,snippet(channelId,title,categoryId),statistics` as field parameters, we only got the info we wanted:
+
+```
+URL: https://www.googleapis.com/youtube/v3/videos?id=7lCDEYXw3mM&key=YOUR_API_KEY
+     &fields=items(id,snippet(channelId,title,categoryId),statistics)&part=snippet,statistics
+
+API response:
+
+{
+ "videos": [
+  {
+   "id": "7lCDEYXw3mM",
+   "snippet": {
+    "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+    "title": "Google I/O 101: Q&A On Using Google APIs",
+    "categoryId": "28"
+   },
+   "statistics": {
+    "viewCount": "3057",
+    "likeCount": "25",
+    "dislikeCount": "0",
+    "favoriteCount": "17",
+    "commentCount": "12"
+   }
+  }
+ ]
+}
+```
