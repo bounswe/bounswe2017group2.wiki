@@ -14,3 +14,4 @@ _"Everything will be okay in the end. If it's not okay, then it's not the end."_
 * [Facebook](https://www.facebook.com/elifguler1996)
 * [Linkedin](https://www.linkedin.com/in/elifguler96)
 * [GitHub](https://github.com/elifguler96)
+* Email: elgu96@gmail.com
