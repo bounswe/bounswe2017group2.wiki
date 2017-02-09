@@ -13,5 +13,5 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 [Kemal Berk Kocabagli - Facebook API]()
 
 ## Meeting Notes
-[Meeting \# 1]() - 09 Feb 2017
+[Meeting \# 1]() - 09 Feb 2017, 16:00-17:30
 
