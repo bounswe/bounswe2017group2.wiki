@@ -1,6 +1,6 @@
 #What I've Learned
 * Like most of the API's, YouTube's API also requires an API Key for you to submit API requests.
-* You also have to create a project in the [Google Developers Console](https://console.developers.google.com/apis/library) and obtain authorization credentials to submit API requests.
+* You have to create a project in the [Google Developers Console](https://console.developers.google.com/apis/library) and obtain authorization credentials to submit API requests.
 * You also have to know about JSON (JavaScript Object Notation) so that you can extract the information you need from the API response.
 
 ##Resources
