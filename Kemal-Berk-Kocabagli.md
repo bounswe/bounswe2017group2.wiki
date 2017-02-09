@@ -1,12 +1,9 @@
 # Who am I?
-<html>
-img {
-    float: left;
-    border: 1px dotted black;
-    margin: 0px 0px 15px 20px;
-}
-</html>
-<img src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLMmZ2VkNiWmlDY2M" height=500>
+<img 
+name="self-portrait"
+src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLMmZ2VkNiWmlDY2M"
+height=500
+align='left'>
 
 Hi! You can find my name at the top of this page. I am a computer engineering senior at Bogazici University who exchanged at UC Santa Barbara. I aim to pursue graduate studies, possibly in California in the area of Machine Learning and Data Visualization. 
 
@@ -18,6 +15,8 @@ In the future, I want to ultimately launch my own company and make a positive re
 
 # Contact
 
-LinkedIn page [here](https://www.linkedin.com/in/kemal-berk-kocabagli-575783101/).
+LinkedIn [here](https://www.linkedin.com/in/kemal-berk-kocabagli-575783101/).
+
+GitHub [here](https://github.com/berk94).
 
 Email: kberkkocabagli@gmail.com
