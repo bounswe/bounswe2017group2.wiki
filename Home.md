@@ -7,7 +7,7 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 ## Group Members
 * [Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli) (communicator)
 * [Elif Güler](https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler)
-
+* [Bekir Burak Aslan](https://github.com/bounswe/bounswe2017group2/wiki/introduction)
 
 
 ## Research on APIs
