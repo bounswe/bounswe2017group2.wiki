@@ -43,7 +43,7 @@ Notice that every team member will work on all components, but to different exte
 | Who        | What           | (until) When  |
 | ------------- |:-------------:| -----------------:|
 | Everyone      | Create a personal wiki page | 14 Feb 2017 - 10:00|
-| Everyone     | Search about APIs and contribute to the group wiki page on API | 14 Feb 2017 - 10:00|
+| Everyone     | Search about APIs and contribute to the group wiki page | 14 Feb 2017 - 10:00|
 | Everyone     | Inform the rest of the team members about our progress | 14 Feb 2017 - 10:00|
 | Kemal Berk Kocabagli | Document meeting 1 |  14 Feb 2017 - 20:00 |
 | Kemal Berk Kocabagli | Create an issue for personal wiki pages |  10 Feb 2017 - 20:00 |
