@@ -1,1 +1,1 @@
-# Hello, I am a senior Computer Engineering student at Bogazici University. Currently I am working at Metus A.S. as a part time developer. I am working with C++ language and simply dealing with video and audio streams using Microsoft Visual C++.
+Hello, I am a senior Computer Engineering student at Bogazici University. Currently I am working at Metus A.S. as a part time developer. I am working with C++ language and simply dealing with video and audio streams using Microsoft Visual C++.
