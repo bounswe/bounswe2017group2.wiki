@@ -32,7 +32,7 @@ Time: 16:00-17:30
 Notice that every team member will work on *all* components, but to different extents.
 
 | Team member        | Front-end (Web)        | Back-end           | Android |
-| ------------- |:-------------:| -----------------:|-----------------:|
+| ------------- |:-------------:|:-----------------:|:-----------------:|
 | Kemal Berk Kocabagli      | 1 | 2 | 3 |
 | Elif Guler     | 2 | 3 | 1 |
 | Bekir Burak Aslan      |  |  |  |
