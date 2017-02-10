@@ -4,6 +4,8 @@ Prior to our meeting, we decided to use WhatsApp as our current communication pl
 # Details
 Location: BM Lounge, Bogazici University North Campus
 
+Date: 09 February 2017 
+
 Time: 16:00-17:30
 
 ## Attendees
@@ -22,14 +24,14 @@ Time: 16:00-17:30
 - We set the weekly meeting time as **Thursdays 5:00 pm**.
 - We brainstormed on possible software ideas and thought that there would be 3 components to it, regardless of the content: front-end (web), back-end and Android. Then, we formed a table of preferences, indicating which parts we want to work on more.
 
-## Task Distribution Table
+## *Tentative* Task Distribution Table
 1: I will work on the most
 
 3: I will work on the least
 
-Notice that every team member will work on all components, but to different extents.
+Notice that every team member will work on **all** components, but to different extents.
 
-| Team member        | Front-end (Web)        | Backend           | Android |
+| Team member        | Front-end (Web)        | Back-end           | Android |
 | ------------- |:-------------:| -----------------:|-----------------:|
 | Kemal Berk Kocabagli      | 1 | 2 | 3 |
 | Elif Guler     |  |  | 1 |
@@ -44,7 +46,7 @@ Notice that every team member will work on all components, but to different exte
 <img 
 name="meeting1_selfie"
 src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLR3RjUFZVWHJNV0E"
-height=480>
+height=320>
 
 # Action items
 | Who        | What           | (until) When  |
@@ -52,6 +54,7 @@ height=480>
 | Everyone      | Create a personal wiki page | 14 Feb 2017 - 10:00|
 | Everyone     | Search about APIs and contribute to the group wiki page | 14 Feb 2017 - 10:00|
 | Everyone     | Inform the rest of the team members about our progress | 14 Feb 2017 - 10:00|
+| Everyone     | *Get familiar with Github* | 14 Feb 2017 - 10:00|
 | Kemal Berk Kocabagli | Document meeting 1 |  14 Feb 2017 - 20:00 |
 | Kemal Berk Kocabagli | Create an issue for personal wiki pages |  10 Feb 2017 - 20:00 |
 | Kemal Berk Kocabagli | Create an issue for the API wiki page |  10 Feb 2017 - 20:00 |
