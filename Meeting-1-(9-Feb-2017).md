@@ -34,7 +34,7 @@ Notice that every team member will work on *all* components, but to different ex
 | Team member        | Front-end (Web)        | Back-end           | Android |
 | ------------- |:-------------:| -----------------:|-----------------:|
 | Kemal Berk Kocabagli      | 1 | 2 | 3 |
-| Elif Guler     |  |  | 1 |
+| Elif Guler     | 2 | 3 | 1 |
 | Bekir Burak Aslan      |  |  |  |
 | Haluk Alper Karaevli      |  |  |  |
 | Oguzhan Goller     |  |  |  |
