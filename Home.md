@@ -16,5 +16,5 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 * [Elif Güler - YouTube API](https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler-YouTube-API)
 
 ## Meeting Notes
-[Meeting \# 1]() - 09 Feb 2017, 16:00-17:30
+[Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017)) - 09 Feb 2017, 16:00-17:30
 
