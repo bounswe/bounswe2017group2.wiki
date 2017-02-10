@@ -20,11 +20,11 @@ Time: 16:00-17:30
 - We discussed Git and how we can get familiar with it (https://try.github.io/levels/1/challenges/1).
 - Kemal Berk Kocabagli collected the Github usernames and posted it on Piazza.
 - We set the weekly meeting time as **Thursdays 5:00 pm**.
-- We brainstormed about what our software might be and thought that there would be 3 components to it: front-end (web), back-end and Android. Then, we formed a table of preference about which parts we want to work on.
+- We brainstormed about what our software might be and thought that there would be 3 components to it: front-end (web), back-end and Android. Then, we formed a table of preferences about which parts we want to work on more.
 
 ## Task Distribution Table
-1: we will work on the most
-3: we will work on the least
+1: I will work on the most
+3: I will work on the least
 Notice that every team member will work on all components, but to different extents.
 
 | Team member        | Front-end (Web)        | Backend           | Android |
