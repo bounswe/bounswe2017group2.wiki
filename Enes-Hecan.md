@@ -1,7 +1,7 @@
 <img 
 name="self-portrait"
 src="https://cdn.pbrd.co/images/x4Jg1ttLi.jpg"
-width=128
+height=150
 align=left> 
 
 ##About me
