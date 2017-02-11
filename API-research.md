@@ -14,11 +14,131 @@ Here is a list of APIs grouped by their platforms:
 
 * OS APIs
 
+# YouTube API
+
+* Like most of the API's, YouTube's API also requires an API Key for you to submit API requests.
+* You have to create a project in the [Google Developers Console](https://console.developers.google.com/apis/library) and obtain authorization credentials to submit API requests.
+* You also have to know about JSON (JavaScript Object Notation) so that you can extract the information you need from the API response.
+
+##Resources
+"A resource is an individual data entity with a unique identifier." This is the description of a resource according to [YouTube's API](https://developers.google.com/youtube/v3/getting-started). There are several resources that you can interact with using the API. Here are some examples:
+* **channel:** Contains information about a single YouTube channel.
+* **subscription:** Contains information about a YouTube user subscription. A subscription notifies a user when new videos are added to a channel or when another user takes one of several actions on YouTube, such as uploading a video, rating a video, or commenting on a video.
+* **video:** Represents a single YouTube video.
+* **playlist:** Represents a single YouTube playlist. A playlist is a collection of videos that can be viewed sequentially and shared with other users.
+* **playlistItem:** Identifies a resource, such as a video, that is part of a playlist. The playlistItem resource also contains details that explain how the included resource is used in the playlist.
+
+##Supported Operations
+There are operations you can perform on resources to retrieve information about that resource or edit it. Some of the methods supported by the API are:
+* **list:** Retrieves (GET) a list of zero or more resources.
+* **insert:** Creates (POST) a new resource.
+* **update:** Modifies (PUT) an existing resource to reflect data in your request.
+* **delete:** Removes (DELETE) a specific resource.
+
+Some of the resources support all of the methods above while some of them support none.
+
+##Quota Usage
+As a note, I'd like to say that this part was really interesting for me. I've seen that most API's have limits like 40 requests per minute, meaning you can't send more than 40 requests in a minute. However, YouTube has a different way of setting a limit.
+
+Every developer has a default quota of 1 million units per day. All API requests, including invalid requests, has at least a one-point quota cost. Google calculates the quota usage by assigning a cost to each request. I'm not going to write all of the calculations, but to sum up, here are some of the things you can do with that 1.000.000 units:
+* 200,000 read operations that each retrieve two resource parts.
+* 10,000 write operations and 90,000 additional read operations that each retrieve two resource parts.
+* 400 video uploads, 1500 write operations, and 50,000 read operations that each retrieve two resource parts.
+
+##The Two Request Parameters: Part & Field
+
+"The API supports two request parameters that enable you to identify the resource properties that should be included in API responses."
+
+###The Part Parameter
+The part parameter is where you tell the API which parts of info of the resource you want to be returned to you. They are the JSON Objects returned. You could just say "Why should I specify a part? I could just get all the info about a resource." Well, keep in mind that every part you retrieve has quota costs! Some of the part parameters of a video resource are: snippets, contentDetails, statistics, etc.
+
+###The Field Parameter
+The field parameter acts the same way as a part parameter, except that it can also filter nested properties. 
+
+##An Example
+Below, you can find two example API requests for a video resource and the responses you get:
+
+This first one is the request we make using only part parameters `snippet` and `statistics`:
+
+```
+URL: https://www.googleapis.com/youtube/v3/videos?id=7lCDEYXw3mM&key=YOUR_API_KEY
+     &part=snippet,statistics
+
+API response:
+
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "\"UCBpFjp2h75_b92t44sqraUcyu0/sDAlsG9NGKfr6v5AlPZKSEZdtqA\"",
+ "videos": [
+  {
+   "id": "7lCDEYXw3mM",
+   "kind": "youtube#video",
+   "etag": "\"UCBpFjp2h75_b92t44sqraUcyu0/iYynQR8AtacsFUwWmrVaw4Smb_Q\"",
+   "snippet": {
+    "publishedAt": "2012-06-20T22:45:24.000Z",
+    "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+    "title": "Google I/O 101: Q&A On Using Google APIs",
+    "description": "Antonio Fuentes speaks to us and takes questions on working with Google APIs and OAuth 2.0.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7lCDEYXw3mM/default.jpg"
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7lCDEYXw3mM/mqdefault.jpg"
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7lCDEYXw3mM/hqdefault.jpg"
+     }
+    },
+    "categoryId": "28"
+   },
+   "statistics": {
+    "viewCount": "3057",
+    "likeCount": "25",
+    "dislikeCount": "0",
+    "favoriteCount": "17",
+    "commentCount": "12"
+   }
+  }
+ ]
+}
+```
+
+In the second example, we can see that by adding `id,snippet(channelId,title,categoryId),statistics` as field parameters, we only got the info we wanted:
+
+```
+URL: https://www.googleapis.com/youtube/v3/videos?id=7lCDEYXw3mM&key=YOUR_API_KEY
+     &fields=items(id,snippet(channelId,title,categoryId),statistics)&part=snippet,statistics
+
+API response:
+
+{
+ "videos": [
+  {
+   "id": "7lCDEYXw3mM",
+   "snippet": {
+    "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+    "title": "Google I/O 101: Q&A On Using Google APIs",
+    "categoryId": "28"
+   },
+   "statistics": {
+    "viewCount": "3057",
+    "likeCount": "25",
+    "dislikeCount": "0",
+    "favoriteCount": "17",
+    "commentCount": "12"
+   }
+  }
+ ]
+}
+```
+
 
 # Bibliography
 * http://www.webopedia.com/TERM/A/API.html
 * http://www.computersciencezone.org/50-most-useful-apis-for-developers/
 * https://developers.facebook.com/docs/graph-api/
 * https://developers.facebook.com/docs/marketing-apis/
+* https://developers.google.com/youtube/v3/getting-started
 
 
