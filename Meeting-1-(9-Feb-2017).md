@@ -20,7 +20,7 @@ Time: 16:00-17:30
 # What did we do?
 - We introduced ourselves to each other and talked about our coding background such as; the programming languages we are most comfortable with and the frameworks we've used or heard of.
 - We discussed Git and how we can get familiar with it (https://try.github.io/levels/1/challenges/1).
-- Kemal Berk Kocabagli collected the Github usernames and posted it on Piazza.
+- Kemal Berk Kocabagli collected the Github usernames and posted them on Piazza.
 - We set the weekly meeting time as **Thursdays 5:00 pm**.
 - We brainstormed on possible software ideas and thought that there would be 3 components to it, regardless of the content: front-end (web), back-end and Android. Then, we formed a table of preferences, indicating which parts we want to work on more.
 
