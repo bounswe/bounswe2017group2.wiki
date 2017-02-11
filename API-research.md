@@ -7,10 +7,10 @@ There are different types of APIs. For example, operating systems (OS) come with
 Here is a list of APIs grouped by their platforms:
 
 * Web APIs
-  - Google Maps API
-  - YouTube API
-  - Flickr API
-  - Amazon API
+  * Google Maps API
+  * YouTube API
+  * Flickr API
+  * Amazon API
 
 * OS APIs
 
