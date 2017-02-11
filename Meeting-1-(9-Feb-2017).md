@@ -35,7 +35,7 @@ Notice that every team member will work on *all* components, but to different ex
 | ------------- |:-------------:|:-----------------:|:-----------------:|
 | Kemal Berk Kocabagli      | 1 | 2 | 3 |
 | Elif Guler     | 2 | 3 | 1 |
-| Bekir Burak Aslan      |  |  |  |
+| Bekir Burak Aslan      | 1 | 3 | 2 |
 | Haluk Alper Karaevli      |  |  |  |
 | Oguzhan Goller     |  |  |  |
 | Enes Hecan     |  |  |  |
