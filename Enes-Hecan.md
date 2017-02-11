@@ -1,8 +1,7 @@
 <img 
 name="self-portrait"
 src="https://cdn.pbrd.co/images/x4Jg1ttLi.jpg"
-height=150
-align=left> 
+height=130> 
 
 ##About me
 Hello, I am a senior Computer Engineering student at Bogazici University. Currently I am working at Metus A.S. as a part time developer. I am working with C++ language and simply dealing with video and audio streams using Microsoft Visual C++. I think specializing in one or two languages and writing clean and well organized code are more valuable things than learning a lot of things about different kind of languages.
