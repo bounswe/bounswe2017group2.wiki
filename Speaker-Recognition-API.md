@@ -13,7 +13,7 @@ In this link [https://www.youtube.com/watch?v=jarIq9s3w5c] ,you can see the iden
 
 ## Identification
 
-    In verification phase,every voice which is a specific person to person is registered by data.I n verification phase a person don't have to read a simple phase.Enrollment for identification is provided during the reading any text.The voice is recorded for personel signature.After the enrollment ,the input voice is compared with all group members to determine whose voice it is.If input voice is matched with any voice of the list,the Speaker Identification API can automatically identify the person speaking in an audio file.
+ In verification phase,every voice which is a specific person to person is registered by data.I n verification phase a person don't have to read a simple phase.Enrollment for identification is provided during the reading any text.The voice is recorded for personel signature.After the enrollment ,the input voice is compared with all group members to determine whose voice it is.If input voice is matched with any voice of the list,the Speaker Identification API can automatically identify the person speaking in an audio file.
 
 In this link,[https://www.microsoft.com/cognitive-services/en-us/speaker-recognition-api] you can make an example.
  
