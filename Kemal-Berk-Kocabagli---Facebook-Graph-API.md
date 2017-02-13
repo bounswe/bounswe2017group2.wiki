@@ -65,7 +65,7 @@ GET graph.facebook.com/vA.B/{request-path}
 This makes a call to version A.B
 
 #### /me
-/me is a special endpoint that is equivalent to the user ID that was used to generate access tokens.
+/me is a special endpoint that is equivalent to the user ID that was used to generate the access token.
 
 #### Choosing fields
 Faster and more efficient calls depend upon restricting the search space.
