@@ -9,7 +9,7 @@ Hello, I am a senior Computer Engineering student at Bogazici University. Curren
 ***
 
 ##My Personal Interests
-I like reading, listening and composing music, playing soccer. I performed DJ'ing and had a broadcast named 'JunkRhyme' at radyo bogazici. Most of all I love classical music and reading all kinds of books which I think would give me a better vision of life.
+I like reading, listening and composing music, playing soccer. I performed DJ'ing and had a broadcast named 'JunkRhyme' at radyo bogazici. Most of all I love classical music and reading all kinds of books which I think would give me a better vision about life.
 ***
 ##Links
 * [LinkedIn](https://www.linkedin.com/in/enes-hecan-9258a0a5)
