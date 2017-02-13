@@ -109,8 +109,6 @@ given that the user specifies an operation (GET, POST, DELETE) and an endpoint.
 * Creating content that will not be published
 
 # Bibliography
-* http://www.webopedia.com/TERM/A/API.html
-* http://www.computersciencezone.org/50-most-useful-apis-for-developers/
 * https://developers.facebook.com/docs/graph-api/
 * https://developers.facebook.com/docs/graph-api/overview
 * https://developers.facebook.com/docs/graph-api/using-graph-api
