@@ -4,7 +4,7 @@
 
 In this link [https://www.youtube.com/watch?v=jarIq9s3w5c] ,you can see the identification of API and an example how it works.
 
-## Verification
+#Verification
 
  Voice has unique characteristics that can be used to uniquely identify a person, just like a fingerprint. Using voice as a signal for access control and authentication scenarios has emerged as a new authentication experience for customers.
  In verification phase,system use a phrase for enrollment.While you are enrolling the your voice,data recognize the input and specific phrase.After that specific phrase and unigue voice are saved.Together, both extracted voice features and the chosen phrase form a unique voice signature.   
