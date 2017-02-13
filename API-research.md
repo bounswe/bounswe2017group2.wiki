@@ -214,6 +214,19 @@ Through the API everything in it represented as a part of graph. Objects are nod
 At top there are businessses. Which are used to organize all facebook assets. The bussiness sets who has access to which ad accounts and which pages. Then comes an ad account. Where all the ads are putting into. To organize the ads there are campaigns. Campaigns define objective of the ad. Under the campaign there is ad sets which defines the duration, budged and targeting of the ad. And at the bottom there comes the actuall ad. The purpose of the ad level is to customize visualization of our ads.
 
 
+#The Core API
+The Core API is the underlying interface for all of our official Dropbox mobile apps and our SDKs. It's the most direct way to access the API. This reference document is designed for those interested in developing for platforms not supported by the SDKs or for those interested in exploring API features in detail.
+
+This API will evolve. Future versions of this API may add new endpoints or parameters. In order to keep older clients working, the behavior and return value of APIs with given parameter values will not change from the currently documented behavior and return values, with two important exceptions: currently undocumented request parameters (whether they are actually ignored or not) may be given a specific meaning, and objects returned in responses may contain additional keys in the future.
+
+Thus, clients that want to be future-proof should avoid passing undocumented parameters (as they may cause different behavior in the future), and they should avoid strict checks on the keys of objects found in responses.
+
+The current list of API hostnames is: api.dropboxapi.com, content.dropboxapi.com, and notify.dropboxapi.com
+
+Previously, these hostnames were used: api.dropbox.com, api-content.dropbox.com, and api-notify.dropbox.com. These will continue to be supported for v1, but the dropboxapi.com hostnames are preferred.
+
+
+
 
 # Bibliography
 * http://www.webopedia.com/TERM/A/API.html
@@ -224,4 +237,5 @@ At top there are businessses. Which are used to organize all facebook assets. Th
 * https://github.com/googlemaps/google-maps-services-java
 * https://lwn.net/Articles/203924/
 * https://linuxtv.org/wiki/index.php/Development:_Video4Linux_APIs
-
+* https://www.dropbox.com/developers-v1/core/docs  
+* https://www.programmableweb.com/api/dropbox
