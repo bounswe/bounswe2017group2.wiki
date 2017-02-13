@@ -13,8 +13,7 @@ I will be talking about the Graph API.
 <img 
 name="facebook_graph"
 src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLSWh4d0ZKWHhoNXM"
-width=480
-align=right>
+width=480>
 
 **Purpose:** Read from and write to the Facebook social graph. 
 
