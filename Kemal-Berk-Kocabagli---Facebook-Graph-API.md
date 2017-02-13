@@ -10,6 +10,12 @@ I will be talking about the Graph API.
 
 ## The Graph API
 
+<img 
+name="facebook_graph"
+src="https://drive.google.com/uc?export=view&id=0BwxjlJsvjKMLSWh4d0ZKWHhoNXM"
+width=480
+align=right>
+
 **Purpose:** Read from and write to the Facebook social graph. 
 
 (For example, I could find the cumulative average likes per day of all of my friends for the year 2016.
