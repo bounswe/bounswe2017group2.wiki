@@ -132,7 +132,9 @@ API response:
  ]
 }
 ```
-**## What is Speaker Recognition API**
+
+***
+## What is Speaker Recognition API
  
   Basically this API's principle is similar to a using password.However this API has some different features and it is more appropriate for authenticity because a human has biometric characteristic such as voice,finger and face.Speaker Recognition was developed by using voice.Speaker Recognition has two phases verification and idetification.
 
