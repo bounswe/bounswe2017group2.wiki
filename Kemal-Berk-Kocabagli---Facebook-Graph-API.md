@@ -50,7 +50,7 @@ The structure Facebook uses to hold information is a graph, which is composed of
 
 * An **access token** enables a temporary secure access to Facebook APIs.
 * It is an opaque string that identifies a user, an application or a page.
-* Each token has an expiration time.
+* Each token has an expiration time (60 days for native mobile apps using Facebook's SDK, refreshed once a day).
 * Each token holds the application that generated it.
 * Has 3 widely used types:
  - **User Access Token:** Most commonly used token. Used to read or modify a specific person's data. Obtained via a login dialog and requires the person to give permissions to the app.
@@ -60,19 +60,58 @@ The structure Facebook uses to hold information is a graph, which is composed of
 
 ### REQUESTS
 
-#### HTTP GET
+#### GET
 To get data, one has to refer to the edges and fields via their node, which can be accessed by a unique ID.
 Example:
 ```
 GET graph.facebook.com/{node-id}/{edge-name}
 ```
 
-#### HTTP POST
+#### POST
 ```
-POST graph.facebook.com/{node-id}/{edge-name}
+POST graph.facebook.com
+  /{user-id}/feed?
+    message={message}&
+    access_token={access-token}
 ```
-#### HTTP DELETE
+This posts the message to the user's feed.
+#### Updating
+```
+POST graph.facebook.com
+  /{node-id}?
+    {updated-field}={new-value}&
+    access_token={access-token}
+```
+This updates a field.
+#### DELETE
 Deletion is achieved by HTTP DELETE requests to the same endpoints.
+```
+DELETE graph.facebook.com
+  /{node-id}?
+    access_token={access-token}
+```
+Note that an application is limited to self-created content for deletion.
+
+**All publishing, updating and deleting calls have to include an access token to ensure security.**
+
+#### Searching
+```
+GET graph.facebook.com
+  /search?
+    q={your-query}&
+    type={object-type}
+- - - Example:
+GET graph.facebook.com
+  /search?
+    q=coffee&
+    type=place&
+    center=37.76,-122.427&
+    distance=1000
+```
+A user access token is required to carry out a search operation.
+Every query q has to have an access token.
+
+
 
 #### ACCESSING VERSIONS
 Graph API has multiple [versions](https://developers.facebook.com/docs/apps/changelog). Making a call to a specific version is as follows:
@@ -130,3 +169,4 @@ given that the user specifies an operation (GET, POST, DELETE) and an endpoint.
 * https://developers.facebook.com/docs/graph-api/overview
 * https://developers.facebook.com/docs/graph-api/using-graph-api
 * https://developers.facebook.com/docs/facebook-login/access-tokens
+* https://developers.facebook.com/docs/facebook-login/access-tokens/expiration-and-extension
