@@ -51,13 +51,13 @@ height=320>
 # Action items
 | Who        | What           | (until) When  |
 | ------------- |:-------------:| -----------------:|
+| Everyone      | Create an issue for personal wiki page | 14 Feb 2017 - 10:00|
 | Everyone      | Create a personal wiki page | 14 Feb 2017 - 10:00|
 | Everyone     | Search about APIs and contribute to the group wiki page | 14 Feb 2017 - 10:00|
 | Everyone     | Inform the rest of the team members about our progress | 14 Feb 2017 - 10:00|
 | Everyone     | **Get familiar with Github** | 14 Feb 2017 - 10:00|
 | Elif Guler | Create an issue for meeting 1 |  10 Feb 2017 - 20:00 |
 | Kemal Berk Kocabagli | Document meeting 1 |  14 Feb 2017 - 20:00 |
-| Kemal Berk Kocabagli | Create an issue for personal wiki pages |  10 Feb 2017 - 20:00 |
 | Kemal Berk Kocabagli | Create an issue for the API wiki page |  10 Feb 2017 - 20:00 |
 | Oguzhan Goller | Send some useful links on Java to the WhatsApp group |  10 Feb 2017 - 20:00 |
 | Haluk Alper Karaevli | Reach the other team members and add them to the WhatsApp group |  14 Feb 2017 - 10:00 |
