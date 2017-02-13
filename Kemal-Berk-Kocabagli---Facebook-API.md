@@ -68,7 +68,7 @@ This makes a call to version A.B
 #### /me
 /me is a special endpoint that is equivalent to the user ID that was used to generate access tokens.
 
-**[Graph API Explorer]**(https://developers.facebook.com/tools/explorer?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.8) is a good tool for an easier start to using the Graph API. It generates the HTTP requests automatically given that the user specifies the operation (GET, POST, DELETE) and the endpoint.
+[**Graph API Explorer**](https://developers.facebook.com/tools/explorer?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.8) is a good tool for an easier start to using the Graph API. It generates the HTTP requests automatically given that the user specifies the operation (GET, POST, DELETE) and the endpoint.
 
 
 # Bibliography
