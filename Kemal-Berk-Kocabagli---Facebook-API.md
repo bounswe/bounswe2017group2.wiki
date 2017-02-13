@@ -74,7 +74,7 @@ This makes a call to version A.B
 /me is a special endpoint that is equivalent to the user ID that was used to generate access tokens.
 
 #### Choosing fields
-Faster and more efficient calls depend upon restricting the search space. In this case, by choosing the fields.
+Faster and more efficient calls depend upon restricting the search space.
 ```
 GET graph.facebook.com/me?fields=id,name
 ```
