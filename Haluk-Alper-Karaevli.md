@@ -1,12 +1,18 @@
-
-Welcome to my humble wiki page oh mighty user.  
-My name is Haluk Alper Karaevli. I am a senior student in Bogazici University Computer Engineering Department. I would like to hone my skills in subjects of project managing and/or big data. 
+#
+<img 
+name="self-portrait"
+src="https://scontent-frt3-1.xx.fbcdn.net/v/t1.0-9/317518_10150299779194415_8287161_n.jpg?oh=07f5ccebee9b107415a68eeb2c3747e1&oe=5946985D"
+height=500
+align=right>
+###Welcome to My Humble Wiki Page Oh Mighty User!
+My name is Haluk Alper Karaevli. I am a senior student in Bogazici University Computer Engineering Department.  
+I would like to hone my skills in subjects of project managing and/or big data.
 
 
 ##Coding / Computer Science Related Things
 -I know C++, Java, C and a little bit HTML, CSS.  
 -I'll be learning Database Systems this semester.  
--I also would like to improve myself in back-end related concepts for CMPE 451.
+-I would like to improve myself in back-end related concepts for CMPE 451.
 
 
 ##Things I Like to Do in My Spare Time
