@@ -4,7 +4,7 @@ src="https://cdn.pbrd.co/images/x4Jg1ttLi.jpg"
 height=130> 
 
 ##About me
-Hello, I am a senior Computer Engineering student at Bogazici University. Currently I am working at Metus A.S. as a part time developer. I am working with C++ language and simply dealing with video and audio streams using Microsoft Visual C++. I think concentrating on one or two languages and writing clean and well organized code are more valuable things than learning a lot of things about different kind of languages.
+Hello, I am a senior Computer Engineering student at Bogazici University. Currently I am working at Metus A.Ş. as a part time developer. I am working with C++ language and simply dealing with video and audio streams using Microsoft Visual C++. I think concentrating on one or two languages and writing clean and well organized code are more valuable things than learning a lot of things about different kind of languages.
 
 ***
 
