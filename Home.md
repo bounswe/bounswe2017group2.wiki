@@ -14,7 +14,7 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 * [Oğuzhan Göller] (https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
 
 ## Assignments
-* [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-research).
+* [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-research)
 * [Kemal Berk Kocabagli - Facebook API](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli---Facebook-API)
 * [Elif Güler - YouTube API](https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler-YouTube-API)
 * [Bekir Burak ASLAN - Speaker Recognition API](https://github.com/bounswe/bounswe2017group2/wiki/Speaker-Recognition-API)
