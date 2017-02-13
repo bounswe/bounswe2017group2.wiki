@@ -5,10 +5,14 @@ An API makes things easier for the developers who wants to write an application 
 ##Specifications
 This API is started to be developed in 1998 by Bill Dirks. It has upgraded many times and still going under some improvements. API has several interfaces, most fundamental ones are,
 
-* Video Capture Interface takes the stream from a capture device like camera,
+* Video Capture Interface takes the stream from a capture device like a camera,
 * Video Output Interface gives video stream to any peripheral like screen, camera etc.,
-* Video Overlay Interface directs stream to display which is coming from camera simultaneously. While doing that stream does not pass through the CPU,
+* Video Overlay Interface simultaneously directs stream to display which is coming from camera. While doing that stream does not pass through the CPU,
 * VBI Interfaces gives you the opportunity to access data while transferring
 * Radio Interface allows developers to access radio stream from AM and FM tuners.
 
 Other than the interfaces, transformation styles of streams and supporting wide variety of stream types are not implemented very well during the development process. I think Windows has a better background in Video API evolution and more efficient interfaces compared to Linux APIs like Video4Linux.
+
+##References
+* [https://lwn.net/Articles/203924/](https://lwn.net/Articles/203924/)
+* [https://linuxtv.org/wiki/index.php/Development:_Video4Linux_APIs](https://linuxtv.org/wiki/index.php/Development:_Video4Linux_APIs)
