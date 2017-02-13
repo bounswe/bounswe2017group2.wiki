@@ -1,6 +1,6 @@
 # What is an API?
 
-API stands for Application Programming Interface. It is a set of subroutines, protocols and tools offered to programmers to help them build application software. APIs are also used in creating graphical user interfaces(GUI). Basically, an API provides the bricks and specifies how bricks can be used and the programmer builds the house. APIs can be public or private.
+API stands for Application Programming Interface. It is a set of subroutines, protocols and tools offered to programmers to help them build application software. APIs are also used in creating graphical user interfaces(GUI). Basically, an API provides the bricks and specifies how those bricks can be used and the programmer builds the house. APIs can be public or private.
 
 There are different types of APIs. For example, operating systems (OS) come with built-in APIs so that the programmers can easily create software compatible with the OS. APIs can be for a web-based system, a database system or a software library. Most APIs have documentation to facilitate usage.
 
@@ -28,7 +28,7 @@ I will be talking about the Graph API.
 * Manage advertisements
 * Upload media
 
-**Compatile with**: *Any* language with a HTTP library
+**Compatible with**: *Any* language with a HTTP library
 
 ### Facebook Social Graph
 
@@ -40,7 +40,7 @@ The structure Facebook uses to hold information is a graph, which is composed of
 | **Edge(s)**    | A relationship between objects | Photos on a page, comments under a picture | 
 | **Field(s)**     | Information related to objects | Name of a user, date of a picture |
 
-**To perform requests via Graph API, the programmer needs *access tokens* that he can get by embedding Facebook Login to his application.**
+**To perform requests via Graph API, the programmer needs *access tokens* that he can get by embedding Facebook Login to his application. Permissions should be asked at the time of token generation.**
 
 ### REQUESTS
 
@@ -68,7 +68,17 @@ This makes a call to version A.B
 #### /me
 /me is a special endpoint that is equivalent to the user ID that was used to generate access tokens.
 
-[**Graph API Explorer**](https://developers.facebook.com/tools/explorer?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.8) is a good tool for an easier start to using the Graph API. It generates the HTTP requests automatically given that the user specifies the operation (GET, POST, DELETE) and the endpoint.
+#### Nested requests
+
+
+
+[**Graph API Explorer**](https://developers.facebook.com/tools/explorer?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.8) is a good tool for an easier start to using the Graph API. It provides automated code generation for:
+* Android SDK
+* iOS SDK
+* JavaScript SDK
+* PHP SDK
+* cURL
+given that the user specifies an operation (GET, POST, DELETE) and an endpoint.
 
 
 # Bibliography
