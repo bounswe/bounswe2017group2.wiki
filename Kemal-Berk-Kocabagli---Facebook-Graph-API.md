@@ -104,7 +104,7 @@ This query will return the names and the first photos in my last 3 albums.
 
 given that the user specifies an operation (GET, POST, DELETE) and an endpoint.
 
-### SCENARIOS FOR USE CASES BY APPLICATIONS
+### USE CASE SCENARIOS FOR APPLICATIONS
 
 * Getting gender, age, friend list of a user (if permitted)
 * Automated, timed posts
