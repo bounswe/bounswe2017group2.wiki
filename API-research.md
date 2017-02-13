@@ -154,7 +154,7 @@ In this link [https://www.youtube.com/watch?v=jarIq9s3w5c] ,you can see the iden
 
 In this link,[https://www.microsoft.com/cognitive-services/en-us/speaker-recognition-api] you can make an example.
 
-About Google Maps API on Java
+# About Google Maps API on Java
 
 You may be developing a project on Java that is somehow related with users location,  then you are in need of a navigation API to support you such as Yahoo Maps, Yandex Maps, Amazon Maps or Google Maps API, which we will be examining here.
 The Google Maps Services is the general name for all APIs including Google Maps APIs such as Directions API, Places API, Roads API, Distance Matrix API, Time Zone API etc. This services are public, meaning they are open to everyone to use with their projects and Google says they will try to support users for the difficulties users have while using this services. Users will need to have their own API keys, which they can get for free with a google account. This API can be added to users project via Maven or Gradle.
