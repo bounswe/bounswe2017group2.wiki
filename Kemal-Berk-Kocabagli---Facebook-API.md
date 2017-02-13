@@ -6,8 +6,10 @@ There are different types of APIs. For example, operating systems (OS) come with
 
 # Facebook API
 
-Facebook offers two APIs:
+Facebook offers two main APIs:
 * Graph API
+  - Public feed API
+  - Chat API (deprecated!)
 * Marketing API
 
 I will be talking about the Graph API.
@@ -34,11 +36,39 @@ The structure Facebook uses to hold information is a graph, which is composed of
 
 | Component        | Represents        | Example           |
 | ------------- |:-------------:|:-----------------:|
-| **Node**      | Any object | A user, a comment, a story |
-| **Edge**    | A relationship between objects | Photos on a page, comments under a picture | 
-| **Field**     | Information related to objects | Name of a user, date of a picture |
+| **Node(s)**      | Any object | A user, a comment, a story |
+| **Edge(s)**    | A relationship between objects | Photos on a page, comments under a picture | 
+| **Field(s)**     | Information related to objects | Name of a user, date of a picture |
 
-To perform requests via Graph API, the programmer needs *access tokens* that he can get by embedding Facebook Login to his application.
+**To perform requests via Graph API, the programmer needs *access tokens* that he can get by embedding Facebook Login to his application.**
+
+### REQUESTS
+
+#### HTTP GET
+To get data, one has to refer to the edges and fields via their node, which can be accessed by a unique ID.
+Example:
+```
+GET graph.facebook.com/{node-id}/{edge-name}
+```
+
+#### HTTP POST
+```
+POST graph.facebook.com/{node-id}/{edge-name}
+```
+#### HTTP DELETE
+Deletion is achieved by HTTP DELETE requests to the same endpoints.
+
+#### ACCESSING VERSIONS
+Graph API has multiple [versions](https://developers.facebook.com/docs/apps/changelog). Making a call to a specific version is as follows:
+```
+GET graph.facebook.com/vA.B/{request-path}
+```
+This makes a call to version A.B
+
+#### /me
+/me is a special endpoint that is equivalent to the user ID that was used to generate access tokens.
+
+**[Graph API Explorer]**(https://developers.facebook.com/tools/explorer?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.8) is a good tool for an easier start to using the Graph API. It generates the HTTP requests automatically given that the user specifies the operation (GET, POST, DELETE) and the endpoint.
 
 
 # Bibliography
