@@ -8,13 +8,17 @@ align=left>
 My name is Haluk Alper Karaevli. I am a senior student in Bogazici University Computer Engineering Department.  
 I would like to hone my skills in subjects of project managing and/or big data.
 
+  
+  
 
 ##Coding / Computer Science Related Things
 -I know C++, Java, C and a little bit HTML, CSS.  
 -I'll be learning Database Systems this semester.  
 -I would like to improve myself in back-end related concepts for CMPE 451.
 
-
+  
+  
+  
 ##Things I Like to Do in My Spare Time
 -Finishing computer games (A lot of computer games...)  
 -From time to time fitness (Like 3 months of training then 8 months of break then another 3 months)  
