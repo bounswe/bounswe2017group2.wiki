@@ -189,9 +189,6 @@ It takes up to an hour for the API to continue accepting requests from the app i
 * Creating content that will not be published
 
 
-
-
-
 # Bibliography
 * https://developers.facebook.com/docs/graph-api/
 * https://developers.facebook.com/docs/graph-api/overview
