@@ -155,15 +155,6 @@ This query will return the names and the first photos in my last 3 albums.
 
 given that the user specifies an operation (GET, POST, DELETE) and an endpoint.
 
-### USE CASE SCENARIOS FOR APPLICATIONS
-
-* Getting the gender, age, friend list of a user (if permitted)
-* Timed posts
-* Uploading photo albums on behalf of the user
-* Sharing links
-* Setting privacy when publishing
-* Creating content that will not be published
-
 ### RATE LIMITING
 
 Facebook does limit the number of calls an app can make.
@@ -186,7 +177,18 @@ E.g, if a page has 200 daily engaged users, the limit becomes 960,000 calls for 
 
 * Gives error code = 32 in case the rate is exceeded.
 
-It takes up to an hour for the API to continue accepting requests from the app if rate is exceeded.
+It takes up to an hour for the API to continue accepting requests from the app if the rate limit is exceeded.
+
+### USE CASE SCENARIOS FOR APPLICATIONS
+
+* Getting the gender, age, friend list of a user (if permitted)
+* Timed posts
+* Uploading photo albums on behalf of the user
+* Sharing links
+* Setting privacy when publishing
+* Creating content that will not be published
+
+
 
 
 
