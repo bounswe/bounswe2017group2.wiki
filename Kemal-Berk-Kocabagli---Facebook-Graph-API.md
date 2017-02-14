@@ -182,7 +182,7 @@ It takes up to an hour for the API to continue accepting requests from the app i
 ### USE CASE SCENARIOS FOR APPLICATIONS
 
 * Getting the gender, age, friend list of a user (if permitted)
-* Timed posts
+* Generating timed posts
 * Uploading photo albums on behalf of the user
 * Sharing links
 * Setting privacy when publishing
