@@ -4,7 +4,7 @@ API stands for Application Programming Interface. It is a set of subroutines, pr
 
 There are different types of APIs. For example, operating systems (OS) come with built-in APIs so that the programmers can easily create software compatible with the OS. APIs can be for a web-based system, a database system or a software library. Most APIs have documentation to facilitate usage.
 
-Here is a list of APIs we researched:
+Here is a list of APIs our team researched for:
 * [YouTube API](https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler-YouTube-API)
 * [Facebook Graph API](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli---Facebook-Graph-API)
 * [Facebook Marketing API](https://github.com/bounswe/bounswe2017group2/wiki/Haluk-Alper-Karaevli-Facebook-Marketing-API)
