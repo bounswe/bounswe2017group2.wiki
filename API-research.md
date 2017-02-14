@@ -14,6 +14,16 @@ Here is a list of APIs grouped by their platforms:
 
 * OS APIs
 
+The APIs we looked at are:
+* YouTube API (https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler-YouTube-API)
+* Facebook Graph API (https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli---Facebook-Graph-API)
+* Facebook Marketing API (https://github.com/bounswe/bounswe2017group2/wiki/Haluk-Alper-Karaevli-Facebook-Marketing-API)
+* Speaker Recognition API (https://github.com/bounswe/bounswe2017group2/wiki/Speaker-Recognition-API)
+* Video4Linux API (https://github.com/bounswe/bounswe2017group2/wiki/Enes-Hecan-Video4Linux-API)
+* Google Maps Java API (https://github.com/bounswe/bounswe2017group2/wiki/Google-Maps-Java-API)
+* Dropbox Core API (https://github.com/bounswe/bounswe2017group2/wiki/Furkan-%C5%9Eenharputlu-Dropbox-Core-API)
+
+
 # YouTube API
 
 * Like most of the API's, YouTube's API also requires an API Key for you to submit API requests.
