@@ -166,12 +166,14 @@ given that the user specifies an operation (GET, POST, DELETE) and an endpoint.
 
 ### RATE LIMITING
 
-Two types exist:
-* Application-level rate limiting
-* Page-level rate limiting
+Facebook does limit the number of calls an app can make.
+
+There are 2 types of rate limiting:
+* Application-level
+* Page-level
 
 #### Application-level rate limiting
-*The maximum calls an app can make is 200/hour per user in aggregate. 
+* The maximum calls an app can make is 200/hour per user in aggregate. 
 
 E.g, an app with 10 users can make 2000 calls in an hour.
 
@@ -180,7 +182,7 @@ E.g, an app with 10 users can make 2000 calls in an hour.
 #### Page-level rate limiting
 * The call limit is 4800/day per engaged user in aggregate.
 
-E.g, if a page has 200 daily engaged users, the limit becomes 960000 calls for that day. 
+E.g, if a page has 200 daily engaged users, the limit becomes 960,000 calls for that day. 
 
 * Gives error code = 32 in case the rate is exceeded.
 
