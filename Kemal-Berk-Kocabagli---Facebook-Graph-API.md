@@ -118,7 +118,7 @@ Graph API has multiple [versions](https://developers.facebook.com/docs/apps/chan
 ```
 GET graph.facebook.com/vA.B/{request-path}
 ```
-This makes a call to version A.B
+This makes a call to version A.B.
 
 #### /me
 /me is a special endpoint that is equivalent to the user ID that was used to generate the access token.
@@ -133,7 +133,7 @@ This request will only return the user ID and name.
 #### NESTED REQUESTS
 
 One can query the first N photos of the first K albums of a user by using nested requests.
-Calling .limit(n) restricts the number of objects returned.
+Calling .limit(n) restricts the number of objects to be returned.
 
 ```
 GET graph.facebook.com/{node-id}?fields=<first-level>{<second-level>}
