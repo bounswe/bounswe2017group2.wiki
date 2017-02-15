@@ -11,10 +11,11 @@ Hello, I am a senior Computer Engineering student at Bogazici University. Curren
 ##My Personal Interests
 I like reading, listening and composing music, playing soccer. I performed DJ'ing and had a broadcast named 'JunkRhyme' at radyo bogazici. Most of all I love classical music and reading all kinds of books which I think would give me a better vision about life.
 ***
-##Links
+##Contact
 * [LinkedIn](https://www.linkedin.com/in/enes-hecan-9258a0a5)
 * [GitLab](https://gitlab.com/Hecan)
 * [Twitter](https://twitter.com/nshecan)
 * [Soundcloud](https://soundcloud.com/dj-xeco)
+* enes.hecan@boun.edu.tr
 
 ***
