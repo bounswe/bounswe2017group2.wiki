@@ -39,7 +39,7 @@ Notice that every team member will work on *all* components, but to different ex
 | Haluk Alper Karaevli      | 2 | 1 | 3 |
 | Oguzhan Goller     |  |  |  |
 | Enes Hecan     | 1 | 2 | 3 |
-| Furkan Senharputlu     |  |  |  |
+| Furkan Senharputlu     | 3 | 2 | 1 |
 
 - We took a selfie!
 
