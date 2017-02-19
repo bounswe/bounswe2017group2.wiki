@@ -11,11 +11,9 @@
            - **1.1.2.1.1** Attended part shall include the events the user has attended.
            - **1.1.2.1.2** Will attend part shall include the events that the user currently wishes to attend in the future.
     - **1.1.3** Users shall be able to follow other users. 
-    - **1.1.4** There shall be notifications for followed users’ actions.
-    - **1.1.5** Each profile shall have following and followers sections.
-    - **1.1.6** Each profile shall have a Liked Artists section.
-    - **1.1.7** Each profile shall have a Liked Genres section.
-    - **1.1.8** Each profile should have a profile picture, school name, age, gender.
+       - **1.1.3.1** There shall be notifications for followed users’ actions.
+    - **1.1.4** Each profile shall have following/followers, liked artists and liked genres sections.
+    - **1.1.5** Each profile should have a profile picture, age, gender.
 
 - **2.** Events
 
