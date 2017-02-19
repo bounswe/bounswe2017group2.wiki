@@ -38,18 +38,18 @@
 ##Non-Functional Requirements
 
 - **1.** Accessibility
-   - **1.1** Users shall easily meet their needs via the system
+   - **1.1** Users shall easily access and use the application.
 - **2.** Third Party Integration
    - **2.1** Google Maps API shall be used for location finding.
 - **3.** Security
-   - **3.1** Database system shall be protected from unauthorized access
-   - **3.2** User accounts id and password shall be unique 
-   - **3.3** Personal info shall be kept private for each user
+   - **3.1** Database system shall be protected from unauthorized access.
+   - **3.2** User accounts id and password shall be unique.
+   - **3.3** Personal info shall be kept private for each user.
 - **4.** Communication
-   - **4.1** Front-end and back-end shall have a proper communication system
+   - **4.1** Front-end and back-end shall have a proper communication system.
 - **5.** Portability
-   - **5.1** The system shall have both Android and Web versions
+   - **5.1** The system shall have both Android and Web versions.
 - **6.** Performance
    - **6.1** System response time shall be very short.
 - **7.** Scalability
-   - **7.1** System should handle well continuous increase in data.
+   - **7.1** System should handle large amount of data.
