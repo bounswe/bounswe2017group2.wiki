@@ -14,6 +14,8 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 * [Oğuzhan Göller] (https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
 
 ## Project
+[Project Description](https://piazza-resources.s3.amazonaws.com/iy2vi1es6ta4jc/iz5b522l4sp5sj/projectconcerts.pdf?AWSAccessKeyId=AKIAIEDNRLJ4AZKBW6HA&Expires=1487265978&Signature=QWS9HfFSl3qpoNWT4UTyXygm4h0%3D)
+
 [Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
 
 ## Planning
