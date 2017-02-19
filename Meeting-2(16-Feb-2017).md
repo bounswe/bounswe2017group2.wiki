@@ -1,0 +1,31 @@
+#Meeting 2
+
+This week, we decided to build project requirement structure. 
+
+#Details
+
+Location: BM Lounge, Bogazici University North Campus
+
+Date: 09 February 2017
+
+Time: 16:00-17:30
+
+#Attendees
+
+-Kemal Berk Kocabagli
+-Elif Guler
+-Bekir Burak Aslan
+-Haluk Alper Karaevli
+-Oguzhan Goller
+-Enes Hecan
+-Furkan Senharputlu
+
+#What did we do?
+
+-Project description was talked in detail
+-Project's general guidelines has been determined
+-First draft of project requirement was created 
+-A discussion on groups communication plan was made and since it was not clear, it is decided to build it later on Skype meeting
+-Group photo #2 was taken
+-It is determined to make a Skype meeting at weekend, to go over project requirements, fix and categorize them as functional-nonfunctional
+
