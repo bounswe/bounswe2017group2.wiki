@@ -12,14 +12,14 @@ This is our Communication Plan.
 
 
 #Customers
-Suzan Uskudarli
+Suzan Uskudarli  
 Can Tunca
 
 #Communication Platforms
-Whatsapp
-Slack
-Skype
-GitHub
-Piazza
-Phone
+Whatsapp  
+Slack  
+Skype  
+GitHub  
+Piazza  
+Phone  
 BM Lounge / Meeting
