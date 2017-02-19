@@ -6,7 +6,7 @@ This week, we previously read project description and we gathered to discuss abo
 
 Location: BM Lounge, Bogazici University North Campus
 
-Date: 09 February 2017
+Date: 16 February 2017
 
 Time: 17:00-19:00
 
