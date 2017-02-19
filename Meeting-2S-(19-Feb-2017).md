@@ -23,7 +23,7 @@ Time: 22:00-23:45
 
 # Action items
 | Who        | What           | (until) When  |
-| ------------- |:-------------:| -----------------:|
+|:-------------:|:-------------:|:-----------------:|
 | Elif Guler | Document meeting 2S |  28 Feb 2017 - 10:00 |
 | Kemal Berk Kocabagli | Put the requirements on GitHub |  28 Feb 2017 - 10:00 |
 | Furkan Senharputlu| Put the communication plan on GitHub |  28 Feb 2017 - 10:00 |
