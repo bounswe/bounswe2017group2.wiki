@@ -8,16 +8,22 @@ Location: BM Lounge, Bogazici University North Campus
 
 Date: 09 February 2017
 
-Time: 16:00-17:30
+Time: 17:00-19:00
 
 #Attendees
 
 -Kemal Berk Kocabagli
+
 -Elif Guler
+
 -Bekir Burak Aslan
+
 -Haluk Alper Karaevli
+
 -Oguzhan Goller
+
 -Enes Hecan
+
 -Furkan Senharputlu
 
 #What did we do?
