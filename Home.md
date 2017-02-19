@@ -16,9 +16,11 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 ## Project
 [Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
 
+## Planning
+* [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
+
 ## Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-Research) - due 14 Feb 2017, 10:00
-* [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
 
 
 ## Meeting Notes
