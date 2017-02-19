@@ -1,6 +1,6 @@
 #Meeting 2
 
-This week, we previously read project description and we gathered to discuss about requirements . 
+This week, we previously read project description and we gathered to discuss about requirements. 
 
 #Details
 
@@ -12,30 +12,30 @@ Time: 17:00-19:00
 
 #Attendees
 
--Kemal Berk Kocabagli
+- Kemal Berk Kocabagli
 
--Elif Guler
+- Elif Guler
 
--Bekir Burak Aslan
+- Bekir Burak Aslan
 
--Haluk Alper Karaevli
+- Haluk Alper Karaevli
 
--Oguzhan Goller
+- Oguzhan Goller
 
--Enes Hecan
+- Enes Hecan
 
--Furkan Senharputlu
+- Furkan Senharputlu
 
 #What did we do?
 
--Project description was talked in detail
+- Project description was talked in detail
 
--Project's general guidelines has been determined
+- Project's general guidelines has been determined
 
--First draft of project requirement was created 
+- First draft of project requirement was created 
 
--A discussion on groups communication plan was made and since it was not clear, it is decided to build it later on Skype meeting
--Group photo #2 was taken
+- A discussion on groups communication plan was made and since it was not clear, it is decided to build it later on Skype meeting
+- Group photo #2 was taken
 
--It is determined to make a Skype meeting at weekend, to go over project requirements, fix and categorize them as functional-nonfunctional
+- It is determined to make a Skype meeting at weekend, to go over project requirements, fix and categorize them as functional-nonfunctional
 
