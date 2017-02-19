@@ -10,10 +10,11 @@
 # Project
 [Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
 
+#Planning
+* [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
 
 # Meetings
 [Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017))
 
 # Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-Research)
-* [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
