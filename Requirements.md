@@ -4,7 +4,7 @@
 
 - **1.** Users
 
- - **1.1** Each user shall have a personal profile page.
+ - **1.1** Each user shall have a <html><span style="background-color: #FFFF00">personal profile page</span></html>.
     - **1.1.1** Each profile shall have a unique nickname.
     - **1.1.2** Each profile shall display the user’s concert history.
        - **1.1.2.1** Concert history shall have two parts: Attended and Will Attend.
