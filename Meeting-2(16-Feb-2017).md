@@ -1,6 +1,6 @@
 #Meeting 2
 
-This week, we decided to build project requirement structure. 
+This week, we previously read project description and we gathered to discuss about requirements . 
 
 #Details
 
