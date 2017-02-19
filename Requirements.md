@@ -15,7 +15,7 @@
     - **1.1.5** Each profile shall have following and followers sections.
     - **1.1.6** Each profile shall have a Liked Artists section.
     - **1.1.7** Each profile shall have a Liked Genres section.
-    - **1.1.7** Each profile should have a profile picture, school name, age, gender.
+    - **1.1.8** Each profile should have a profile picture, school name, age, gender.
 
 - **2.** Events
 
