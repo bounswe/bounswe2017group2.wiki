@@ -15,6 +15,7 @@
 
 # Meetings
 * [Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017))
+* [Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-2(16-Feb-2017))
 
 # Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-Research)
