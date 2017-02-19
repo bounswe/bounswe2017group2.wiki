@@ -13,8 +13,13 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 * [Furkan Şenharputlu](https://github.com/bounswe/bounswe2017group2/wiki/Furkan-Şenharputlu)
 * [Oğuzhan Göller] (https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
 
+## Project
+* [Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+
 ## Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-Research) - due 14 Feb 2017, 10:00
+* [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
+
 
 ## Meeting Notes
-[Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017)) - 09 Feb 2017, 16:00-17:30
+*[Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017)) - 09 Feb 2017, 16:00-17:30
