@@ -1,4 +1,4 @@
-#Group Members
+# Group Members
 * [Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli) (communicator)
 * [Elif Güler](https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler)
 * [Bekir Burak Aslan](https://github.com/bounswe/bounswe2017group2/wiki/introduction)
@@ -6,3 +6,13 @@
 * [Haluk Alper Karaevli](https://github.com/bounswe/bounswe2017group2/wiki/Haluk-Alper-Karaevli)
 * [Furkan Şenharputlu](https://github.com/bounswe/bounswe2017group2/wiki/Furkan-Şenharputlu)
 * [Oğuzhan Göller] (https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
+
+# Project
+[Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+
+
+# Meetings
+[Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017)) - 09 Feb 2017, 16:00-17:30
+
+# Assignments
+* [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-Research) - due 14 Feb 2017, 10:00
