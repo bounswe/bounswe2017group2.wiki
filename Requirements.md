@@ -17,7 +17,7 @@
 
 - **2.** Events
 
-  - **2.1** There shall be pages for each event.
+  - **2.1** Each event shall have an event page.
     - **2.1.1** The event page shall have information about the artist, venue and event date.
     - **2.1.2** The event page shall have semantic tags. Tags should be about genre, artist’s country of origin, etc.
     - **2.1.3** The event page shall include the rating of the event.
