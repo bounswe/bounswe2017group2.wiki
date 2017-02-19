@@ -14,9 +14,9 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 * [Oğuzhan Göller] (https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
 
 ## Project
-[Project Description](https://drive.google.com/file/d/0ByQlDBaYIl0WVTNlZXYzLWwzejQ/view)
+* [Project Description](https://drive.google.com/file/d/0ByQlDBaYIl0WVTNlZXYzLWwzejQ/view)
 
-[Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
 
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
@@ -26,7 +26,7 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 
 
 ## Meeting Notes
-[Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017)) - 09 Feb 2017, 16:00-17:30
+* [Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017)) - 09 Feb 2017, 16:00-17:30
 
-[Meeting \# 2](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-2(16-Feb-2017)) - 16 Feb 2017, 17:00-19:00
+* [Meeting \# 2](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-2(16-Feb-2017)) - 16 Feb 2017, 17:00-19:00
 
