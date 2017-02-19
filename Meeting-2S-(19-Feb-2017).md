@@ -1,5 +1,3 @@
-# Meeting 2S
-
 # Details
 Location: Skype
 
@@ -21,10 +19,7 @@ Time: 22:00-23:45
 - We created a communication plan.
 - We took a print-screen-selfie 😄 
 
-<img 
-name="meeting2s_selfie"
-src="https://drive.google.com/file/d/0ByQlDBaYIl0Wa3JTTy1xRUs1LU0/view?usp=sharing"
-height=320>
+<img src="https://drive.google.com/file/d/0ByQlDBaYIl0Wa3JTTy1xRUs1LU0/view?usp=sharing">
 
 # Action items
 | Who        | What           | (until) When  |
