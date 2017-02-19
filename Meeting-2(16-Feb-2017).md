@@ -29,9 +29,13 @@ Time: 17:00-19:00
 #What did we do?
 
 -Project description was talked in detail
+
 -Project's general guidelines has been determined
+
 -First draft of project requirement was created 
+
 -A discussion on groups communication plan was made and since it was not clear, it is decided to build it later on Skype meeting
 -Group photo #2 was taken
+
 -It is determined to make a Skype meeting at weekend, to go over project requirements, fix and categorize them as functional-nonfunctional
 
