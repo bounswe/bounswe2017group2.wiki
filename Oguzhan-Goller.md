@@ -6,6 +6,6 @@ Hi, I am Oğuzhan Göller. I am currently studying Computer Engineering at Boğa
 - C, Python (Beginner)
 - Html, MySQL, JPA, XML, Servlet (Beginner)
 
-# Hobies #
+# Contact #
 
-- Reading, travelling, weightlifting
+goller.oguzhan@gmail.com
