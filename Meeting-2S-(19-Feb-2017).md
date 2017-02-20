@@ -19,7 +19,7 @@ Time: 22:00-23:45
 - We created a communication plan.
 - We took a print-screen-selfie 😄 
 
-<img src="https://drive.google.com/file/d/0ByQlDBaYIl0Wa3JTTy1xRUs1LU0/view?usp=sharing">
+![meeting 2s](https://cloud.githubusercontent.com/assets/17977547/23116472/5a806424-f753-11e6-829f-9e95ce75568b.jpg)
 
 # Action items
 | Who        | What           | (until) When  |
