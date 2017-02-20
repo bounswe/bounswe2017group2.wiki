@@ -26,7 +26,7 @@ Time: 17:00-19:00
 
 - Project's general guidelines have been determined.
 
-- A draft of the 1st draft of project requirements was created.
+- 1st draft of project requirements was created.
 
 - We had a discussion about the communication plan but since there were ambiguities, we decided to build it later in the Skype meeting.
 
