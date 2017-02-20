@@ -8,7 +8,7 @@
 | Customer    | Customer’s demands| All Team Members + Customers| Piazza|When needed (but periodically),At least once a week|Mobile/PC|
 | Weekly Meeting| Planning the tasks of the week| All Team Members| Lounge|Once a week, Thursday 5pm|Face to Face|
 
-**Communicator:**[Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli)
+**Communicator:** [Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli)
 
 #Customers
 - Suzan Uskudarli  
