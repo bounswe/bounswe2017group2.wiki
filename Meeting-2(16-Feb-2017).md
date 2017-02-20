@@ -28,7 +28,7 @@ Time: 17:00-19:00
 
 - A draft of the 1st draft of project requirements was created.
 
-- We had a discussion about the communication plan but since it was not clear, we decided to build it later in the Skype meeting.
+- We had a discussion about the communication plan but since there were ambiguities, we decided to build it later in the Skype meeting.
 
 - Group photo #2 was taken:
 
