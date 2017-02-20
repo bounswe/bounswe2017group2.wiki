@@ -34,5 +34,5 @@ Time: 17:00-19:00
 
 <img src=https://cloud.githubusercontent.com/assets/17977547/23116563/c93c2e98-f753-11e6-9812-8d8a9c1dbf2a.jpeg width="580px">
 
-- It is determined to make a Skype meeting at weekend, to go over project requirements, fix and categorize them as functional-nonfunctional.
+- We planned to hold a Skype meeting in the weekend to go over project requirements, fixing and categorizing them as functional-nonfunctional.
 
