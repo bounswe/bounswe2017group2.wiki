@@ -1,5 +1,3 @@
-This is our Communication Plan.
-
 
 | Meeting Type        | Subject        | Audience           | Place|Frequency|Channel|
 | ------------- |:-------------:|:-----------------:|:-----------------:|:-----------------:|:-----------------:|
