@@ -24,11 +24,11 @@ Time: 22:00-23:45
 # Action items
 | Who        | What           | (until) When  |
 |:-------------:|:-------------:|:-----------------:|
-| Elif Guler | Document meeting 2S |  28 Feb 2017 - 10:00 |
-| Kemal Berk Kocabagli | Put the requirements on GitHub |  28 Feb 2017 - 10:00 |
-| Furkan Senharputlu| Put the communication plan on GitHub |  28 Feb 2017 - 10:00 |
-| Elif Guler | Create a Slack channel for the group |  28 Feb 2017 - 10:00 |
-| Everyone | Join the Slack channel | 28 Feb 2017 - 10:00 |
+| Elif Guler | Document meeting 2S |  21 Feb 2017 - 10:00 |
+| Kemal Berk Kocabagli | Put the requirements on GitHub |  21 Feb 2017 - 10:00 |
+| Furkan Senharputlu| Put the communication plan on GitHub |  21 Feb 2017 - 10:00 |
+| Elif Guler | Create a Slack channel for the group |  21 Feb 2017 - 10:00 |
+| Everyone | Join the Slack channel | 21 Feb 2017 - 10:00 |
 
 
 
