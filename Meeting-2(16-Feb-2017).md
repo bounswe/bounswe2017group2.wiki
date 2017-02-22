@@ -36,3 +36,9 @@ Time: 17:00-19:00
 
 - We planned to hold a Skype meeting in the weekend to go over project requirements, fixing and categorizing them as functional-nonfunctional.
 
+# Action items
+| Who        | What           | (until) When  |
+|:-------------:|:-------------:|:-----------------:|
+| Everyone | Join the additional meeting on Skype | 19  Feb 2017 - 22:00 |
+| Oguzhan Goller | Document Meeting #2 |  21 Feb 2017 - 10:00 |
+
