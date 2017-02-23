@@ -31,3 +31,5 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 * [Meeting \# 2](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-2(16-Feb-2017)) - 16 Feb 2017, 17:00-19:00
 
 * [Meeting \# 2S](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-2S-(19-Feb-2017)) - 19 Feb 2017, 22:00-23:45
+
+* [Meeting \# 3]()
