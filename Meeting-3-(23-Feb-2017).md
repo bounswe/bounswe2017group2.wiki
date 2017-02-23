@@ -20,6 +20,9 @@ Time: 17:00-18:45
 - Elif,Furkan,Haluk will be responsible for Andoroid side.
 - Kemal,Bekir,Oğuzhan,Enes will be responsible for Web side.
 - We brainstormed on possible Mockup pages.
+- We took a selfie.
+
+![meeting 3](https://cloud.githubusercontent.com/assets/17977547/23268237/baaa520c-f9f5-11e6-8ef8-627f5b74480e.jpeg)
 
 # Action items
 | Who        | What           | (until) When  |
