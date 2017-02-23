@@ -2,36 +2,41 @@
 
 ##Functional Requirements
 
-- **1.** Users
+- **1.** User Requirements
+    - **1.1** Registered Users
+       - **1.1.1** Users shall have a personal profile page.
+          - **1.1.1.1** In each profile page, each user shall have a name, profile picture, age, gender.
+          - **1.1.1.2** In each profile page, each user shall be able to see his concert history, following/followers, liked artists and liked genres.
+             - **1.1.1.2.1** Users shall be able to see the concerts they will attend to and the concerts they attended in the concert history.
+       - **1.1.2** Users shall be able to follow other users.
+          - **1.1.2.1** Users shall get notifications for followed users’ actions.
+       - **1.1.3** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
+       - **1.1.4** Users shall see and interact with concert pages.
+          - **1.1.4.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, rating and comments.
+          - **1.1.4.2** Users shall be able to create tags about genres, artist’s country of origin, etc. and add them to the concert page.
+          - **1.1.4.3** Users shall be able to rate a concert and comment on it.
+             - **1.1.4.3.1** Users shall be able to upvote/downvote comments.
+       - **1.1.5** Users should be able to report other users and false information (fake concert pages, fake tags, etc.)
 
- - **1.1** Each user shall have a <span style="background-color: black">personal profile page</span>.
-    - **1.1.1** Each profile shall have a unique nickname.
-    - **1.1.2** Each profile shall display the user’s concert history.
-       - **1.1.2.1** Concert history shall have two parts: Attended and Will Attend.
-           - **1.1.2.1.1** Attended part shall include the events the user has attended.
-           - **1.1.2.1.2** Will attend part shall include the events that the user currently wishes to attend in the future.
-    - **1.1.3** Users shall be able to follow other users. 
-       - **1.1.3.1** There shall be notifications for followed users’ actions.
-    - **1.1.4** Each profile shall have following/followers, liked artists and liked genres sections.
-    - **1.1.5** Each profile should have a profile picture, age, gender.
+    - **1.2** Non-Registered Users
+       - **1.2.1** Non-registered users shall only be able to view concert pages and user profiles.
+          - **1.2.1.1** In the concert pages, non-registered users shall be able to see the artist, venue, concert date, tags, rating and comments.
+          - **1.2.1.2** In user profiles, non-registered users shall only be able to view the name of the user. 
+          - **1.2.1.3** Non-registered users shall not be able to interact with the concert pages or user profiles.
+       - **1.2.2** Non-registered users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
 
-- **2.** Events
-
-  - **2.1** Each event shall have an event page.
-    - **2.1.1** The event page shall have information about the artist, venue and event date.
-    - **2.1.2** The event page shall have semantic tags. Tags should be about genre, artist’s country of origin, etc.
-    - **2.1.3** The event page shall include the rating of the event.
-    - **2.1.4** The event page shall have a comments section.
-      - **2.1.4.1** Users shall be able to upvote/downvote each comment.
-
-- **3.** Search
-  - **3.1** Users shall be able to search for other users.
-  - **3.2** Users shall be able to search for events.
-     - **3.2.1** Concert search should be done based on one or more of the following: artist name, venue, date, tags and location (city/district).
-
-- **4.** Recommendations
-  - **4.1** Users should receive recommendations according to their concert history, users they follow, liked artists/genres.
-  - **4.2** Semantic tags should be used to find concerts that may indirectly match a user’s musical interests.
+- **2.** System Requirements
+   - **2.1** User
+      - **2.1.1** System shall save the user's login information, concert history, liked artists liked genres, followers and the users they follow. 
+      - **2.1.2** System shall check whether each user e-mail is unique.
+   - **2.2** Concert Page
+      - **2.2.1** System should decide on the sorting order of comments based on the upvotes/downvotes.   
+   - **2.3** False Information/Inappropriate Behaviour
+      - **2.3.1** System should remove inappropriate comments, fake concert pages, etc. based on user feedback.
+      - **2.3.2** System should close reported accounts based on user feedback.   
+   - **2.4** Reccomendations 
+      - **2.4.1** System shall send users recommendations according to their concert history, users they follow, liked artists/genres.
+      - **2.4.2** System should used semantic tags to find concerts that may indirectly match a user’s musical interests.
 
 ##Non-Functional Requirements
 
