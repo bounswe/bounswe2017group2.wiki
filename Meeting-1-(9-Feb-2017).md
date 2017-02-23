@@ -37,7 +37,7 @@ Notice that every team member will work on *all* components, but to different ex
 | Elif Guler     | 2 | 3 | 1 |
 | Bekir Burak Aslan      | 1 | 3 | 2 |
 | Haluk Alper Karaevli      | 2 | 1 | 3 |
-| Oguzhan Goller     |  |  |  |
+| Oguzhan Goller     | 2 | 1 | 3 |
 | Enes Hecan     | 1 | 2 | 3 |
 | Furkan Senharputlu     | 3 | 2 | 1 |
 
