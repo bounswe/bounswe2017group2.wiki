@@ -15,10 +15,10 @@ Time: 17:00-18:45
 - Furkan Senharputlu
 
 # What did we do?
-- We revise the requirements.
-- We decided our Mockup scenario and divided into Andoroid and Web.
-- Elif,Furkan,Haluk will be responsible for Andoroid side.
-- Kemal,Bekir,Oğuzhan,Enes will be responsible for Web side.
+- We revised the requirements.
+- We decided on our Mockup scenario and divided it into Andoroid and Web.
+- Elif, Furkan and Haluk will be responsible for the Andoroid side.
+- Kemal, Bekir, Oğuzhana and Enes will be responsible for the Web side.
 - We brainstormed on possible Mockup pages.
 - We took a selfie.
 
