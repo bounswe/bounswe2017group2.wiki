@@ -23,7 +23,7 @@ Time: 17:00-18:45
 
 # Action items
 | Who        | What           | (until) When  |
-|: ------------- : |:-------------:|: -----------------:|
+|:-------------:|:-------------:|:-----------------:|
 | Elif Guler      | Create mockup pages for Android| 27 Feb 2017 - 10:00|
 | Haluk Alper Karaevli     | Create mockup pages for Android| 27 Feb 2017 - 10:00|
 | Furkan Senharputlu    | Create mockup pages for Android| 27 Feb 2017 - 10:00|
