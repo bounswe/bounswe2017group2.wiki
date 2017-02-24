@@ -34,9 +34,9 @@
    - **2.3** False Information/Inappropriate Behaviour
       - **2.3.1** System should remove inappropriate comments, fake concert pages, etc. based on user feedback.
       - **2.3.2** System should close reported accounts based on user feedback.   
-   - **2.4** Reccomendations 
+   - **2.4** Recommendations 
       - **2.4.1** System shall send users recommendations according to their concert history, users they follow, liked artists/genres.
-      - **2.4.2** System should used semantic tags to find concerts that may indirectly match a user’s musical interests.
+      - **2.4.2** System should use semantic tags to find concerts that may indirectly match a user’s musical interests.
 
 ##Non-Functional Requirements
 
