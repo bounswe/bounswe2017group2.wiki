@@ -25,6 +25,8 @@
           - **1.2.1.1** In the concert pages, non-registered users shall be able to see the artist, venue, concert date, tags, rating and comments.
           - **1.2.1.2** In user profiles, non-registered users shall only be able to view the name of the user. 
           - **1.2.1.3** Non-registered users shall not be able to interact with the concert pages or user profiles.
+             - **1.2.1.3.1** Non-registered users shall not comment on or rate concerts, or mark a concert as Attended or Will attend. They shall not upvote/downvote comments. 
+             - **1.2.1.3.2** Non-registered users shall not follow registered users.
        - **1.2.2** Non-registered users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
 
 - **2.** System Requirements
@@ -33,7 +35,8 @@
       - **2.1.2** System shall check whether each user e-mail is unique.
       - **2.1.3** When a user is signing up, system shall require a name, an age and a gender. Adding a profile picture should be optional.
    - **2.2** Concert Page
-      - **2.2.1** System should decide on the sorting order of comments based on the upvotes/downvotes.   
+      - **2.2.1** System shall require information about the artist, venue and concert date during the creation of a concert page.
+      - **2.2.2** System should decide on the sorting order of comments based on the upvotes/downvotes.   
    - **2.3** False Information/Inappropriate Behaviour
       - **2.3.1** System should remove inappropriate comments, fake concert pages, etc. based on user feedback.
       - **2.3.2** System should close reported accounts based on user feedback.   
