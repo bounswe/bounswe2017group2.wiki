@@ -6,10 +6,12 @@
     - **1.1** Registered Users
        - **1.1.1** Users shall have a personal profile page.
           - **1.1.1.1** In each profile page, each user shall have a name, profile picture, age, gender.
+             - **1.1.1.1.1** Users shall enter these pieces of information when signing up. 
+             - **1.1.1.1.2** Users shall be able to edit their profiles whenever they want to.
           - **1.1.1.2** In each profile page, each user shall be able to see his concert history, following/followers, liked artists and liked genres.
              - **1.1.1.2.1** Users shall be able to see the concerts they will attend to and the concerts they attended in the concert history.
        - **1.1.2** Users shall be able to follow other users.
-          - **1.1.2.1** Users shall get notifications for followed users’ actions.
+          - **1.1.2.1** Users shall get notifications when a user they follow goes to a concert.
        - **1.1.3** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
        - **1.1.4** Users shall see and interact with concert pages.
           - **1.1.4.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, rating and comments.
@@ -29,6 +31,7 @@
    - **2.1** User
       - **2.1.1** System shall save the user's login information, concert history, liked artists liked genres, followers and the users they follow. 
       - **2.1.2** System shall check whether each user e-mail is unique.
+      - **2.1.3** When a user is signing up, system shall require a name, an age and a gender. Adding a profile picture should be optional.
    - **2.2** Concert Page
       - **2.2.1** System should decide on the sorting order of comments based on the upvotes/downvotes.   
    - **2.3** False Information/Inappropriate Behaviour
