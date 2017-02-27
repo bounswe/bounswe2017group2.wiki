@@ -52,12 +52,12 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/10.%20j
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/11.%20registereduser_createconcert%20-%20Page%201.jpeg">
+src="">
 
 12) John goes to his profile page and creates a new concert.
 <img 
 name="unregistered user main page"
-src="">
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/11.%20registereduser_createconcert%20-%20Page%201.jpeg">
 
 This is how John's profile looks like after his 1st month using the app:
 <img 
