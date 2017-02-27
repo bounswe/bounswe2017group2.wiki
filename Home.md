@@ -16,8 +16,9 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 ## Project
 * [Project Description](https://drive.google.com/file/d/0ByQlDBaYIl0WVTNlZXYzLWwzejQ/view?usp=sharing)
 * [Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
-* [Web Mock-up] (https://github.com/bounswe/bounswe2017group2/wiki/Web-Mock-up)
-* [Android Mock-up] (https://github.com/bounswe/bounswe2017group2/wiki/Android-Mock-up)
+* Mock-ups
+   * [Web] (https://github.com/bounswe/bounswe2017group2/wiki/Web-Mock-up)
+   * [Android] (https://github.com/bounswe/bounswe2017group2/wiki/Android-Mock-up)
 
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
