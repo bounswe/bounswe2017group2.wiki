@@ -9,7 +9,14 @@
 | Customer    | Customer’s demands| All Team Members + Customers| Piazza|When needed (but periodically),At least once a week|Mobile/PC|
 | Weekly Meeting| Planning the tasks of the week| All Team Members| Lounge|Once a week, Thursday 5pm|Face to Face|
 
-**Communicator:** [Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli)
+#Team Members
+* [Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli) (communicator)
+* [Elif Güler](https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler)
+* [Bekir Burak Aslan](https://github.com/bounswe/bounswe2017group2/wiki/introduction)
+* [Enes Hecan](https://github.com/bounswe/bounswe2017group2/wiki/Enes-Hecan)
+* [Haluk Alper Karaevli](https://github.com/bounswe/bounswe2017group2/wiki/Haluk-Alper-Karaevli)
+* [Furkan Şenharputlu](https://github.com/bounswe/bounswe2017group2/wiki/Furkan-Şenharputlu)
+* [Oğuzhan Göller] (https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
 
 #Customers
 - Suzan Uskudarli  
