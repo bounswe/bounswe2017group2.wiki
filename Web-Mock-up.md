@@ -6,9 +6,8 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 ![1 unregistereduser_mainpage - page 1 1](https://cloud.githubusercontent.com/assets/25609243/23377398/99c23eec-fd38-11e6-9a7b-89b9c2086c96.jpeg)
 
 2) He searches a Maroon 5 concert. He clicks on one of the concerts that come up after the search.
-![](https://github.com/bounswe/bounswe2017group2/blob/master/mockup/unregistereduser_concertsfound.png)
+
 3) He tries to post a comment in the concert page but fails since he is not registered.
-![3 unregistereduser_concertsfound - page 1](https://cloud.githubusercontent.com/assets/25609243/23377257/fa44751a-fd37-11e6-9585-150ca9fcaf65.jpeg)
 
 4) He signs up (and then automatically signs in and is taken to the main page).
 
