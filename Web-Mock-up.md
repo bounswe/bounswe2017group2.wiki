@@ -29,6 +29,7 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 9) He clicks on her profile and follows her.
 
 10) He looks at Josephine's concert history and clicks on a Coldplay concert.
+![josephine_profilepage_filled - page 1](https://cloud.githubusercontent.com/assets/25609243/23381592/ba0934bc-fd47-11e6-8da0-d508ed03454e.jpeg)
 
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 
