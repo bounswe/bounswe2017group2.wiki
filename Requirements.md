@@ -30,6 +30,9 @@
           - **1.1.5.3** Users shall be able to rate a concert and comment on it.
              - **1.1.5.3.1** Users shall be able to upvote/downvote comments.
        - **1.1.6** Users should be able to report other users and false information (fake concert pages, fake tags, etc.)
+       - **1.1.7** Users shall be able to make suggestions to concert pages.
+          - **1.1.7.1** Users shall be able to suggest merges if two concert pages are for the same concert. Suggestions should be made by reporting the page or upvoting a suggestion. 
+          - **1.1.7.2** Users shall be able to confirm or deny every information (artist name, concert date, venue, etc.) on the concert page. 
 
     - **1.2** Non-Registered Users
        - **1.2.1** Non-registered users should be able to sign-up anytime.
@@ -49,6 +52,9 @@
    - **2.2** Concert Page
       - **2.2.1** System shall require information about the artist, venue and concert date during the creation of a concert page.
       - **2.2.2** System should decide on the sorting order of comments based on the upvotes/downvotes.   
+      - **2.2.3** System shall merge concert pages if the dates and artists of two concerts are the same. It can also merge concert pages based on suggestions provided by users.
+         - **2.2.3.1** If 10 users suggest that two concert pages are for the same concert, the system should merge them.
+      - **2.2.4** Each separate information in a concert page should have an option to either confirm or deny (with the user entering a suggestion). If enough denies are collected, the system shall automatically change that information.
    - **2.3** False Information/Inappropriate Behaviour
       - **2.3.1** System should remove inappropriate comments, fake concert pages, etc. based on user feedback.
       - **2.3.2** System should close reported accounts based on user feedback.   
