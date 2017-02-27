@@ -3,7 +3,10 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 
 # The scenario
 1) John opens the Web application. He sees the main page for a non-registered user.
-![1 unregistereduser_mainpage - page 1 1](https://cloud.githubusercontent.com/assets/25609243/23377398/99c23eec-fd38-11e6-9a7b-89b9c2086c96.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg
+">
 
 2) He searches a Maroon 5 concert. He clicks on one of the concerts that come up after the search.
 ![3 unregistereduser_concertsfound - page 1 3](https://cloud.githubusercontent.com/assets/25609243/23380347/12b68aec-fd43-11e6-989f-28cbe84bed22.jpeg)
