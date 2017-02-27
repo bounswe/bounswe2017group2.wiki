@@ -1,6 +1,6 @@
 (This page is subject to frequent change.)
 # Our user
-Meet John, a 21-year-old student who loves music and is playing the guitar himself. He frequently goes to concerts, but is desperate when it comes to finding them. Facebook he thinks is way too general, including all types of events. He wants to be able to easily search for concerts. He also has a Spotify account and a certain taste in music and he wishes that someone who knew him could just suggest him concerts. While he wanders around his college campus thoughtfully, he bumps into his friend Michelle. He opens up the situation to her and finds out about a new application called **"Looking4Concerts"**. When he realizes that he had left his laptop at home, Michelle tells him that the application works on mobile too. He takes out his Android phone to get started.
+Meet John, a 21-year-old student who loves music and is playing the guitar himself. He frequently goes to concerts, but is desperate when it comes to finding them. Facebook he thinks is way too general, including all types of events. He wants to be able to easily search for concerts. He also has a Spotify account and a certain taste in music and he wishes that someone who knew him could just suggest him concerts. While he wanders around his college campus thoughtfully, he bumps into his friend Josephine. He opens up the situation to her and finds out about a new application called **"Looking4Concerts"**. When he realizes that he had left his laptop at home, Josephine tells him that the application works on mobile too. He takes out his Android phone to get started.
 
 # The scenario
 1) John downloads and opens the Android application. He sees the main page for a non-registered user.He searches a Maroon 5 concert.
@@ -42,7 +42,7 @@ src="https://cloud.githubusercontent.com/assets/25609243/23378503/ffcae4f2-fd3b-
 height=480>
 
 
-8) He remembers his friend Michelle who suggested the app and goes to Search and types her name.
+8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
 
 <img 
 name="blank diagram "
@@ -52,7 +52,7 @@ height=480>
 9) He taps on her profile and follows her.
 
 
-10) He looks at Michelle's concert history and taps on a Coldplay concert.
+10) He looks at Josephine's concert history and taps on a Coldplay concert.
 
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 
