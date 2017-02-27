@@ -1,5 +1,5 @@
 # Our user
-Meet John, a 21-year-old student who loves music and is playing the guitar himself. He frequently goes to concerts, but is desperate when it comes to finding them. Facebook he thinks is way too general, including all types of events. He wants to be able to easily search for concerts. He also has a Spotify account and a certain taste in music and he wishes that someone who knew him could just suggest him concerts. While he wanders around his college campus thoughtfully, he bumps into his friend Michelle. He opens up the situation to her and finds out about a new application called **"Looking4Concerts"**. He takes out his laptop right away to give it a shot.
+Meet John, a 21-year-old student who loves music and is playing the guitar himself. He frequently goes to concerts, but is desperate when it comes to finding them. Facebook he thinks is way too general, including all types of events. He wants to be able to easily search for concerts. He also has a Spotify account and a certain taste in music and he wishes that someone who knew him could just suggest him concerts. While he wanders around his college campus thoughtfully, he bumps into his friend Josephine. He opens up the situation to her and finds out about a new application called **"Looking4Concerts"**. He takes out his laptop right away to give it a shot.
 
 # The scenario
 1) John opens the Web application. He sees the main page for a non-registered user.
@@ -19,11 +19,11 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 
 7) He clicks on one of the concerts and then selects "Will Attend".
 
-8) He remembers his friend Michelle who suggested the app and goes to Search and types her name.
+8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
 
 9) He clicks on her profile and follows her.
 
-10) He looks at Michelle's concert history and clicks on a Coldplay concert.
+10) He looks at Josephine's concert history and clicks on a Coldplay concert.
 
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 
