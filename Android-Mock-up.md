@@ -17,7 +17,7 @@ height=780>
 3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
 name=" unregistered concert page "
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/3.Concert%20Page%20-%20Page%201%20(1).png"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/3.Concert%20Page%20-%20Page%201%20.png"
 height=780>
 
 4) He signs up (and then automatically signs in and is taken to the main page).
