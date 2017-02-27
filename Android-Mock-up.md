@@ -7,15 +7,13 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 <img 
 name="unregistered user main page"
 src="https://cloud.githubusercontent.com/assets/25609243/23377862/1f91fd4a-fd3a-11e6-8297-841db288f1c5.jpeg"
-height=480
-align=left>
+height=480>
 
 2)  He taps on one of the concerts that come up after the search.
 <img 
 name="2 search page unregistered user - list page 1"
 src="https://cloud.githubusercontent.com/assets/25609243/23378004/8d12aaea-fd3a-11e6-9500-2403c6d8d3be.jpeg"
-height=480
-align=left>
+height=600>
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
 ![3 concert page 22222 - page 1](https://cloud.githubusercontent.com/assets/25609243/23378095/d73ef6d2-fd3a-11e6-9f67-a76b9651d97b.jpeg)
