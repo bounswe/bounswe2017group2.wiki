@@ -16,7 +16,7 @@ height=780>
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
-name=" concert page "
+name=" unregistered concert page "
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/3.Concert%20Page%20-%20Page%201%20(1).png"
 height=780>
 
@@ -27,25 +27,27 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/4.u
 
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
 <img 
-name="registered user other users page"
-src=""
+name="registered user profile"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/5.%20Newly%20%20Created%20Profile%20Page%20-%20Page%201.jpeg"
 height=480>
 
 6) He goes to the Recommendations and sees a list of concerts.
-
-7) He taps on one of the concerts and then selects "Will Attend".
 <img 
 name="7 registered user presses attend button - page 1"
 src="https://cloud.githubusercontent.com/assets/25609243/23378503/ffcae4f2-fd3b-11e6-86a1-a757b0c77e73.jpeg"
 height=480>
+
+7) He taps on one of the concerts and then selects "Will Attend".
+<img 
+name="7 registered user presses attend button - page 1"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/6.Registered%20User%20Newsfeed%20(Notifications%20%252F%20Recommendations)%20Page%20-%20Page%201.jpeg">
 
 
 8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
 
 <img 
 name="blank diagram "
-src="https://cloud.githubusercontent.com/assets/25609243/23378960/c42cd00c-fd3d-11e6-9900-0ecdc1ed39d8.jpeg"
-height=480>
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/8.Registered%20User%20Search%20-%20Page%201.jpeg">
 
 9) He taps on her profile and follows her.
 
