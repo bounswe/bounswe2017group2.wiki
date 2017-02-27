@@ -53,7 +53,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/8.R
 
 9) He taps on her profile and follows her.
 
-10) He looks at Josephine's concert history and taps on a Coldplay concert.
+10) He looks at Josephine's concert history and taps on a Maroon 5 concert.
 
 <img 
 name="blank diagram "
