@@ -17,6 +17,7 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 ![6 unregistereduser_signupfillin - page 1](https://cloud.githubusercontent.com/assets/25609243/23380504/c9f8bc70-fd43-11e6-9b93-57283eadba23.jpeg)
 
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
+![7 registereduser_profilepage - page 1](https://cloud.githubusercontent.com/assets/25609243/23381799/84f6d2b0-fd48-11e6-8460-e73c8def41f1.jpeg)
 
 6) He goes to the Recommendations and sees a list of concerts.
 ![8 notifications_page - page 1](https://cloud.githubusercontent.com/assets/25609243/23380706/7e7305fc-fd44-11e6-81f9-a7835c6ac6f2.jpeg)
