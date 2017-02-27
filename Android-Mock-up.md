@@ -49,10 +49,7 @@ src="https://cloud.githubusercontent.com/assets/25609243/23378960/c42cd00c-fd3d-
 height=480>
 
 9) He taps on her profile and follows her.
-<img 
-name="blank diagram "
-src="https://cloud.githubusercontent.com/assets/25609243/23378960/c42cd00c-fd3d-11e6-9900-0ecdc1ed39d8.jpeg"
-height=480>
+
 
 10) He looks at Michelle's concert history and taps on a Coldplay concert.
 
