@@ -27,7 +27,11 @@ height=600>
 6) He goes to the Recommendations and sees a list of concerts.
 
 7) He taps on one of the concerts and then selects "Will Attend".
-![7 registered user presses attend button - page 1](https://cloud.githubusercontent.com/assets/25609243/23378503/ffcae4f2-fd3b-11e6-86a1-a757b0c77e73.jpeg)
+<img 
+name="7 registered user presses attend button - page 1"
+src="https://cloud.githubusercontent.com/assets/25609243/23378503/ffcae4f2-fd3b-11e6-86a1-a757b0c77e73.jpeg"
+height=600>
+
 
 8) He remembers his friend Michelle who suggested the app and goes to Search and types her name.
 
