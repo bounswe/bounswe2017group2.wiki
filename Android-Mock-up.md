@@ -41,7 +41,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/6.R
 7) He taps on one of the concerts and then selects "Will Attend".
 <img 
 name="7 registered user presses attend button - page 1"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/7.Registered%20User%20presses%20'attend'%20button%20-%20Page%201.jpeg"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/7.Registered%20User%20presses%20'attend'%20button%20-%20Page%201.png"
 height=780>
 
 
@@ -57,7 +57,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/8.R
 
 <img 
 name="blank diagram "
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/9-10.Registered%20User%20Other%20Users%20Page-Josef%20-%20Page%201.jpeg"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/9-10.Registered%20User%20Other%20Users%20Page-Josef%20-%20Page%201.png"
 height=780>
 
 
@@ -65,7 +65,7 @@ height=780>
 
 <img 
 name="blank diagram "
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/11%20-%20Page%201.jpeg"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/11%20-%20Page%201.png"
 height=780>
 
 12) John goes to his profile page and creates a new concert.
