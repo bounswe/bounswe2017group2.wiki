@@ -3,7 +3,6 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 
 # The scenario
 1) John opens the Web application. He sees the main page for a non-registered user.
-![](https://www.dropbox.com/home?preview=1.+unregistereduser_mainpage+-+Page+1.jpeg)
 
 2) He searches a Maroon 5 concert. He clicks on one of the concerts that come up after the search.
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/mockup/2.%20unregistereduser_searchconcert.png)
