@@ -17,7 +17,7 @@ height=780>
 3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
 name=" unregistered concert page "
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/3.Concert%20Page%20-%20Page%201%20.png"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/3.Concert%20Page%20-%20Page%201.png"
 height=780>
 
 4) He signs up (and then automatically signs in and is taken to the main page).
@@ -71,7 +71,7 @@ height=780>
 12) John goes to his profile page and creates a new concert.
 <img 
 name="registered-user-profile-page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/12.%20Registered%20user%20profile%20-%20Page%201.jpeg"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/12.%20Registered%20user%20profile%20-%20Page%201.png"
 height=780>
 
 This is how John's profile looks like after his 1st month using the app:
