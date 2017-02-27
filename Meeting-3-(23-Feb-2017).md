@@ -37,3 +37,6 @@ Time: 17:00-18:45
 | Everyone      | Revise the requirements for the last time | 28 Feb 2017 - 10:00|
 | Bekir Burak Aslan    | Document Meeting #3 | 28 Feb 2017 - 10:00|
 | Elif Guler | Create appropriate Slack channels |  26 Feb 2017 - 10:00 |
+| Kemal Berk Kocabagli    | Create wiki pages for Mockups| 27 Feb 2017 - 20:00|
+| Everyone      | Revise and update the wiki pages for Mockups| 28 Feb 2017 - 10:00|
+
