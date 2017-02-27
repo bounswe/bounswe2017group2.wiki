@@ -17,7 +17,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/3.%20un
 4) He signs up (and then automatically signs in and is taken to the main page).
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/7.%20registereduser_profilepage%20-%20Page%201.jpeg">
+src="">
 
 
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
