@@ -1,4 +1,4 @@
-#Project Requirements (Draft 1)
+#Project Requirements (Revised after first set of feedback)
 
 ##Glossary
 - **User:** A person (hopefully not a bot!) who opens and uses the application on either Web or mobile platforms. Can be registered or non-registered.
