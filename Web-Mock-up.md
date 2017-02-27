@@ -34,5 +34,6 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 
 12) John goes to his profile page and creates a new concert.
+![registereduser_profilepagefilled - page 1](https://cloud.githubusercontent.com/assets/25609243/23381703/1a69b994-fd48-11e6-82b8-775ea658190b.jpeg)
 
 This is how John's profile looks like after his 1st month using the app:
