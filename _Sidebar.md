@@ -9,6 +9,8 @@
 
 # Project
 * [Requirements](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Web Mock-up](https://github.com/bounswe/bounswe2017group2/wiki/Web-Mock-up)
+* [Android Mock-up](https://github.com/bounswe/bounswe2017group2/wiki/Android-Mock-up)
 
 #Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
