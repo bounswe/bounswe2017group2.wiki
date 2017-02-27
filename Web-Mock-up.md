@@ -19,6 +19,8 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
 
 6) He goes to the Recommendations and sees a list of concerts.
+![8 notifications_page - page 1](https://cloud.githubusercontent.com/assets/25609243/23380706/7e7305fc-fd44-11e6-81f9-a7835c6ac6f2.jpeg)
+
 
 7) He clicks on one of the concerts and then selects "Will Attend".
 
