@@ -6,7 +6,11 @@
 - **Concert:** It is the same as a concert in real-life, but it is only just information about the concert stored and displayed in a page.
 - **Non-registered User:** A user who has not signed up to the application. Can anonymously browse pages but cannot create any kind of new content.
 - **Registered User:** A user who has signed up to the application. Has a profile page that includes personal information. Can benefit from all the features of the application.
+- **Profile picture:** A picture that can optionally be provided by a registered user. Will appear in the user's profile page, on the news feed of his followers upon an action of the user (attending a concert, commenting on a concert), by the comments he makes.
+- **Concert history:** A list of concerts a registered user has attended in the past.
+- **Will attend:** A list of concerts a registered user wishes to attend in the future.
 - **Tag:** Basically a piece of informative text a user associates with a concert. Remember Instagram #hashtags? Just like that!
+- **Comment:** A body of text written by a registered user. Can be posted in the comments section of a concert page. Can be upvoted or downvoted by other registered users.
 
 ##Functional Requirements
 
@@ -17,11 +21,11 @@
           - **1.1.1.2** Registered users shall stay signed-in until they logout.
           - **1.1.1.3** Users shall be able to use their social media accounts (Facebook, Twitter) to sign up. 
        - **1.1.2** Registered users shall have a personal profile page.
-          - **1.1.2.1** In each profile page, each user shall have a name, profile picture, age, gender.
+          - **1.1.2.1** In each profile page, each user shall have a name, profile picture, age, gender and location.
              - **1.1.2.1.1** Users shall enter these pieces of information when signing up. 
              - **1.1.2.1.2** Users shall be able to edit their profiles whenever they want to.
           - **1.1.2.2** In each profile page, each user shall be able to see his concert history, following/followers, liked artists and liked genres.
-             - **1.1.2.2.1** Users shall be able to see the concerts they will attend to and the concerts they attended in the concert history.
+             - **1.1.2.2.1** Users shall be able to see the concerts they will attend to and the concerts they have attended in the concert history.
        - **1.1.3** Registered users shall be able to follow other users.
           - **1.1.3.1** Users shall get notifications when a user they follow goes to a concert.
        - **1.1.4** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
