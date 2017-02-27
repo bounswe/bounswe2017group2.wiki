@@ -34,6 +34,7 @@ height=600>
 
 
 8) He remembers his friend Michelle who suggested the app and goes to Search and types her name.
+![blank diagram - page 1](https://cloud.githubusercontent.com/assets/25609243/23378960/c42cd00c-fd3d-11e6-9900-0ecdc1ed39d8.jpeg)
 
 9) He taps on her profile and follows her.
 
