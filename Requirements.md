@@ -14,6 +14,7 @@
     - **1.1** Registered Users
        - **1.1.1** Registered users shall be signed up.
           - **1.1.1.1** Registered users shall sign-in using their sign-up information. 
+          - **1.1.1.2** Registered users shall stay signed-in until they logout.
        - **1.1.2** Registered users shall have a personal profile page.
           - **1.1.2.1** In each profile page, each user shall have a name, profile picture, age, gender.
              - **1.1.2.1.1** Users shall enter these pieces of information when signing up. 
