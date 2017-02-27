@@ -13,13 +13,19 @@ height=480>
 <img 
 name="2 search page unregistered user - list page 1"
 src="https://cloud.githubusercontent.com/assets/25609243/23378004/8d12aaea-fd3a-11e6-9500-2403c6d8d3be.jpeg"
-height=600>
+height=480>
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
-![3 concert page 22222 - page 1](https://cloud.githubusercontent.com/assets/25609243/23378095/d73ef6d2-fd3a-11e6-9f67-a76b9651d97b.jpeg)
+<img 
+name=" concert page "
+src="https://cloud.githubusercontent.com/assets/25609243/23378095/d73ef6d2-fd3a-11e6-9f67-a76b9651d97b.jpeg"
+height=480>
 
 4) He signs up (and then automatically signs in and is taken to the main page).
-![4 unregistered sign up page - page 1](https://cloud.githubusercontent.com/assets/25609243/23378147/0caf3944-fd3b-11e6-9735-f16f419f0b53.jpeg)
+<img 
+name=" unregistered sign up page "
+src="(https://cloud.githubusercontent.com/assets/25609243/23378147/0caf3944-fd3b-11e6-9735-f16f419f0b53.jpeg"
+height=480>
 
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
 <img 
@@ -33,7 +39,7 @@ height=480>
 <img 
 name="7 registered user presses attend button - page 1"
 src="https://cloud.githubusercontent.com/assets/25609243/23378503/ffcae4f2-fd3b-11e6-86a1-a757b0c77e73.jpeg"
-height=600>
+height=480>
 
 
 8) He remembers his friend Michelle who suggested the app and goes to Search and types her name.
@@ -43,6 +49,10 @@ src="https://cloud.githubusercontent.com/assets/25609243/23378960/c42cd00c-fd3d-
 height=480>
 
 9) He taps on her profile and follows her.
+<img 
+name="blank diagram "
+src="https://cloud.githubusercontent.com/assets/25609243/23378960/c42cd00c-fd3d-11e6-9900-0ecdc1ed39d8.jpeg"
+height=480>
 
 10) He looks at Michelle's concert history and taps on a Coldplay concert.
 
