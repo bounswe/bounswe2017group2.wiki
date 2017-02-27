@@ -11,8 +11,11 @@ height=480
 align=left>
 
 2)  He taps on one of the concerts that come up after the search.
-![2 search page unregistered user - list page 1](https://cloud.githubusercontent.com/assets/25609243/23378004/8d12aaea-fd3a-11e6-9500-2403c6d8d3be.jpeg)
-
+<img 
+name="2 search page unregistered user - list page 1"
+src="https://cloud.githubusercontent.com/assets/25609243/23378004/8d12aaea-fd3a-11e6-9500-2403c6d8d3be.jpeg"
+height=480
+align=left>
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
 ![3 concert page 22222 - page 1](https://cloud.githubusercontent.com/assets/25609243/23378095/d73ef6d2-fd3a-11e6-9f67-a76b9651d97b.jpeg)
