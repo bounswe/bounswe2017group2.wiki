@@ -20,15 +20,15 @@
              - **1.1.2.1.2** Users shall be able to edit their profiles whenever they want to.
           - **1.1.2.2** In each profile page, each user shall be able to see his concert history, following/followers, liked artists and liked genres.
              - **1.1.2.2.1** Users shall be able to see the concerts they will attend to and the concerts they attended in the concert history.
-       - **1.1.2** Registered users shall be able to follow other users.
-          - **1.1.2.1** Users shall get notifications when a user they follow goes to a concert.
-       - **1.1.3** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
-       - **1.1.4** Users shall see and interact with concert pages.
-          - **1.1.4.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, rating and comments.
-          - **1.1.4.2** Users shall be able to create tags about genres, artist’s country of origin, etc. and add them to the concert page.
-          - **1.1.4.3** Users shall be able to rate a concert and comment on it.
-             - **1.1.4.3.1** Users shall be able to upvote/downvote comments.
-       - **1.1.5** Users should be able to report other users and false information (fake concert pages, fake tags, etc.)
+       - **1.1.3** Registered users shall be able to follow other users.
+          - **1.1.3.1** Users shall get notifications when a user they follow goes to a concert.
+       - **1.1.4** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
+       - **1.1.5** Users shall see and interact with concert pages.
+          - **1.1.5.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, rating and comments.
+          - **1.1.5.2** Users shall be able to create tags about genres, artist’s country of origin, etc. and add them to the concert page.
+          - **1.1.5.3** Users shall be able to rate a concert and comment on it.
+             - **1.1.5.3.1** Users shall be able to upvote/downvote comments.
+       - **1.1.6** Users should be able to report other users and false information (fake concert pages, fake tags, etc.)
 
     - **1.2** Non-Registered Users
        - **1.2.1** Non-registered users should be able to sign-up anytime.
