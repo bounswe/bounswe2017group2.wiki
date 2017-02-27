@@ -8,9 +8,6 @@ name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
 
 2) He searches a Maroon 5 concert. He clicks on one of the concerts that come up after the search.
-<img 
-name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
