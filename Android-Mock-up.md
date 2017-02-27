@@ -6,13 +6,12 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 1) John downloads and opens the Android application. He sees the main page for a non-registered user.He searches a Maroon 5 concert.
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/1.%20Unregistered%20User%20Main%20Page%20-%20List%20Page.jpeg"
->
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/1.%20Unregistered%20User%20Main%20Page%20-%20List%20Page.jpeg">
 
 2)  He taps on one of the concerts that come up after the search.
 <img 
 name="2 search page unregistered user - list page 1"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/2.%20Search%20Page%20Unregistered%20User%20-%20List%20Page.jpeg"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/1.%20Unregistered%20User%20Main%20Page%20-%20List%20Page.jpeg" 
 height=780>
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
