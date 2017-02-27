@@ -42,7 +42,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/7.%20re
 9) He clicks on her profile and follows her.
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/9.%20registereduser_profilepagefilled%20-%20Page%201.jpeg">
+src="">
 
 10) He looks at Josephine's concert history and clicks on a Coldplay concert.
 <img 
@@ -62,4 +62,4 @@ src="">
 This is how John's profile looks like after his 1st month using the app:
 <img 
 name="unregistered user main page"
-src="">
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/9.%20registereduser_profilepagefilled%20-%20Page%201.jpeg">
