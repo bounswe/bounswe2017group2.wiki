@@ -29,13 +29,13 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/4.u
 <img 
 name="registered user profile"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/5.%20Newly%20%20Created%20Profile%20Page%20-%20Page%201.jpeg"
-height=480>
+height=780>
 
 6) He goes to the Recommendations and sees a list of concerts.
 <img 
 name="7 registered user presses attend button - page 1"
 src="https://cloud.githubusercontent.com/assets/25609243/23378503/ffcae4f2-fd3b-11e6-86a1-a757b0c77e73.jpeg"
-height=480>
+height=780>
 
 7) He taps on one of the concerts and then selects "Will Attend".
 <img 
