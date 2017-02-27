@@ -8,33 +8,33 @@ name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
 
 2) He searches a Maroon 5 concert. He clicks on one of the concerts that come up after the search.
-
-3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
 name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/3.%20unregistereduser_concertsfound%20-%20Page%201.jpeg">
+3) He tries to post a comment in the concert page but fails since he is not registered.
+
 
 4) He signs up (and then automatically signs in and is taken to the main page).
-<img 
-name="unregistered user main page"
-src="">
-
-
-5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
-<img 
-name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/5.%20unregistereduser_signuppage%20-%20Page%201.jpeg">
-
-6) He goes to the Recommendations and sees a list of concerts.
 <img 
 name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/6.%20unregistereduser_signupfillin%20-%20Page%201.jpeg">
 
 
-7) He clicks on one of the concerts and then selects "Will Attend".
+5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/7.%20registereduser_profilepage%20-%20Page%201.jpeg">
+
+6) He goes to the Recommendations and sees a list of concerts.
 <img 
 name="unregistered user main page"
 src="">
+
+
+7) He clicks on one of the concerts and then selects "Will Attend".
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/KonsertPage%20-%20Page%201%20(1).jpeg">
 
 8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
 
