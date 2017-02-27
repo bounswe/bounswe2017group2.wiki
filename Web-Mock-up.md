@@ -1,1 +1,2 @@
-# We will put the web mock-up here.
+# Our user
+Meet John, a 21-year-old student who loves music and is playing the guitar himself. He frequently goes to concerts, but is desperate when it comes to finding them. Facebook he thinks is way too general, including all types of events. He also has a spotify account and a certain taste in music and he wishes that someone who knew him could just suggest him concerts. When he wanders around his college campus thoughtfully, he bumps into his friend Michelle. He opens up the situation to her and learns a new application called "Looking4Concerts". He takes out his laptop right away to give it a shot.
