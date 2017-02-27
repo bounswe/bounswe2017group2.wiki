@@ -61,7 +61,12 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/9-1
 height=780>
 
 
-11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
+11) He posts a comment in the concert page: "I like them so, so much..."
+
+<img 
+name="blank diagram "
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/11%20-%20Page%201.jpeg"
+height=780>
 
 12) John goes to his profile page and creates a new concert.
 
