@@ -18,7 +18,7 @@ height=480>
 3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
 name=" concert page "
-src="https://cloud.githubusercontent.com/assets/25609243/23382798/407188d4-fd4c-11e6-9622-59e64510b9c1.jpeg"
+src="https://cloud.githubusercontent.com/assets/25609243/23382893/a9714a0e-fd4c-11e6-9c82-370de5394e51.jpeg"
 height=480>
 
 4) He signs up (and then automatically signs in and is taken to the main page).
