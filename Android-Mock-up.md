@@ -11,6 +11,7 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
+![3 concert page 22222 - page 1](https://cloud.githubusercontent.com/assets/25609243/23378095/d73ef6d2-fd3a-11e6-9f67-a76b9651d97b.jpeg)
 
 4) He signs up (and then automatically signs in and is taken to the main page).
 
