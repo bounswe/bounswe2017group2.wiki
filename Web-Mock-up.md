@@ -62,4 +62,4 @@ src="">
 This is how John's profile looks like after his 1st month using the app:
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
+src="">
