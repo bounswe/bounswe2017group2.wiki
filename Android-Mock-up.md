@@ -22,7 +22,10 @@ height=600>
 ![4 unregistered sign up page - page 1](https://cloud.githubusercontent.com/assets/25609243/23378147/0caf3944-fd3b-11e6-9735-f16f419f0b53.jpeg)
 
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
-![9 registered user other users page - page 1](https://cloud.githubusercontent.com/assets/25609243/23378299/9a78a544-fd3b-11e6-91f8-0b658a7e8402.jpeg)
+<img 
+name="registered user other users page"
+src="https://cloud.githubusercontent.com/assets/25609243/23378299/9a78a544-fd3b-11e6-91f8-0b658a7e8402.jpeg"
+height=480>
 
 6) He goes to the Recommendations and sees a list of concerts.
 
