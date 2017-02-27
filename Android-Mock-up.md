@@ -59,3 +59,7 @@ height=480>
 12) John goes to his profile page and creates a new concert.
 
 This is how John's profile looks like after his 1st month using the app:
+<img 
+name="blank diagram "
+src="bounswe2017group2/mockup/5-12.Registered user profile - Page 1.png"
+height=480>
