@@ -35,14 +35,15 @@ height=780>
 6) He goes to the Recommendations and sees a list of concerts.
 
 <img 
-name="7 registered user presses attend button - page 1"
-src="https://cloud.githubusercontent.com/assets/25609243/23378503/ffcae4f2-fd3b-11e6-86a1-a757b0c77e73.jpeg"
+name="6 registered user presses attend button - page 1"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/6.Registered%20User%20Newsfeed%20(Notifications%20%252F%20Recommendations)%20Page%20-%20Page%201.jpeg"
 height=780>
 
 7) He taps on one of the concerts and then selects "Will Attend".
 <img 
 name="7 registered user presses attend button - page 1"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/6.Registered%20User%20Newsfeed%20(Notifications%20%252F%20Recommendations)%20Page%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/7.Registered%20User%20presses%20'attend'%20button%20-%20Page%201.jpeg"
+height=780>
 
 
 8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
