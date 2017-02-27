@@ -11,7 +11,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/1.%
 2)  He taps on one of the concerts that come up after the search.
 <img 
 name="2 search page unregistered user - list page 1"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/1.%20Unregistered%20User%20Main%20Page%20-%20List%20Page.jpeg" 
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/2.%20Search%20Page%20Unregistered%20User%20-%20List%20Page.jpeg" 
 height=780>
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
