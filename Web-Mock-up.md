@@ -9,6 +9,7 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 ![2 unregistereduser_searchconcert - page 1](https://cloud.githubusercontent.com/assets/25609243/23377489/de57b208-fd38-11e6-8c82-768d410665b5.jpeg)
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
+![3 unregistereduser_concertsfound - page 1 2](https://cloud.githubusercontent.com/assets/25609243/23377529/092d6586-fd39-11e6-86b4-c5d20a08070e.jpeg)
 
 4) He signs up (and then automatically signs in and is taken to the main page).
 
