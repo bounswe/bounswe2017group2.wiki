@@ -69,6 +69,10 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/11%
 height=780>
 
 12) John goes to his profile page and creates a new concert.
+<img 
+name="registered-user-profile-page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/12.%20Registered%20user%20profile%20-%20Page%201.jpeg"
+height=780>
 
 This is how John's profile looks like after his 1st month using the app:
 <img 
