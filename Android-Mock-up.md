@@ -60,6 +60,6 @@ height=480>
 
 This is how John's profile looks like after his 1st month using the app:
 <img 
-name="blank diagram "
-src="bounswe2017group2/mockup/5-12.Registered user profile - Page 1.png"
+name="registered-user-profile-page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/5-12.Registered%20user%20profile%20-%20Page%201.png"
 height=480>
