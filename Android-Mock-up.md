@@ -3,8 +3,28 @@
 Meet John, a 21-year-old student who loves music and is playing the guitar himself. He frequently goes to concerts, but is desperate when it comes to finding them. Facebook he thinks is way too general, including all types of events. He wants to be able to easily search for concerts. He also has a Spotify account and a certain taste in music and he wishes that someone who knew him could just suggest him concerts. When he wanders around his college campus thoughtfully, he bumps into his friend Michelle. He opens up the situation to her and finds out about a new application called **"Looking4Concerts"**. When he realizes that he had left his laptop at home, Michelle tells him that the application works on mobile too. He takes out his Android phone to get started.
 
 # The scenario
-1) John opens the Web application.
+1) John downloads and opens the Android application. He sees the main page for a non-registered user.
 
-2) He searches a Maroon 5 concert.
+2) He searches a Maroon 5 concert. He taps on one of the concerts that come up after the search.
 
-3) 
+3) He tries to post a comment in the concert page but fails since he is not registered.
+
+4) He signs up (and then automatically signs in and is taken to the main page).
+
+5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
+
+6) He goes to the Recommendations and sees a list of concerts.
+
+7) He taps on one of the concerts and then selects "Will Attend".
+
+8) He remembers his friend Michelle who suggested the app and goes to Search and types her name.
+
+9) He taps on her profile and follows her.
+
+10) He looks at Michelle's concert history and taps on a Coldplay concert.
+
+11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
+
+12) John goes to his profile page and creates a new concert.
+
+This is how John's profile looks like after his 1st month using the app:
