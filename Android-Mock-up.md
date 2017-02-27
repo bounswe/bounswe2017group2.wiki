@@ -13,7 +13,7 @@ height=480>
 <img 
 name="2 search page unregistered user - list page 1"
 src="https://cloud.githubusercontent.com/assets/25609243/23378004/8d12aaea-fd3a-11e6-9500-2403c6d8d3be.jpeg"
-height=480>
+height=600>
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
