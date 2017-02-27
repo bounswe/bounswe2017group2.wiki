@@ -36,8 +36,7 @@ height=780>
 
 <img 
 name="6 registered user presses attend button - page 1"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/6.Registered%20User%20Newsfeed%20(Notifications%20%252F%20Recommendations)%20Page%20-%20Page%201.jpeg"
-height=780>
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/6.Registered%20User%20Newsfeed%20(Notifications%20%252F%20Recommendations)%20Page%20-%20Page%201.jpeg">
 
 7) He taps on one of the concerts and then selects "Will Attend".
 <img 
