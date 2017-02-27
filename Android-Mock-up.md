@@ -53,8 +53,13 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/8.R
 
 9) He taps on her profile and follows her.
 
-
 10) He looks at Josephine's concert history and taps on a Coldplay concert.
+
+<img 
+name="blank diagram "
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/9-10.Registered%20User%20Other%20Users%20Page-Josef%20-%20Page%201.jpeg"
+height=780>
+
 
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 
