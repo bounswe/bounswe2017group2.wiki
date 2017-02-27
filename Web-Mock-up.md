@@ -8,35 +8,61 @@ name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
 
 2) He searches a Maroon 5 concert. He clicks on one of the concerts that come up after the search.
-![3 unregistereduser_concertsfound - page 1 3](https://cloud.githubusercontent.com/assets/25609243/23380347/12b68aec-fd43-11e6-989f-28cbe84bed22.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
 
 3) He tries to post a comment in the concert page but fails since he is not registered.
-![4 unregistereduser_concertpage - page 1 1](https://cloud.githubusercontent.com/assets/25609243/23380455/8c69fe64-fd43-11e6-915e-e76c8831a4e4.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
 
 4) He signs up (and then automatically signs in and is taken to the main page).
-![5 unregistereduser_signuppage - page 1](https://cloud.githubusercontent.com/assets/25609243/23380580/157a609a-fd44-11e6-9ef2-d4066dfb1768.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/4.%20unregistereduser_concertpage%20-%20Page%201.jpeg">
 
-![6 unregistereduser_signupfillin - page 1](https://cloud.githubusercontent.com/assets/25609243/23380504/c9f8bc70-fd43-11e6-9b93-57283eadba23.jpeg)
 
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
-![7 registereduser_profilepage - page 1](https://cloud.githubusercontent.com/assets/25609243/23381799/84f6d2b0-fd48-11e6-8460-e73c8def41f1.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/5.%20unregistereduser_signuppage%20-%20Page%201.jpeg">
 
 6) He goes to the Recommendations and sees a list of concerts.
-![8 notifications_page - page 1](https://cloud.githubusercontent.com/assets/25609243/23380706/7e7305fc-fd44-11e6-81f9-a7835c6ac6f2.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/6.%20unregistereduser_signupfillin%20-%20Page%201.jpeg">
 
 
 7) He clicks on one of the concerts and then selects "Will Attend".
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/7.%20registereduser_profilepage%20-%20Page%201.jpeg">
 
 8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
 
+
 9) He clicks on her profile and follows her.
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/9.%20registereduser_profilepagefilled%20-%20Page%201.jpeg">
 
 10) He looks at Josephine's concert history and clicks on a Coldplay concert.
-![josephine_profilepage_filled - page 1](https://cloud.githubusercontent.com/assets/25609243/23381592/ba0934bc-fd47-11e6-8da0-d508ed03454e.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/10.%20josephine_profilepage_filled%20-%20Page%201.jpeg">
 
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/11.%20registereduser_createconcert%20-%20Page%201.jpeg">
 
 12) John goes to his profile page and creates a new concert.
-![registereduser_profilepagefilled - page 1](https://cloud.githubusercontent.com/assets/25609243/23381703/1a69b994-fd48-11e6-82b8-775ea658190b.jpeg)
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
 
 This is how John's profile looks like after his 1st month using the app:
+<img 
+name="unregistered user main page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
