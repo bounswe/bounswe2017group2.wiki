@@ -3,7 +3,7 @@ Location: Skype
 
 Date: 27 February 2017 
 
-Time: 22:00-23:45
+Time: 22:00-02:30
 
 ## Attendees
 - Kemal Berk Kocabagli
