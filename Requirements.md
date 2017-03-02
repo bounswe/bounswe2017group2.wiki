@@ -54,7 +54,7 @@
    - **2.1** User
       - **2.1.1** System shall save the user's login information, concert history, liked artists liked genres, followers and the users they follow. 
       - **2.1.2** System shall check whether each user e-mail is unique.
-      - **2.1.3** When a user is signing up, system shall require a name, an age and a gender. Adding a profile picture should be optional.
+      - **2.1.3** When a user is signing up, system shall require a name, an email adress and a password. Adding a profile picture, age and gender should be optional.
    - **2.2** Concert Page
       - **2.2.1** System shall require information about the artist, venue and concert date during the creation of a concert page.
       - **2.2.2** System should decide on the sorting order of comments based on the upvotes/downvotes.   
