@@ -57,7 +57,7 @@ src="">
 12) John goes to his profile page and creates a new concert.
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/11.%20registereduser_createconcert%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/11.%20registereduser_createconcert%20-%20Page%201.png">
 
 This is how John's profile looks like after his 1st month using the app:
 <img 
