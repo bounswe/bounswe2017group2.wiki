@@ -44,7 +44,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/Konsert
 name="unregistered user main page"
 src="">
 
-10) He looks at Josephine's concert history and clicks on a Coldplay concert.
+10) He looks at Josephine's concert history and clicks on a Pink concert.
 <img 
 name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/10.%20josephine_profilepage_filled%20-%20Page%201.jpeg">
