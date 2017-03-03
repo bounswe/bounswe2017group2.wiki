@@ -76,5 +76,5 @@ height=780>
 This is how John's profile looks like after his 1st month using the app:
 <img 
 name="registered-user-profile-page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/5-12.Registered%20user%20profile%20-%20Page%201.png"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Android/12.%20Registered%20user%20profile%20-%20Page%201.png"
 height=780>
