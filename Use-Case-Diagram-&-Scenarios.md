@@ -119,7 +119,7 @@ Steps:
    - Liked Genres
    - Biography
    - Change Password
--  User will press the "Save Changings" button when he is done.
+-  User will press the "Save Changes" button when he is done.
 
 Postconditions:
 
