@@ -300,3 +300,63 @@ Steps:
 Postconditions:
 
 None
+
+##Use Case 13: Rate Concerts
+
+Actors: Registered users
+
+Goal: Rating a concert to give a general idea about admiration of people interested in that concert
+
+Preconditions:
+
+Being logged in
+
+Steps:
+
+- User will go through steps indicated in user case 2 to open up the concert page, that is ; either by searching for it or clicking the page link found on the web.
+- User will be able to rate the concert on a certain scale, which is going to be determined later.
+
+Postconditions:
+
+None
+
+##Use Case 14: Comment on Concerts
+
+Actors: Registered users
+
+Goal: Commenting on concerts to build a communication network among users interested in that concert
+
+Preconditions:
+
+Being logged in
+
+Steps:
+
+- User will go through steps indicated in user case 2 to open up the concert page, that is ; either by searching for it or clicking the page link found on the web.
+- User will click on 'Leave a comment' button and type his comment in the designated box.
+- User will click on the submit button after he is done writing his comment.
+
+Postconditions:
+
+None
+
+##Use Case 15: Upvote/Downvote Comments
+
+Actors: Registered users
+
+Goal: Upvoting/Downvoting comments of other users to make important or useful information appear at the top of comment section and prevent comments containing false information to mislead other users
+
+Preconditions:
+
+Being logged in
+
+Steps:
+
+- User will go through steps indicated in user case 2 to open up the concert page
+- User will see the comments about that concert in the comment section
+- User will click on the upvote button near a comment he likes or he finds useful
+- User will click on the downvote button near a comment he finds disturbing or misleading
+
+Postconditions:
+
+None
