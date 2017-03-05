@@ -58,3 +58,32 @@ Steps:
 Postconditions:
 
 none 
+
+##Use Case 3: View Profile Page
+
+Actors: Registered users, Unregistered users
+
+Goal: View a profile page.
+
+Preconditions:
+
+none
+
+Steps:
+
+- User will open up the concert page, either by searching for it or clicking the page link found on the web.
+- User will see the following details about the concert:
+   - Venue
+   - Concert Info
+   - Concert Name
+   - Ticket Price
+   - Concert Date
+   - Artist(s)
+   - Tag(s)
+   - Report Section
+   - Rating
+   - Comments Section
+
+Postconditions:
+
+none 
