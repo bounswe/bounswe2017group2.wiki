@@ -124,3 +124,25 @@ Steps:
 Postconditions:
 
 none 
+
+##Use Case 5: Search Another User
+
+Actors: Registered users, Unregistered users
+
+Goal: View another users profile.
+
+Preconditions:
+
+none
+
+Steps:
+
+- User will open up the search page.
+- User will see the following details about the user search page:
+   - User name
+-  User will press the "Search" button when he is done.
+- After pressing the button,user will be able to see the searched profile page.
+
+Postconditions:
+
+-You can report and comment on searched persons profile page if you are a registered user.
