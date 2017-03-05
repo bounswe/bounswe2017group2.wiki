@@ -93,7 +93,7 @@ none
 
 ##Use Case 4: Edit Account
 
-Actors: Registered users
+Actor: Registered users
 
 Goal: Change the Profile Account Features.
 
