@@ -212,7 +212,7 @@ Being a registered user
 Steps:
 
 - User will click the "Sign-in" button to be redirected to the sign-in page.
-- User will sign-in to their social media account that they used for sign-up. If not,
+- User will sign-in to his social media account that he used for sign-up. If not,
 - User will sign in by filling in:
   - E-mail address
   - Password
