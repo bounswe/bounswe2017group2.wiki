@@ -175,3 +175,70 @@ Postconditions:
 
 none 
 
+##Use Case 7: Registration/Sign-up
+
+Actors: Unregistered users
+
+Goal: Create a Looking4Concerts account
+
+Preconditions:
+
+none
+
+Steps:
+
+- User will click the "Sign-up" button to be redirected to the sign-up page.
+- User will sign-up using an existing social media account. If not,
+- User will fill in the required fields:
+  - Name
+  - E-mail address
+  - Password
+- After filling in, he will click the "Create Account" button.
+
+Postconditions:
+
+User will become a registered user. 
+
+##Use Case 8: Sign-in
+
+Actors: Registered users
+
+Goal: Sign in to the Looking4Concerts account
+
+Preconditions:
+
+Being a registered user
+
+Steps:
+
+- User will click the "Sign-in" button to be redirected to the sign-in page.
+- User will sign-in to their social media account that they used for sign-up. If not,
+- User will sign in by filling in:
+  - E-mail address
+  - Password
+- After filling in, he will click the "Sign in" button.
+
+Postconditions:
+
+User will become logged in. 
+
+##Use Case 9: Get Recommendations
+
+Actors: Registered users
+
+Goal: Get recommendations to find a concert that suits the user's musical taste
+
+Preconditions:
+
+Being logged in
+
+Steps:
+
+- User will click the "Newsfeed" button to be redirected to the Newsfeed.
+- User will see recommended concerts under the recommendations section.
+
+Postconditions:
+
+User might attend to one of the recommended concerts. 
+
+
