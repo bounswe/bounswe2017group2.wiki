@@ -147,7 +147,7 @@ Postconditions:
 
 -You can report and comment on searched persons profile page if you are a registered user.
 
-##Use Case 3: Search Concert
+##Use Case 6: Search Concert
 
 Actors: Registered users, Unregistered users
 
