@@ -239,3 +239,64 @@ Steps:
 Postconditions:
 
 - User might attend to one of the recommended concerts. 
+
+
+##Use Case 10: Get Notifications
+
+Actors: Registered users
+
+Goal: Get notifications from followed users.
+
+Preconditions:
+
+Being logged in
+
+Steps:
+- User will click the "Newsfeed" button on top bar to go to the Newsfeed.
+- User will click the "Notifications" button to be redirected to the Notifications feed.
+- User will see the recent actions of followed users under the notifications section.
+
+Postconditions:
+
+User might attend to a concert which one of the followed users attends to. 
+
+
+
+##Use Case 11: Follow Another User 
+
+Actors: Registered users  
+
+Goal: Follow a registered user which is a friend of the user or someone that have musical taste similar to the user's.
+
+Preconditions: 
+
+Being logged in
+
+Steps: 
+
+- User will search a user by his / her name then clicks his / her link or clicks his / her link from a concert attendees section. 
+- In the page of the viewed user clicks on the follow button. 
+
+Postconditions: 
+
+User might see notifications from the newly followed users activities.  
+
+
+##Use Case 12: Report Other Users
+
+Actors: Registered users
+
+Goal: Reporting frequently misdirecting users to prevent them giving false info, or users that post unappropriate content. 
+
+Preconditions:
+
+Being logged in
+
+Steps:
+
+- User will go to misdirecting users profile page via use case 3.
+- On that profile page the user clicks on the report button. 
+
+Postconditions:
+
+None
