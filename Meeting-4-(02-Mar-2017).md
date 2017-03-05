@@ -19,6 +19,8 @@ Time: 17:00-18:45
 - We decided on how will we do our diagram.
 - Every person will create 3 cases.
 - We took a selfie.
+![whatsapp image 2017-03-05 at 22 54 08](https://cloud.githubusercontent.com/assets/25609243/23590787/127f22d6-01ef-11e7-9a58-a52014720024.jpeg)
+
 
 
 # Action items
