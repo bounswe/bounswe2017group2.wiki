@@ -90,3 +90,37 @@ Steps:
 Postconditions:
 
 none 
+
+##Use Case 4: Edit Account
+
+Actors: Registered users
+
+Goal: Change the Profile Account Features.
+
+Preconditions:
+
+- User must be logged in.
+
+Steps:
+
+- User will open the profile page he will view.
+- User will press the "Edit Account" button on his profile page.
+- User will see the following details about the profile:
+   - Name
+   - Profile Picture
+   - Gender
+   - Age
+   - Location
+   - Following
+   - Followers
+   - Will Attend Section
+   - Concert History
+   - Liked Artists
+   - Liked Genres
+   - Biography
+   - Change Password
+-  User will press the "Save Changings" button when he is done.
+
+Postconditions:
+
+none 
