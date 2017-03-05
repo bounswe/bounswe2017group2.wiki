@@ -85,7 +85,7 @@ Steps:
    - Liked Artists
    - Liked Genres
    - Biography
-- If the user is viewing another users account, he will see a report button.
+- If the user is viewing another user's profile page, he will see a report button.
 
 Postconditions:
 
