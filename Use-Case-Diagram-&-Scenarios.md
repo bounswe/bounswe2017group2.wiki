@@ -71,18 +71,20 @@ none
 
 Steps:
 
-- User will open up the concert page, either by searching for it or clicking the page link found on the web.
-- User will see the following details about the concert:
-   - Venue
-   - Concert Info
-   - Concert Name
-   - Ticket Price
-   - Concert Date
-   - Artist(s)
-   - Tag(s)
-   - Report Section
-   - Rating
-   - Comments Section
+- User will open the profile page he will view.
+- User will see the following details about the profile:
+   - Name
+   - Profile Picture
+   - Gender
+   - Age
+   - Location
+   - Following
+   - Followers
+   - Will Attend Section
+   - Concert History
+   - Liked Artists
+   - Liked Genres
+   - Biography
 
 Postconditions:
 
