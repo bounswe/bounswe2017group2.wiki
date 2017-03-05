@@ -5,7 +5,7 @@ To see in detail, open the image in a new tab.
 
 ##Use Case 1: Create Concerts
 
-Actor: Registered users
+Actor: Registered user
 
 Goal: Create a page for a concert.
 
@@ -32,7 +32,7 @@ Postconditions:
 
 ##Use Case 2: View Concert Page
 
-Actors: Registered users, Unregistered users
+Actors: Registered user, Unregistered user
 
 Goal: View a concert page.
 
@@ -61,7 +61,7 @@ none
 
 ##Use Case 3: View Profile Page
 
-Actors: Registered users, Unregistered users
+Actors: Registered user, Unregistered user
 
 Goal: View a profile page.
 
@@ -93,9 +93,9 @@ none
 
 ##Use Case 4: Edit Account
 
-Actor: Registered users
+Actor: Registered user
 
-Goal: Change the Profile Account Features.
+Goal: Change the profile account features.
 
 Preconditions:
 
@@ -103,9 +103,8 @@ Preconditions:
 
 Steps:
 
-- User will open the profile page he will view.
 - User will press the "Edit Account" button on his profile page.
-- User will see the following details about the profile:
+- User will edit one or more of the following details about the profile:
    - Name
    - Profile Picture
    - Gender
@@ -127,9 +126,9 @@ none
 
 ##Use Case 5: Search Another User
 
-Actors: Registered users, Unregistered users
+Actors: Registered user, Unregistered user
 
-Goal: View another users profile.
+Goal: Search for another user.
 
 Preconditions:
 
@@ -137,21 +136,20 @@ none
 
 Steps:
 
-- User will open up the search page.
-- User will see the following details about the user search page:
-   - User name
--  User will press the "Search" button when he is done.
-- After pressing the button,user will be able to see the searched user profile page.
+- User will click on the search bar.
+- User will enter the name of the user he would like to search for.
+- User will press the "Search" button when he is done.
+- After pressing the button, user will see other user's accounts with the searched user's name.
 
 Postconditions:
 
--You can report and comment on searched persons profile page if you are a registered user.
+- User will find the user he was searching for.
 
 ##Use Case 6: Search Concert
 
-Actors: Registered users, Unregistered users
+Actors: Registered user, Unregistered user
 
-Goal: Search concert with different tags
+Goal: Search for a concert.
 
 Preconditions:
 
@@ -159,27 +157,28 @@ none
 
 Steps:
 
-- User will open the search a concert.
-- User will see the following details about the concert:
-   - Search by name
-   - Search by artist
+- User will click on the search bar.
+- User will be able to select one or more of the following:
+   - Search by Name
+   - Search by Artist(s)
    - Search by Venue
    - Search by Date
    - Search by Tags
    - Search by Location
    - Search by Price Range
-- User will press the "Search Concert" button when he is done.
-- After pressing the button,user will be able to see the concerts according to tags.
+- User will enter the words he wants to search for according to his selections.
+- User will press the "Search" button when he is done.
+- After pressing the button, user will be able to see the concerts he was searching for.
 
 Postconditions:
 
-none 
+- User will find the concert he was searching for.
 
 ##Use Case 7: Registration/Sign-up
 
-Actors: Unregistered users
+Actor: Unregistered user
 
-Goal: Create a Looking4Concerts account
+Goal: Create a Looking4Concerts account.
 
 Preconditions:
 
@@ -188,31 +187,31 @@ none
 Steps:
 
 - User will click the "Sign-up" button to be redirected to the sign-up page.
-- User will sign-up using an existing social media account. If not,
 - User will fill in the required fields:
   - Name
   - E-mail address
   - Password
+- If the user will sign-up using an existing social media account, he will press the relevant social media icon and fill in the required field:
+   - Password
 - After filling in, he will click the "Create Account" button.
 
 Postconditions:
 
-User will become a registered user. 
+- User will become a registered user. 
 
 ##Use Case 8: Sign-in
 
-Actors: Registered users
+Actor: Registered user
 
-Goal: Sign in to the Looking4Concerts account
+Goal: Sign in to the Looking4Concerts account.
 
 Preconditions:
 
-Being a registered user
+- Being a registered user
 
 Steps:
 
 - User will click the "Sign-in" button to be redirected to the sign-in page.
-- User will sign-in to his social media account that he used for sign-up. If not,
 - User will sign in by filling in:
   - E-mail address
   - Password
@@ -220,17 +219,17 @@ Steps:
 
 Postconditions:
 
-User will become logged in. 
+- User will become logged in. 
 
 ##Use Case 9: Get Recommendations
 
-Actors: Registered users
+Actor: Registered user
 
-Goal: Get recommendations to find a concert that suits the user's musical taste
+Goal: Get recommendations to find a concert that suits the user's musical taste.
 
 Preconditions:
 
-Being logged in
+- User must be logged in.
 
 Steps:
 
@@ -239,6 +238,4 @@ Steps:
 
 Postconditions:
 
-User might attend to one of the recommended concerts. 
-
-
+- User might attend to one of the recommended concerts. 
