@@ -20,7 +20,6 @@ Time: 17:00-18:45
 - Every person will create 3 cases.
 - We took a selfie.
 
-![meeting 4]
 
 # Action items
 | Who        | What           | (until) When  |
