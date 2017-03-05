@@ -141,8 +141,37 @@ Steps:
 - User will see the following details about the user search page:
    - User name
 -  User will press the "Search" button when he is done.
-- After pressing the button,user will be able to see the searched profile page.
+- After pressing the button,user will be able to see the searched user profile page.
 
 Postconditions:
 
 -You can report and comment on searched persons profile page if you are a registered user.
+
+##Use Case 3: Search Concert
+
+Actors: Registered users, Unregistered users
+
+Goal: Search concert with different tags
+
+Preconditions:
+
+none
+
+Steps:
+
+- User will open the search a concert.
+- User will see the following details about the concert:
+   - Search by name
+   - Search by artist
+   - Search by Venue
+   - Search by Date
+   - Search by Tags
+   - Search by Location
+   - Search by Price Range
+- User will press the "Search Concert" button when he is done.
+- After pressing the button,user will be able to see the concerts according to tags.
+
+Postconditions:
+
+none 
+
