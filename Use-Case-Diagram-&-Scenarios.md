@@ -5,7 +5,7 @@ To see in detail, open the image in a new tab.
 
 ##Use Case 1: Create Concerts
 
-Actor(s): Registered users
+Actor: Registered users
 
 Goal: Create a page for a concert.
 
@@ -16,8 +16,45 @@ Preconditions:
 Steps:
 
 - User will press the "Create A Concert" button on his profile page.
--  
+- User will enter the following details about the concert:
+   - Venue
+   - Concert Info
+   - Concert Name
+   - Ticket Price
+   - Concert Date
+   - Artist(s)
+- User will create tags for the concert.
+- User will press the "Publish" button when he is done.
+
 Postconditions:
 
-The unregistered user becomes a registered user.
-User shall be able to log in to the system.
+- Other users will be able to view, comment, rate and report information on the new concert page. 
+
+##Use Case 2: View Concert Page
+
+Actors: Registered users, Unregistered users
+
+Goal: View a concert page.
+
+Preconditions:
+
+none
+
+Steps:
+
+- User will open up the concert page, either by searching for it or clicking the page link found on the web.
+- User will see the following details about the concert:
+   - Venue
+   - Concert Info
+   - Concert Name
+   - Ticket Price
+   - Concert Date
+   - Artist(s)
+   - Tag(s)
+   - Report Section
+   - Rating
+   - Comments Section
+
+Postconditions:
+
+none 
