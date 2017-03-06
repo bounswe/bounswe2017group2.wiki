@@ -383,3 +383,23 @@ Steps:
 Postconditions:
 
 None
+
+##Use Case 17: Reporting Concert Informations
+
+Actors: Registered users
+
+Goal: Some malicious people may give incorrect information. To prevent this information pollution, report system will function.
+
+Preconditions:
+
+- Being Registered User
+
+Steps:
+
+- Users will see incorrect information.
+- Users will report the concert. 
+- If number of reports exceed the limit, the concert page will be automatically removed.
+
+Postconditions:
+
+None
