@@ -14,7 +14,7 @@ Time: 17:00-18:45
 - Enes Hecan
 
 # What did we do?
-- We decided what we will change our Mock-up according to our customer's request.
+- We decided what we will change in our Mock-ups according to our customer's request.
 - We brainstormed and created the first draft of our user diagram.
 - Every person will create 3 use-cases.
 - We took a selfie.
