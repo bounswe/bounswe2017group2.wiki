@@ -384,7 +384,7 @@ Postconditions:
 
 None
 
-##Use Case 17: Reporting Concert Informations
+##Use Case 17: Reporting Concert Information
 
 Actors: Registered users
 
