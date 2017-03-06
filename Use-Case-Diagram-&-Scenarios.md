@@ -362,29 +362,7 @@ Postconditions:
 None
 
 
-
-##Use Case 16: Social Media Integration
-
-Actors: Unregistered users
-
-Goal: Social Media integration will help the user to enter the system easily as a registered user. User does not have to fill the registration informations such as e-mail, password, username etc.
-
-Preconditions:
-
-User should have a Facebook account.
-
-Steps:
-
-- User will try to comment or give vote but s/he will not be able to do this.
-- User should register the system.
-- In 'Sign In' page, there will be an option as "Login with Facebook".
-- User will easily enter the application via his/her Facebook account.
-
-Postconditions:
-
-None
-
-##Use Case 17: Reporting Concert Information
+##Use Case 16: Reporting Concert Information
 
 Actors: Registered users
 
