@@ -21,7 +21,7 @@ Time: 17:00-18:45
 - Revised the use case diagrams, corrected the errors we found.
 - We took a selfie.
 
-![whatsapp image 2017-03-05 at 22 54 08](https://cloud.githubusercontent.com/assets/25609243/23590787/127f22d6-01ef-11e7-9a58-a52014720024.jpeg)
+![image](https://cloud.githubusercontent.com/assets/25616520/23836584/4992cf40-0783-11e7-924e-df0d4543b8ed.png)
 
 # Action Groups
 |Group1       | Group2           | Group3  |
