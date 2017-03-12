@@ -29,8 +29,8 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/7.%20re
 
 6) He goes to the Recommendations and sees a list of concerts.
 <img 
-name="unregistered user main page"
-src="">
+name="recommendation and notification"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/8.%20notifications_page%20-%20Page%201.jpeg">
 
 
 7) He clicks on one of the concerts and then selects "Will Attend".
