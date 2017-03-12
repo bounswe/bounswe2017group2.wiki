@@ -1,0 +1,46 @@
+# Details
+Location: BM Lounge, Bogazici University North Campus
+
+Date: 09 March 2017 
+
+Time: 17:00-18:45
+
+## Attendees
+- Kemal Berk Kocabagli
+- Elif Guler
+- Bekir Burak Aslan
+- Haluk Alper Karaevli
+- Oguzhan Goller
+- Enes Hecan
+- Furkan Şenharputlu
+
+# What did we do?
+- Determined the classes we need for our class diagram.
+- Divided class' creations to three groups.
+- Thought thoroughly about the sequence diagrams. 
+- Revised the use case diagrams, corrected the errors we found.
+- We took a selfie.
+
+![whatsapp image 2017-03-05 at 22 54 08](https://cloud.githubusercontent.com/assets/25609243/23590787/127f22d6-01ef-11e7-9a58-a52014720024.jpeg)
+
+# Action Groups
+|Group1       | Group2           | Group3  |
+|:-------------:|:-------------:|:-----------------:|
+|Kemal Berk Kocabağlı | Enes Hecan | Haluk Alper Karaevli |
+|Furkan Şenharputlu| Oğuzhan Göller | Elif Güler |
+| | |  Bekir Berk Aslan|
+
+# Action items
+| Who        | What           | (until) When  |
+|:-------------:|:-------------:|:-----------------:|
+| Group 1  | Do 'Create concert' sequence diagram| 14 Mar 2017 - 10:00|
+| Group 1    | Do Registered User, Concert Class Diagram | 14 Mar 2017 - 10:00|
+| Group 2 | Do 'Search Users' sequence diagram |  14 Mar 2017 - 10:00 |
+| Group 2 | Do Report system Class Diagram | 14 Mar 2017 - 10:00|
+| Group 3 | Do 'Search Concert' sequence diagram |  14 Mar 2017 - 10:00 |
+| Group 3 | Do System, Comment, Tag Class Diagrams | 14 Mar 2017 - 10:00|
+| Haluk Alper Karaevli| Revision of android mockup| 14 Mar 2017 - 10:00|
+|Bekir Burak Aslan, Enes Hecan, Oğuzhan Göller| Revision of web mockup| 14 Mar 2017 - 10:00
+| Kemal Berk Kocabağlı| Write a scenario for use case| 14 Mar 2017 - 10:00|
+| Furkan Şenharputlu| Write a scenario for use case | 14 Mar 2017 - 10:00|
+
