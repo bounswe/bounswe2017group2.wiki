@@ -1,8 +1,6 @@
 To see in detail, open the image in a new tab.
 ![Use Case Diagram](https://www.lucidchart.com/publicSegments/view/511eaebc-b683-4eff-b212-090007b37f14/image.jpeg)
 
-#Use Case Scenarios
-
 ##Use Case 1: Create Concerts
 
 Actor: Registered user
