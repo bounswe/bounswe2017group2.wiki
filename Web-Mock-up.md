@@ -12,7 +12,9 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/1.%20un
 name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/3.%20unregistereduser_concertsfound%20-%20Page%201.jpeg">
 3) He tries to post a comment in the concert page but fails since he is not registered.
-
+<img 
+name="unregistered user comment page"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/concert%20page%20-%20Page%201.jpeg">
 
 4) He signs up (and then automatically signs in and is taken to the main page).
 <img 
