@@ -55,7 +55,7 @@ Steps:
 
 Postconditions:
 
-none 
+- Registered Users will be able to edit the concert page, report concert info and report system merge. 
 
 ##Use Case 3: View Profile Page
 
@@ -70,7 +70,7 @@ none
 Steps:
 
 - User will open the profile page he will view.
-- User will see the following details about the profile:
+- Registered User will see the following details about the profile:
    - Name
    - Profile Picture
    - Gender
@@ -83,46 +83,14 @@ Steps:
    - Liked Artists
    - Liked Genres
    - Biography
-- If the user is viewing another user's profile page, he will see a report button.
-
-Postconditions:
-
-none 
-
-##Use Case 4: Edit Account
-
-Actor: Registered user
-
-Goal: Change the profile account features.
-
-Preconditions:
-
-- User must be logged in.
-
-Steps:
-
-- User will press the "Edit Account" button on his profile page.
-- User will edit one or more of the following details about the profile:
+- Unregistered User will see the following details about the profile:
    - Name
-   - Profile Picture
-   - Gender
-   - Age
-   - Location
-   - Following
-   - Followers
-   - Will Attend Section
-   - Concert History
-   - Liked Artists
-   - Liked Genres
-   - Biography
-   - Change Password
--  User will press the "Save Changes" button when he is done.
 
 Postconditions:
 
-none 
+- Registered Users will be able to edit their account if they are viewing their own profile page, and report a user if they are viewing another user's profile page.
 
-##Use Case 5: Search Another User
+##Use Case 4: Search Another User
 
 Actors: Registered user, Unregistered user
 
@@ -143,7 +111,7 @@ Postconditions:
 
 - User will find the user he was searching for.
 
-##Use Case 6: Search Concert
+##Use Case 5: Search Concert
 
 Actors: Registered user, Unregistered user
 
@@ -172,7 +140,7 @@ Postconditions:
 
 - User will find the concert he was searching for.
 
-##Use Case 7: Registration/Sign-up
+##Use Case 6: Registration/Sign-up
 
 Actor: Unregistered user
 
@@ -197,7 +165,7 @@ Postconditions:
 
 - User will become a registered user. 
 
-##Use Case 8: Sign-in
+##Use Case 7: Sign-in
 
 Actor: Registered user
 
@@ -219,7 +187,7 @@ Postconditions:
 
 - User will become logged in. 
 
-##Use Case 9: Get Recommendations
+##Use Case 8: Get Recommendations
 
 Actor: Registered user
 
@@ -238,29 +206,7 @@ Postconditions:
 
 - User might attend to one of the recommended concerts. 
 
-
-##Use Case 10: Get Notifications
-
-Actors: Registered users
-
-Goal: Get notifications from followed users.
-
-Preconditions:
-
-Being logged in
-
-Steps:
-- User will click the "Newsfeed" button on top bar to go to the Newsfeed.
-- User will click the "Notifications" button to be redirected to the Notifications feed.
-- User will see the recent actions of followed users under the notifications section.
-
-Postconditions:
-
-User might attend to a concert which one of the followed users attends to. 
-
-
-
-##Use Case 11: Follow Another User 
+##Use Case 9: Follow Another User 
 
 Actors: Registered users  
 
@@ -268,7 +214,7 @@ Goal: Follow a registered user which is a friend of the user or someone that hav
 
 Preconditions: 
 
-Being logged in
+- Being logged in
 
 Steps: 
 
@@ -277,105 +223,22 @@ Steps:
 
 Postconditions: 
 
-User might see notifications from the newly followed users activities.  
+- User will get notifications about the newly followed users activities.  
 
-
-##Use Case 12: Report Other Users
-
+##Use Case 12: Mark A Concert As Attended/Will Attend
 Actors: Registered users
 
-Goal: Reporting frequently misdirecting users to prevent them giving false info, or users that post unappropriate content. 
+Goal: Marking a concert as attended or will attend 
 
 Preconditions:
 
-Being logged in
+- Being logged in
 
 Steps:
 
-- User will go to misdirecting users profile page via use case 3.
-- On that profile page the user clicks on the report button. 
+- User will go to the concert page that they are going to mark themselves.
+- If the concert date hasn't arrived yet, user will click the "Will Attend" button. Else, user will click the "Attended" button.
 
 Postconditions:
 
-None
-
-##Use Case 13: Rate Concerts
-
-Actors: Registered users
-
-Goal: Rating a concert to give a general idea about admiration of people interested in that concert
-
-Preconditions:
-
-Being logged in
-
-Steps:
-
-- User will go through steps indicated in user case 2 to open up the concert page, that is ; either by searching for it or clicking the page link found on the web.
-- User will be able to rate the concert on a certain scale, which is going to be determined later.
-
-Postconditions:
-
-None
-
-##Use Case 14: Comment on Concerts
-
-Actors: Registered users
-
-Goal: Commenting on concerts to build a communication network among users interested in that concert
-
-Preconditions:
-
-Being logged in
-
-Steps:
-
-- User will go through steps indicated in user case 2 to open up the concert page, that is ; either by searching for it or clicking the page link found on the web.
-- User will click on 'Leave a comment' button and type his comment in the designated box.
-- User will click on the submit button after he is done writing his comment.
-
-Postconditions:
-
-None
-
-##Use Case 15: Upvote/Downvote Comments
-
-Actors: Registered users
-
-Goal: Upvoting/Downvoting comments of other users to make important or useful information appear at the top of comment section and prevent comments containing false information to mislead other users
-
-Preconditions:
-
-Being logged in
-
-Steps:
-
-- User will go through steps indicated in user case 2 to open up the concert page
-- User will see the comments about that concert in the comment section
-- User will click on the upvote button near a comment he likes or he finds useful
-- User will click on the downvote button near a comment he finds disturbing or misleading
-
-Postconditions:
-
-None
-
-
-##Use Case 16: Reporting Concert Information
-
-Actors: Registered users
-
-Goal: Some malicious people may give incorrect information. To prevent this information pollution, report system will function.
-
-Preconditions:
-
-- Being Registered User
-
-Steps:
-
-- Users will see incorrect information.
-- Users will report the concert. 
-- If number of reports exceed the limit, the concert page will be automatically removed.
-
-Postconditions:
-
-None
+- User will be able to rate and comment on the concert. User can also upvote/downvote comments.
