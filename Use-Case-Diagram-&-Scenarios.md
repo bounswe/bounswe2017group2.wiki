@@ -1,5 +1,5 @@
 To see in detail, open the image in a new tab.
-![Use Case Diagram](https://www.lucidchart.com/publicSegments/view/511eaebc-b683-4eff-b212-090007b37f14/image.jpeg)
+![Use Case Diagram](https://www.lucidchart.com/publicSegments/view/741ef03f-f8e6-4efb-a429-386863c3d2ae/image.jpeg)
 
 ##Use Case 1: Create Concerts
 
@@ -225,7 +225,7 @@ Postconditions:
 
 - User will get notifications about the newly followed users activities.  
 
-##Use Case 12: Mark A Concert As Attended/Will Attend
+##Use Case 10: Mark A Concert As Attended/Will Attend
 Actors: Registered users
 
 Goal: Marking a concert as attended or will attend 
