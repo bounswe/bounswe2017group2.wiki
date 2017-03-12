@@ -39,7 +39,9 @@ name="unregistered user main page"
 src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/7.Will%20Attend%20-%20Page%201.jpeg">
 
 8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
-
+<img 
+name="JOsephine searching"
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/Josephine%20search%20page%20-%20Page%201.jpeg">
 
 9) He clicks on her profile and follows her.
 <img 
