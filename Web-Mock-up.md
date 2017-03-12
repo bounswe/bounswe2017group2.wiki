@@ -36,7 +36,7 @@ src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/8.%20no
 7) He clicks on one of the concerts and then selects "Will Attend".
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/KonsertPage%20-%20Page%201%20(1).jpeg">
+src="https://github.com/bounswe/bounswe2017group2/blob/master/mockup/Web/7.Will%20Attend%20-%20Page%201.jpeg">
 
 8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
 
