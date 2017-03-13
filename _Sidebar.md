@@ -13,6 +13,7 @@
    * [Web](https://github.com/bounswe/bounswe2017group2/wiki/Web-Mock-up)
    * [Android](https://github.com/bounswe/bounswe2017group2/wiki/Android-Mock-up)
 * [Use Case Diagram & Scenarios](https://github.com/bounswe/bounswe2017group2/wiki/Use-Case-Diagram-&-Scenarios)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2017group2/wiki/Sequence-Diagrams)
 
 #Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
