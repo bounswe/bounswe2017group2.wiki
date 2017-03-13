@@ -22,6 +22,9 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 * He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 * John goes to his profile page and creates a new concert.
 
+### Sarp and Mert
+Sarp is 20 years old and he is a student in Massachusetts Institute of Technology(MIT). He likes going concerts. Especially, Anatolian Rock concerts are indispensable for him. However, this style is organized only in Turkey and he goes Turkey only once in a year. Therefore, he should choose a date according to an Anatolian Rock concert. His friend Mert recommends him 'Looking for Concert' app. Then, Sarp registers the app with his Facebook account easily and he starts to follow Mert. He goes Mert’s profile page and he notices that Mert is going an Anatolian Rock concert. Urgently, he goes the concert page and looks the date, venue, ratings, artists informations. Then, he decides to go that concert with his friend Mert and he marks as 'Will attend' and comments as 'Wait for me Turkey, I will be there :))'. The concert date comes, Sarp and Mert go to İstanbul in Turkey. They enjoys it well. After concert, Sarp comments again as 'I did not go to any other concert like this. That was awesome!'.
+
 ##Use Case 1: Create Concerts
 
 Actor: Registered user
@@ -263,3 +266,5 @@ Steps:
 Postconditions:
 
 - User will be able to rate and comment on the concert. User can also upvote/downvote comments.
+
+
