@@ -5,7 +5,7 @@
 ##Diagram 2: Attend to Concert 
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/Class%20and%20Sequence%20Diagrams/Attend%20to%20Concert%20Sequence%20Diagram.png)
 
-##Diagram 3: Report Another User
+##Diagram 3: Report Concert
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/Class%20and%20Sequence%20Diagrams/Report%20-%20Page%201%20.jpeg)
 
 ##Diagram 4: Search Concert and Search User
