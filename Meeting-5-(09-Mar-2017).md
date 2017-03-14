@@ -28,7 +28,7 @@ Time: 17:00-18:45
 |:-------------:|:-------------:|:-----------------:|
 |Kemal Berk Kocabağlı | Enes Hecan | Haluk Alper Karaevli |
 |Furkan Şenharputlu| Oğuzhan Göller | Elif Güler |
-| | |  Bekir Berk Aslan|
+| | |  Bekir Burak Aslan|
 
 # Action items
 | Who        | What           | (until) When  |
@@ -43,4 +43,6 @@ Time: 17:00-18:45
 |Bekir Burak Aslan, Enes Hecan, Oğuzhan Göller| Revision of web mockup| 14 Mar 2017 - 10:00
 | Kemal Berk Kocabağlı| Write a scenario for use case| 14 Mar 2017 - 10:00|
 | Furkan Şenharputlu| Write a scenario for use case | 14 Mar 2017 - 10:00|
+| Elif Güler| Revision of use case diagram and use cases| 14 Mar 2017 - 10:00|
+| Haluk Alper Karaevli| Document meeting 5| 14 Mar 2017 - 10:00|
 
