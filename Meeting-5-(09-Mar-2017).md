@@ -34,11 +34,11 @@ Time: 17:00-18:45
 | Who        | What           | (until) When  |
 |:-------------:|:-------------:|:-----------------:|
 | Group 1  | Do 'Create concert' sequence diagram| 14 Mar 2017 - 10:00|
-| Group 1    | Do Registered User, Concert Class Diagram | 14 Mar 2017 - 10:00|
+| Group 1    | Do Registered User, Concert Class Diagram | 13 Mar 2017 - 10:00|
 | Group 2 | Do 'Search Users' sequence diagram |  14 Mar 2017 - 10:00 |
-| Group 2 | Do Report system Class Diagram | 14 Mar 2017 - 10:00|
+| Group 2 | Do Report system Class Diagram | 13 Mar 2017 - 10:00|
 | Group 3 | Do 'Search Concert' sequence diagram |  14 Mar 2017 - 10:00 |
-| Group 3 | Do System, Comment, Tag Class Diagrams | 14 Mar 2017 - 10:00|
+| Group 3 | Do System, Comment, Tag Class Diagrams | 13 Mar 2017 - 10:00|
 | Haluk Alper Karaevli| Revision of android mockup| 14 Mar 2017 - 10:00|
 |Bekir Burak Aslan, Enes Hecan, Oğuzhan Göller| Revision of web mockup| 14 Mar 2017 - 10:00
 | Kemal Berk Kocabağlı| Write a scenario for use case| 14 Mar 2017 - 10:00|
