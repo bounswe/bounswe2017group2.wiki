@@ -1,5 +1,5 @@
 # Sequence Diagrams
-##  Diagram 1: Create Concert and Edit Concert / Adding Tag Diagram
+## Diagram 1: Create Concert and Edit Concert / Adding Tag Diagram
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/Class%20and%20Sequence%20Diagrams/Create_Concert_SD.jpeg)
 
 ## Diagram 2: Attend to Concert 
