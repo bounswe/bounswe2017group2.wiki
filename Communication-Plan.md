@@ -10,6 +10,7 @@
 | Weekly Meeting| Planning the tasks of the week| All Team Members| Lounge|Once a week, Thursday 5pm|Face to Face|
 
 #Team Members
+
 * [Kemal Berk Kocabagli](https://github.com/bounswe/bounswe2017group2/wiki/Kemal-Berk-Kocabagli) (communicator)
 * [Elif Güler](https://github.com/bounswe/bounswe2017group2/wiki/Elif-G%C3%BCler)
 * [Bekir Burak Aslan](https://github.com/bounswe/bounswe2017group2/wiki/introduction)
