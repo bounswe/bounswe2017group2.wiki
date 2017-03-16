@@ -19,10 +19,12 @@
 * [Oğuzhan Göller](https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
 
 #Customers
+
 - Suzan Uskudarli  
 - Can Tunca
 
 #Communication Platforms
+
 - Whatsapp  
 - Slack  
 - Skype  
