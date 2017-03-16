@@ -1,7 +1,7 @@
 To see in detail, open the image in a new tab.
 ![Use Case Diagram](https://www.lucidchart.com/publicSegments/view/741ef03f-f8e6-4efb-a429-386863c3d2ae/image.jpeg)
 
-##Scenarios:
+## Scenarios:
 ### Leroy Velasquez
 
 It was Leroy's childhood dream to become a singer. Just turning 21, he has gained some popularity with his 3-year-old band called "Harmonic Kids". His band has a Spotify account, a Facebook and an Instagram page. However, no matter how hard they try, they cannot let enough people know of their concerts. So, Leroy goes on the Internet to search for a platform where his band can post their concerts and get valuable feedback from the users. Shortly he comes across "Looking4Concerts" and likes the sincere atmosphere of the application. He is especially astounded by how detailed some user profiles are and is entertained by the exclusive information about specific concerts in comments sections such as; how the rapper George Watsky jumped into the crowd and broke a woman's arm in his concert at Alexandra Palace in 2013. He and his friends have an upcoming concert in two weeks and it is the perfect time to put it up on the app. Leroy quickly signs up and creates the concert event. Scrolling through the comments after the concert, he has a thankful smile on his face.
