@@ -16,7 +16,7 @@
 * [Enes Hecan](https://github.com/bounswe/bounswe2017group2/wiki/Enes-Hecan)
 * [Haluk Alper Karaevli](https://github.com/bounswe/bounswe2017group2/wiki/Haluk-Alper-Karaevli)
 * [Furkan Şenharputlu](https://github.com/bounswe/bounswe2017group2/wiki/Furkan-Şenharputlu)
-* [Oğuzhan Göller] (https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
+* [Oğuzhan Göller](https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
 
 #Customers
 - Suzan Uskudarli  
