@@ -27,7 +27,7 @@ Time: 17:00-18:45
 # Action items
 | Who        | What           | (until) When  |
 |:-------------:|:-------------:|:-----------------:|
-| Furkan Şenharputlu    | Document Meeting #6 | 16 Mar 2017 - 10:00|
+| Furkan Şenharputlu    | Document Meeting #6 | 17 Mar 2017 - 10:00|
 | Everyone      | Adapting to the Projectlibre| 19 Mar 2017 - 22:00|
 | Everyone      | Finding subactivities and tasks for each activity| 20 Mar 2017 - 22:00|
 
