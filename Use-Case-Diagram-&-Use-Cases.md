@@ -26,7 +26,7 @@ Steps:
 
 Postconditions:
 
-- Other users will be able to view, comment, rate and report information on the new concert page. 
+- The concert page will be created.
 
 ## Use Case 2: View Concert Page
 
@@ -55,7 +55,7 @@ Steps:
 
 Postconditions:
 
-- Registered Users will be able to edit the concert page, report concert info and report system merge. 
+none
 
 ## Use Case 3: View Profile Page
 
@@ -88,7 +88,7 @@ Steps:
 
 Postconditions:
 
-- Registered Users will be able to edit their account if they are viewing their own profile page, and report a user if they are viewing another user's profile page.
+- none
 
 ## Use Case 4: Search Another User
 
@@ -204,7 +204,7 @@ Steps:
 
 Postconditions:
 
-- User might attend to one of the recommended concerts. 
+- User will get the recommendations
 
 ## Use Case 9: Follow Another User 
 
@@ -223,7 +223,7 @@ Steps:
 
 Postconditions: 
 
-- User will get notifications about the newly followed users activities.  
+- User will be following the other user.  
 
 ## Use Case 10: Mark A Concert As Attended/Will Attend
 Actors: Registered users
@@ -241,6 +241,6 @@ Steps:
 
 Postconditions:
 
-- User will be able to rate and comment on the concert. User can also upvote/downvote comments.
+- The concert will be marked as attended/will attend by the user.
 
 
