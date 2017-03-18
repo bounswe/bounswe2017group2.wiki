@@ -1,7 +1,7 @@
 To see in detail, open the image in a new tab.
 ![Use Case Diagram](https://www.lucidchart.com/publicSegments/view/741ef03f-f8e6-4efb-a429-386863c3d2ae/image.jpeg)
 
-##Use Case 1: Create Concerts
+## Use Case 1: Create Concerts
 
 Actor: Registered user
 
@@ -28,7 +28,7 @@ Postconditions:
 
 - Other users will be able to view, comment, rate and report information on the new concert page. 
 
-##Use Case 2: View Concert Page
+## Use Case 2: View Concert Page
 
 Actors: Registered user, Unregistered user
 
