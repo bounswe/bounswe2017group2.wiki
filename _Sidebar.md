@@ -13,7 +13,8 @@
    * [Web](https://github.com/bounswe/bounswe2017group2/wiki/Web-Mock-up)
    * [Android](https://github.com/bounswe/bounswe2017group2/wiki/Android-Mock-up)
 * Diagrams
-   * [Use Case Diagram & Scenarios](https://github.com/bounswe/bounswe2017group2/wiki/Use-Case-Diagram-&-Scenarios)
+   * [Use Case Diagram & Use Cases](https://github.com/bounswe/bounswe2017group2/wiki/Use-Case-Diagram-&-Scenarios)
+   * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group2/wiki/Use-Case-Scenarios)
    * [Class Diagram](https://github.com/bounswe/bounswe2017group2/wiki/Class-Diagram)
    * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group2/wiki/Sequence-Diagrams)
 
