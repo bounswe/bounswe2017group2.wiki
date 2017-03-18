@@ -57,7 +57,7 @@ Postconditions:
 
 - Registered Users will be able to edit the concert page, report concert info and report system merge. 
 
-##Use Case 3: View Profile Page
+## Use Case 3: View Profile Page
 
 Actors: Registered user, Unregistered user
 
@@ -90,7 +90,7 @@ Postconditions:
 
 - Registered Users will be able to edit their account if they are viewing their own profile page, and report a user if they are viewing another user's profile page.
 
-##Use Case 4: Search Another User
+## Use Case 4: Search Another User
 
 Actors: Registered user, Unregistered user
 
@@ -111,7 +111,7 @@ Postconditions:
 
 - User will find the user he was searching for.
 
-##Use Case 5: Search Concert
+## Use Case 5: Search Concert
 
 Actors: Registered user, Unregistered user
 
@@ -140,7 +140,7 @@ Postconditions:
 
 - User will find the concert he was searching for.
 
-##Use Case 6: Registration/Sign-up
+## Use Case 6: Registration/Sign-up
 
 Actor: Unregistered user
 
@@ -165,7 +165,7 @@ Postconditions:
 
 - User will become a registered user. 
 
-##Use Case 7: Sign-in
+## Use Case 7: Sign-in
 
 Actor: Registered user
 
@@ -187,7 +187,7 @@ Postconditions:
 
 - User will become logged in. 
 
-##Use Case 8: Get Recommendations
+## Use Case 8: Get Recommendations
 
 Actor: Registered user
 
@@ -206,7 +206,7 @@ Postconditions:
 
 - User might attend to one of the recommended concerts. 
 
-##Use Case 9: Follow Another User 
+## Use Case 9: Follow Another User 
 
 Actors: Registered users  
 
@@ -225,7 +225,7 @@ Postconditions:
 
 - User will get notifications about the newly followed users activities.  
 
-##Use Case 10: Mark A Concert As Attended/Will Attend
+## Use Case 10: Mark A Concert As Attended/Will Attend
 Actors: Registered users
 
 Goal: Marking a concert as attended or will attend 
