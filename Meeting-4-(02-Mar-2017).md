@@ -14,7 +14,7 @@ Time: 17:00-18:45
 - Enes Hecan
 
 # What did we do?
-- We brainstormed and created the first draft of our user diagram.
+- We brainstormed and created the first draft of our use-case diagram.
 - Every person will create 3 use-cases.
 - We took a selfie.
 
