@@ -20,6 +20,7 @@
 
 # Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2017group2/blob/master/gannt%20chart.pod)
 
 # Meetings
 * [Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017))
