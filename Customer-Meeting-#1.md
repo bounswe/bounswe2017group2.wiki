@@ -25,6 +25,8 @@ Time: 16:30-17:30
 # Action items
 | Who        | What           | (until) When  |
 |:-------------:|:-------------:|:-----------------:|
+| Enes Hecan | Document Customer Meeting 1| 22 March 2017 - 10:00 |
+| Elif Güler | Use Cases and Scenarios should be revised| 22 March 2017 - 10:00 |
 | Everyone | Merging concerts feature will be taken into consideration| 2 April 2017 - 10:00 |
 | Everyone | Instead of having Database object in Sequence and Class Diagrams, Database Manager, Concert or User Manager classes will be added | 2 April 2017 - 10:00 |
 | Everyone | Report class in Class Diagram will be revised | 2 April 2017 - 10:00 |
