@@ -27,7 +27,7 @@ Time: 16:30-17:30
 |:-------------:|:-------------:|:-----------------:|
 | Everyone | Merging concerts feature will be taken into consideration| 2 April 2017 - 10:00 |
 | Everyone | Instead of having Database object in Sequence and Class Diagrams, Database Manager, Concert or User Manager classes will be added | 2 April 2017 - 10:00 |
-| Everyone | Report class in Class Diagram will be revised |  2 April 2017 - 10:00 |
+| Everyone | Report class in Class Diagram will be revised | 2 April 2017 - 10:00 |
 | Everyone | Advanced Search class will be added| 2 April 2017 - 10:00 |
 | Everyone | A different class for Recommendation may be added| 2 April 2017 - 10:00 |
 
