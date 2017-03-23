@@ -1,0 +1,1 @@
+You can find our Project plan here: [MS Project](https://github.com/bounswe/bounswe2017group2/blob/master/Looking4Concerts.mpp) / [PDF](https://github.com/bounswe/bounswe2017group2/blob/master/Looking4Concerts.pdf)
