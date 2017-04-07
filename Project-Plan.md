@@ -1,1 +1,1 @@
-You can find our Project Plan here: [MS Project](https://github.com/bounswe/bounswe2017group2/blob/master/Looking4Concerts.mpp) / [PDF](https://github.com/bounswe/bounswe2017group2/blob/master/Looking4Concerts.pdf)
+You can find our Project Plan here: [MS Project](https://github.com/bounswe/bounswe2017group2/blob/master/Plan/Looking4Concerts.mpp) / [PDF](https://github.com/bounswe/bounswe2017group2/blob/master/Plan/Looking4Concerts.pdf)
