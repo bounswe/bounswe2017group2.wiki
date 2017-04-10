@@ -1,6 +1,6 @@
-#Project Requirements (Revised after first set of feedback)
+# Project Requirements (Revised after first set of feedback)
 
-##Glossary
+## Glossary
 - **User:** A person (hopefully not a bot!) who opens and uses the application on either Web or mobile platforms. Can be registered or non-registered.
 - **Page:** A screen view of the application which is exposed to the user. Contains text, media and links for navigation within the app. Can be homepage, sign-up page, profile page, concert page etc.
 - **Concert:** It is the same as a concert in real-life, but it is only just information about the concert stored and displayed in a page.
@@ -12,7 +12,7 @@
 - **Tag:** Basically a piece of informative text a user associates with a concert. Remember Instagram #hashtags? Just like that!
 - **Comment:** A body of text written by a registered user. Can be posted in the comments section of a concert page. Can be upvoted or downvoted by other registered users.
 
-##Functional Requirements
+## Functional Requirements
 
 - **1.** User Requirements
     - **1.1** Registered Users
@@ -68,7 +68,7 @@
       - **2.4.1** System shall send users recommendations according to their concert history, users they follow, liked artists/genres.
       - **2.4.2** System should use semantic tags to find concerts that may indirectly match a user’s musical interests.
 
-##Non-Functional Requirements
+## Non-Functional Requirements
 
 - **1.** Usability
    - **1.1** Users shall navigate to every page within the application using at most 3 links.
