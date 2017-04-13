@@ -25,5 +25,5 @@ Time: 17:30-18:30
 | Elif Güler, Kemal Berk Kocabağlı | Search about writing RESTAPIs with Java | 14 Apr 2017 - 10:00|
 | Kemal Berk Kocabağlı      | Research Django | 15 Apr 2017 - 22:00|
 | Everyone      | Learn the code development process on GitHub | 16 Apr 2017 - 22:00|
-| Everyone except the attendees     | Watch the [video](https://www.youtube.com/watch?v=7YcW25PHnAA) we watched during the meeting | 16 Apr 2017 - 22:00|
+| Everyone except the attendees     | Watch the [video](https://www.youtube.com/watch?v=7YcW25PHnAA) we watched during the meeting | 15 Apr 2017 - 22:00|
 
