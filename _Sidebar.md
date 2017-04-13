@@ -32,7 +32,7 @@
 * [Meeting \# 5](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-5-(09-Mar-2017))
 * [Customer Meeting \#1](https://github.com/bounswe/bounswe2017group2/wiki/Customer-Meeting-%231)
 * [Meeting \# 6](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-6-(16-Mar-2017)) 
-* [Meeting \# 6S](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-6S-(7-Apr-2017)) 
+* [Meeting \# 7](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-7-(7-Apr-2017)) 
 
 # Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-Research)
