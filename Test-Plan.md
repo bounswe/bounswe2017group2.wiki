@@ -26,3 +26,30 @@
 | TC_SIGNUP_V | Check user signup with valid data  | <ul><li>Go to sign-up page</li><li>Enter name</li><li>Enter email</li><li>Click submit</li></ul> |  <ul><li>Name = John Smith</li><li>email= jsmith@gmail.com</li><li>password = musicl0ve</li> | User shall be registered to the application | --- | --- |
 | TC_SIGNUP_I | Check user signup with invalid data  | <ul><li>Go to sign-up page</li><li>Enter name</li><li>Enter email</li><li>Click submit</li></ul> | <ul><li>Name = John Smith</li><li>email= aaaa</li><li>password = musicl0ve</li> | User shall not be registered to the application | --- | --- |
 
+
+**Test Case ID:** TC_CREATE_CONCERT
+
+**Reference to requirement:** 2.2.1
+
+**Module Name:** Concert
+
+**Priority:** High
+
+**Title:** Creating a concert
+
+**Designed by:** Kemal Berk Kocabagli
+
+**Tested by:** Furkan Senharputlu
+
+**Design date:** 05/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall be signed in.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_CREATE_CONCERT_V | Create concert with valid data  | <ul><li>Go to concert creation page</li><li>Enter required info</li><li>Click submit</li></ul> |  <ul><li>Concert name = </li><li>Date= jsmith@gmail.com</li><li>Venue = musicl0ve</li> | A new concert page shall be created in the system. | --- | --- |
+| TC_CREATE_CONCERT_I | Create concert with invalid data  | <ul><li>Go to concert creation page</li><li>Enter required info</li><li>Click submit</li></ul> |  <ul><li>Concert name = </li><li>Date= jsmith@gmail.com</li><li>Venue = musicl0ve</li> | The user shall be prompted to enter valid data or exit. | --- | --- |
+
