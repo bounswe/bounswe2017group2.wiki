@@ -1,14 +1,23 @@
 # Test Cases
 
 **Test Case ID:** TC_SIGNUP
+
 **Reference to requirement:** 1.1.1, 1.2.1
+
 **Module Name:** Registration
+
 **Priority:** 2
+
 **Title:** Creating a user account
+
 **Designed by:** Kemal Berk Kocabagli
+
 **Tested by:** Elif Guler
+
 **Design date:** 05/05/2017
+
 **Test date:**
+
 **Preconditions:**
 - User shall not be signed in.
 
