@@ -1,6 +1,6 @@
 # Test Cases
 
-**Test Case ID:** TC_SIGNUP
+## Test Case ID: TC_SIGNUP
 
 **Reference to requirement:** 1.1.1, 1.2.1
 
@@ -27,7 +27,7 @@
 | TC_SIGNUP_I | Check user signup with invalid data  | <ul><li>Go to sign-up page</li><li>Enter name</li><li>Enter email</li><li>Click submit</li></ul> | <ul><li>Name = John Smith</li><li>email= aaaa</li><li>password = musicl0ve</li> | User shall not be registered to the application | --- | --- |
 
 
-**Test Case ID:** TC_CREATE_CONCERT
+## Test Case ID: TC_CREATE_CONCERT
 
 **Reference to requirement:** 2.2.1 (direk create a concert page diye req bulamadim! eklesek mi?)
 
@@ -53,7 +53,7 @@
 | TC_CREATE_CONCERT_V | Create concert with valid data  | <ul><li>Go to concert creation page</li><li>Enter required info</li><li>Click submit</li></ul> |  <ul><li>Concert name = The Search for Everything World Tour </li><li>Date= 11 May 2017 </li><li>Time = 18:30 </li> <li>Location =London, UK </li> <li>Venue = O2 Arena </li> <li>Artist = John Mayer </li> <li>Price range (optional) = 100-300 TL ([link](https://www.viagogo.co.uk/Concert-Tickets/Rock-and-Pop/John-Mayer-Tickets/E-2032936?affiliateID=2178&PCID=AFFGBIAFF021788706CF6B7C-10)) </li> <li>General info (description) = Don’t miss this unique John Mayer tour! </li> | A new concert page with the entered info shall be created in the system. | --- | --- |
 | TC_CREATE_CONCERT_I | Create concert with invalid data  | <ul><li>Go to concert creation page</li><li>Enter required info</li><li>Click submit</li></ul> |  <ul><li>Concert name = Hello </li><li>Date= World </li><li>Time = This </li> <li>Location =Is</li> <li>Venue = Some </li> <li>Artist = Invalid </li> <li>Price range (optional) = Data </li> <li>General info (description) = ! </li> | The user shall be prompted to enter valid data. | --- | --- |
 
-**Test Case ID:** TC_ATTEND_TO_CONCERT
+## Test Case ID: TC_ATTEND_TO_CONCERT
 
 **Reference to requirement:** 1.1.2.2.1
 
@@ -79,7 +79,7 @@
 | TC_ATTEND_TO_CONCERT | Attend to a Concert  | <ul><li>Go to concert page</li><li>Click on attend button</li></ul> | <ul><li>A single click on attend button on concert's page</li></ul> | <ul><li>User shall be added to the concert's will attend list</li></ul> | --- | --- |
 
 
-**Test Case ID:** TC_FOLLOW_USER
+## Test Case ID: TC_FOLLOW_USER
 
 **Reference to requirement:** 1.1.3
 
