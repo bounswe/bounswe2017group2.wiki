@@ -76,5 +76,5 @@
 
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
-| TC_ATTEND_TO_CONCERT | Attend to a Concert  | <ul><li>Go to concert page</li><li>Click on attend button</li></ul> |  <ul><li>Concert name = The Search for Everything World Tour </li><li>Date= 11 May 2017 </li><li>Time = 18:30 </li> <li>Location =London, UK </li> <li>Venue = O2 Arena </li> <li>Artist = John Mayer </li> <li>Price range (optional) = 100-300 TL ([link](https://www.viagogo.co.uk/Concert-Tickets/Rock-and-Pop/John-Mayer-Tickets/E-2032936?affiliateID=2178&PCID=AFFGBIAFF021788706CF6B7C-10)) </li> <li>General info (description) = Don’t miss this unique John Mayer tour! </li> | A new concert page with the entered info shall be created in the system. | --- | --- |
+| TC_ATTEND_TO_CONCERT | Attend to a Concert  | <ul><li>Go to concert page</li><li>Click on attend button</li></ul> | <ul><li>A single click on attend button on concert's page</li></ul> | <ul><li>User shall be added to the concert's will attend list</li></ul> | --- | --- |
 
