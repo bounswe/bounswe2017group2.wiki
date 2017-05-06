@@ -87,7 +87,7 @@
 
 **Priority:** High
 
-**Title:** Follow a user
+**Title:** Following a user
 
 **Designed by:** Enes Hecan
 
