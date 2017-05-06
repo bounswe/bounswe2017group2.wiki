@@ -39,7 +39,7 @@
 
 **Designed by:** Kemal Berk Kocabagli
 
-**Tested by:** Furkan Senharputlu
+**Tested by:** Furkan Şenharputlu
 
 **Design date:** 05/05/2017
 
@@ -65,7 +65,7 @@
 
 **Designed by:** Enes Hecan
 
-**Tested by:** Furkan Senharputlu
+**Tested by:** Haluk Alper Karaevli
 
 **Design date:** 07/05/2017
 
