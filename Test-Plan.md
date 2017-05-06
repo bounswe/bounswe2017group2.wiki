@@ -78,3 +78,29 @@
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
 | TC_ATTEND_TO_CONCERT | Attend to a Concert  | <ul><li>Go to concert page</li><li>Click on attend button</li></ul> | <ul><li>A single click on attend button on concert's page</li></ul> | <ul><li>User shall be added to the concert's will attend list</li></ul> | --- | --- |
 
+
+**Test Case ID:** TC_FOLLOW_USER
+
+**Reference to requirement:** 1.1.3
+
+**Module Name:** User
+
+**Priority:** High
+
+**Title:** Follow a user
+
+**Designed by:** Enes Hecan
+
+**Tested by:** Oğuzhan Göller
+
+**Design date:** 07/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall be signed in.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_FOLLOW_USER | Follow a user  | <ul><li>Go to user's page</li><li>Click on follow button</li></ul> | <ul><li>A single click on follow button on user's page</li></ul> | <ul><li>User shall be added to the followed user's followed by list and followed user shall be added to the user's following list</li></ul> | --- | --- |
+
