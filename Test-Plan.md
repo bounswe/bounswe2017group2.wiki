@@ -104,3 +104,53 @@
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
 | TC_FOLLOW_USER | Follow a user  | <ul><li>Go to user's page</li><li>Click on follow button</li></ul> | <ul><li>A single click on follow button on user's page</li></ul> | <ul><li>User shall be added to the followed user's followed by list and followed user shall be added to the user's following list</li></ul> | --- | --- |
 
+## Test Case ID: TC_SEARCH_ANOTHER_USER
+
+**Reference to requirement:** 1.1.3 (condition)
+
+**Module Name:** User
+
+**Priority:** High
+
+**Title:** Searching another user
+
+**Designed by:** Furkan Şenharputlu
+
+**Tested by:** Bekir Burak Aslan
+
+**Design date:** 07/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall search another user.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_SEARCH_ANOTHER_USER | Search another user  | <ul><li>Go to search page</li><li>Write some information about user</li><li>Click on search button</li></ul> | <ul><li>Information about user</li></ul> | <ul><li>List of other users related with user's input</li></ul> | --- | --- |
+
+## Test Case ID: TC_SEARCH_CONCERT
+
+**Reference to requirement:** 1.1.4
+
+**Module Name:** Concert
+
+**Priority:** High
+
+**Title:** Searching a concert
+
+**Designed by:** Furkan Şenharputlu
+
+**Tested by:** Kemal Berk Kocabağlı
+
+**Design date:** 07/05/2017
+
+**Test date:** 
+
+**Preconditions:**
+- User shall search a concert.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_SEARCH_CONCERT | Search a concert  | <ul><li>Go to search page</li><li>Write some information about concert</li><li>Click on search button</li></ul> | <ul><li>Information about concert</li></ul> | <ul><li>List of concerts related with user's input</li></ul> | --- | --- |
+
