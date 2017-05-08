@@ -274,7 +274,7 @@
 
 **Designed by:** Oğuzhan Göller
 
-**Tested by:** Oğuzhan Göller
+**Tested by:** Furkan Şenharputlu
 
 **Design date:** 09/05/2017
 
@@ -285,4 +285,4 @@
 
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
-| TC_VIEW_CONCERT | Click on a concert name to view information. | <ul><li>Click on a concert name.</li> | <ul><li> A sample concert having it's own name, artist, venue, date, tag, location and price </li></ul> | A page showing information about concert's name, artist, venue, date, tag, location and price.  | --- | --- |
+| TC_VIEW_CONCERT | Click on a concert name to view information. | Click on a concert name. | A sample concert having it's own name, artist, venue, date, tag, location and price | A page showing information about concert's name, artist, venue, date, tag, location and price.  | --- | --- |
