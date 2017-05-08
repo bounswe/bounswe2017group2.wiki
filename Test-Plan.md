@@ -26,6 +26,31 @@
 | TC_SIGNUP_V | Check user signup with valid data  | <ul><li>Go to sign-up page</li><li>Enter name</li><li>Enter email</li><li>Click submit</li></ul> |  <ul><li>Name = John Smith</li><li>email= jsmith@gmail.com</li><li>password = musicl0ve</li> | User shall be registered to the application | --- | --- |
 | TC_SIGNUP_I | Check user signup with invalid data  | <ul><li>Go to sign-up page</li><li>Enter name</li><li>Enter email</li><li>Click submit</li></ul> | <ul><li>Name = John Smith</li><li>email= aaaa</li><li>password = musicl0ve</li> | User shall not be registered to the application | --- | --- |
 
+## Test Case ID: TC_SIGNIN
+
+**Reference to requirement:** 1.1.1.1, 1.1.1.2
+
+**Module Name:** Registration
+
+**Priority:** High
+
+**Title:** Signing in to the user account
+
+**Designed by:** Elif Güler
+
+**Tested by:** Haluk Alper Karaevli
+
+**Design date:** 08/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall be registered
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_SIGNIN_V | Check user signin with valid data  | <ul><li>Go to sign-in page</li><li>Enter email</li><li>Enter password</li><li>Click submit</li></ul> |  <ul><li>email= jsmith@gmail.com</li><li>password = musicl0ve</li> | User shall be logged into the system | --- | --- |
+| TC_SIGNIN_I | Check user signin with invalid/wrong data  | <ul><li>Go to sign-in page</li><li>Enter email</li><li>Enter password</li><li>Click submit</li></ul> | <ul><li>email= jhonnyy@abc.com</li><li>password = xx12xx</li> | User shall not be able to reach their account  | --- | --- |
 
 ## Test Case ID: TC_CREATE_CONCERT
 
