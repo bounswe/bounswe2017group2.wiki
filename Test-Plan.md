@@ -179,3 +179,27 @@
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
 | TC_SEARCH_CONCERT | Search a concert  | <ul><li>Go to search page</li><li>Write some information about concert</li><li>Click on search button</li></ul> | <ul><li>Information about concert</li></ul> | <ul><li>List of concerts related with user's input</li></ul> | --- | --- |
 
+## Test Case ID: TC_RECOMMENDATION
+
+**Reference to requirement:** 2.4
+
+**Module Name:** Recommendation
+
+**Priority:** High
+
+**Title:** Giving recommendations to a user
+
+**Designed by:** Elif Guler
+
+**Tested by:** Kemal Berk Kocabagli
+
+**Design date:** 08/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall be signed in.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_RECOMMENDATION | Check giving a recommendation to a user | <ul><li>Create recommendations according to user's concert history, users they follow, liked artists/genres and semantic tags.</li><li>See whether the new recommendation appears in the user's news feed</li></ul> |  <ul><li>User's concert history</li><li>Followed users</li><li>Liked artists</li><li>Liked genres</li><li>Semantic tags</li> | The new recommendation shall appear in user's news feed | --- | --- |
