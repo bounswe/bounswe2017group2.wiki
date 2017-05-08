@@ -257,3 +257,32 @@
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
 | TC_REPORT_CONCERT | Post a report with a fix for a misdirecting concert information. | <ul><li>Click on report concert button.</li><li>Select a field from top down list. For this test case lets say Date is wrong. </li><li>Write correct date</li><li>Submit report by clicking report button. </li></ul> | <ul><li>Report field (topdown list selection). "Date" </li><li>Corrected information about selected field. "Correct date" </li></ul> | A report which requests a change in concert date should be seen in reports section of the concert.  | --- | --- |
+
+
+
+
+
+## Test Case ID: TC_VIEW_CONCERT
+
+**Reference to requirement:** 1.2.2
+
+**Module Name:** View 
+
+**Priority:** HIGH
+
+**Title:** Viewing a Concert Page
+
+**Designed by:** Oğuzhan Göller
+
+**Tested by:** Oğuzhan Göller
+
+**Design date:** 09/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall click on a concert.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_VIEW_CONCERT | Click on a concert name to view information. | <ul><li>Click on a concert name.</li> | <ul><li> A sample concert having it's own name, artist, venue, date, tag, location and price </li></ul> | A page showing information about concert's name, artist, venue, date, tag, location and price.  | --- | --- |
