@@ -203,3 +203,57 @@
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
 | TC_RECOMMENDATION | Check giving a recommendation to a user | <ul><li>Create recommendations according to user's concert history, users they follow, liked artists/genres and semantic tags.</li><li>See whether the new recommendation appears in the user's news feed</li></ul> |  <ul><li>User's concert history</li><li>Followed users</li><li>Liked artists</li><li>Liked genres</li><li>Semantic tags</li> | The new recommendation shall appear in user's news feed | --- | --- |
+
+## Test Case ID: TC_ADD_COMMENT
+
+**Reference to requirement:** 1.1.5.3
+
+**Module Name:** Adding/Posting Comment
+
+**Priority:** MEDIUM
+
+**Title:** Posting A Comment to A Concert
+
+**Designed by:** Haluk Alper Karaevli
+
+**Tested by:** Enes Hecan
+
+**Design date:** 08/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall be signed in.
+- Concert Page shall be open in site / app.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_ADD_COMMENT | Post a text that user writes about a concert he/she will attend or already attended. | <ul><li>Click on give a comment box.</li><li>Write a text which will be posted as a comment. </li><li>Click on post button.</li><li>See whether the new comment appears in the concerts comments or not.</li></ul> |  Comment text. For test case "Hello World!"| The new comment "Hello World!" shall appear in concert's comments.> | --- | --- |
+
+
+
+## Test Case ID: TC_REPORT_CONCERT
+
+**Reference to requirement:** 1.1.6 , 1.1.7.1
+
+**Module Name:** Report 
+
+**Priority:** HIGH
+
+**Title:** Reporting a Concert
+
+**Designed by:** Haluk Alper Karaevli
+
+**Tested by:** Oğuzhan Göller
+
+**Design date:** 08/05/2017
+
+**Test date:**
+
+**Preconditions:**
+- User shall be signed in.
+- Concert Page shall be open in site / app.
+
+| Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| TC_REPORT_CONCERT | Post a report with a fix for a misdirecting concert information. | <ul><li>Click on report concert button.</li><li>Select a field from top down list. For this test case lets say Date is wrong. </li><li>Write correct date</li><li>Submit report by clicking report button. </li></ul> | <ul><li>Report field (topdown list selection). "Date" </li><li>Corrected information about selected field. "Correct date" </li></ul> | A report which requests a change in concert date should be seen in reports section of the concert.  | --- | --- |
