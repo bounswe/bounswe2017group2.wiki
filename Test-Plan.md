@@ -54,7 +54,7 @@
 
 ## Test Case ID: TC_CREATE_CONCERT
 
-**Reference to requirement:** 2.2.1 (direk create a concert page diye req bulamadim! eklesek mi?)
+**Reference to requirement:** 1.1.5, 2.2.1
 
 **Module Name:** Concert
 
