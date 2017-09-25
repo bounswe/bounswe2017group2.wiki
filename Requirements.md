@@ -41,7 +41,7 @@
 
     - **1.2** Non-Registered Users
        - **1.2.1** Non-registered users should be able to sign-up anytime.
-          - **1.2.1.1** Users shall be able to use their social media accounts (Facebook, Twitter) to sign up. 
+          - **1.2.1.1** Users shall be able to use their Facebook account to sign up. 
        - **1.2.2** Non-registered users shall only be able to view concert pages and user profiles.
           - **1.2.2.1** In the concert pages, non-registered users shall be able to see the artist, venue, concert date, tags, rating and comments.
           - **1.2.2.2** In user profiles, non-registered users shall only be able to view the name of the user. 
