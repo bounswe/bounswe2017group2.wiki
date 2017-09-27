@@ -82,17 +82,15 @@
    - **3.3** User account email shall be unique and valid.
    - **3.4** If the user signs up using another social media account, the system shall check for validity.
    - **3.5** Personal info shall be kept private for each user.
-- **4.** Communication
-   - **4.1** Front-end and back-end shall have a proper communication system.
-- **5.** Portability
-  - **5.1** The system shall have both Android and Web versions.	
-     - **5.1.1** Android version shall be available to versions 4.4 (KitKat) and higher.
-     - **5.1.2** Web version shall run on latest versions of Google Chrome, Mozilla Firefox browsers.
-- **6.** Performance
-   - **6.1** Any search shall return results in no more than 5 seconds with a good internet connection.
-   - **6.2** There shall be no noticeable lag, scrolling should be smooth with a good internet connection.
-- **7.** Scalability
-   - **7.1** The system should be able to handle at least 10000 registered users.
-- **8.** Reliability
-   - **8.1** When the system is down, it shall be recovered within 48 hours.
-   - **8.2** All data should be backed up and no data shall be lost in case of a system failure.
+- **4.** Portability
+  - **4.1** The system shall have both Android and Web versions.	
+     - **4.1.1** Android version shall be available to versions 4.4 (KitKat) and higher.
+     - **4.1.2** Web version shall run on latest versions of Google Chrome, Mozilla Firefox browsers.
+- **5.** Performance
+   - **5.1** Any search shall return results in no more than 5 seconds with a good internet connection.
+   - **5.2** There shall be no noticeable lag, scrolling should be smooth with a good internet connection.
+- **6.** Scalability
+   - **6.1** The system should be able to handle at least 10000 registered users.
+- **7.** Reliability
+   - **7.1** When the system is down, it shall be recovered within 48 hours.
+   - **7.2** All data should be backed up and no data shall be lost in case of a system failure.
