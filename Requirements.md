@@ -79,7 +79,7 @@
 - **3.** Security
    - **3.1** Database system shall be protected from unauthorized access.
    - **3.2** To prevent DoS attacks, a Captcha shall be asked upon sign-up.
-   - **3.3** User account email and password shall be unique and valid. Validation shall be checked by activation e-mail.
+   - **3.3** User account email shall be unique and valid.
    - **3.4** If the user signs up using another social media account, the system shall check for validity.
    - **3.5** Personal info shall be kept private for each user.
 - **4.** Communication
@@ -87,10 +87,10 @@
 - **5.** Portability
   - **5.1** The system shall have both Android and Web versions.	
      - **5.1.1** Android version shall be available to versions 4.4 (KitKat) and higher.
-     - **5.1.2** Web version shall run on latest versions of Google Chrome, Mozilla Firefox, Internet Explorer and Safari browsers.
+     - **5.1.2** Web version shall run on latest versions of Google Chrome, Mozilla Firefox browsers.
 - **6.** Performance
-   - **6.1** Any search shall return results in no more than 5 seconds.
-   - **6.2** There shall be no noticeable lag. Scrolling should be smooth.
+   - **6.1** Any search shall return results in no more than 5 seconds with a good internet connection.
+   - **6.2** There shall be no noticeable lag, scrolling should be smooth with a good internet connection.
 - **7.** Scalability
    - **7.1** The system should be able to handle at least 10000 registered users.
 - **8.** Reliability
