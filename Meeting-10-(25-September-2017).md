@@ -25,7 +25,7 @@ Time: 18:00-19:30
 # Action Items
 |Who               |What          | (Until) When |
 |:-------------:|:-------------:|:-----------------:|
-|Elif Güler        |Update project plan with the new tasks| 5 Oct 2017 11:59
+|Elif Güler        |Update project plan with the new tasks| 4 Oct 2017 11:59
 |Pınar Baki, Alpertunga Ertin, Enes Hecan|Update mock-ups according to the requirements| 28 Sep 2017 11:59
 |Haluk Alper Karaevli, Kemal Berk Kocabagli, Burak Sofu| Update uses cases, diagrams and scenarios according to the requirements| 28 Sep 2017 11:59
 |Halil Ozan Akgül, Oğuzhan Göller, Furkan Şenharputlu| Update requirements as discussed on the meeting | 28 Sep 2017 13:00
