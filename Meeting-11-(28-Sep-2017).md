@@ -25,6 +25,7 @@ Time: 13:00 - 14:00
 
 ## Technologies
 **Backend:** Django
+
 **Frontend:** JS, Angular, JQuery, Elm
 
 # Actions
