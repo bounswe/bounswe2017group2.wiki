@@ -3,7 +3,7 @@ Location: BM Lounge, Boğaziçi University North Campus
 
 Date: 28 Sep 2017
 
-Time: 13.00 - 14.00
+Time: 13:00 - 14:00
 # Attendees
 * Kemal Berk Kocabagli
 * Elif Güler
