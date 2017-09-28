@@ -1,10 +1,10 @@
-### Details
+# Details
 Location: BM Lounge, Boğaziçi University North Campus
 
 Date: 28 Sep 2017
 
 Time: 13.00 - 14.00
-### Attendees
+# Attendees
 * Kemal Berk Kocabagli
 * Elif Güler
 * Enes Hecan
@@ -15,7 +15,7 @@ Time: 13.00 - 14.00
 * Pınar Baki
 * Alpertunga Ertin
 * Burak Sofu
-### Agenda
+# Agenda
 ## Sections
 **Android:** Elif, Pınar, Furkan, Oğuzhan
 
@@ -27,6 +27,6 @@ Time: 13.00 - 14.00
 **Backend:** Django
 **Frontend:** JS, Angular, JQuery, Elm
 
-### Actions
+# Actions
 * Decided to start with implementing Concert first.
 * Decided to check our older codes of the two group to choose one.
