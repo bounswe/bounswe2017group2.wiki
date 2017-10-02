@@ -23,11 +23,11 @@ Time: 17:00 - 19:00
 * Reviewed and revised the project plan.
 * Assigned jobs for two weeks of development.
 * Took a selfie!
-[](https://user-images.githubusercontent.com/17977547/31101026-98129ed8-a7d4-11e7-99b5-3815f9d3b14e.JPG)
+
 <img 
 name="meeting12_selfie"
-src="https://user-images.githubusercontent.com/17977547/31101026-98129ed8-a7d4-11e7-99b5-3815f9d3b14e.JPG"
-height=320>
+src="https://user-images.githubusercontent.com/17977547/31102538-39920540-a7db-11e7-89ec-9219eab0e79f.JPG"
+height=400>
 
 
 # Actions
