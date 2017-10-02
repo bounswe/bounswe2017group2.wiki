@@ -26,7 +26,7 @@ Time: 17:00 - 19:00
 
 <img 
 name="meeting12_selfie"
-src="https://user-images.githubusercontent.com/17977547/31102538-39920540-a7db-11e7-89ec-9219eab0e79f.JPG"
+src="https://drive.google.com/file/d/0ByQlDBaYIl0WWWpXOXBNMlRsU3c/view?usp=sharing"
 height=400>
 
 
