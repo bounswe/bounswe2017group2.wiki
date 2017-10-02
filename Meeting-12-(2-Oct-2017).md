@@ -24,6 +24,10 @@ Time: 17:00 - 19:00
 * Assigned jobs for two weeks of development.
 * Took a selfie!
 
+![4b1480db-e241-4b90-937a-06d81aa3a942](https://user-images.githubusercontent.com/17977547/31102777-478a6894-a7dc-11e7-8023-91d464e73649.jpg)
+
+
+
 <img 
 name="meeting12_selfie"
 src="blob:https://web.whatsapp.com/4b1480db-e241-4b90-937a-06d81aa3a942"
