@@ -26,6 +26,6 @@ Time: 17:00 - 19:00
 | Who        | What           | (until) When  |
 |:-------------:|:-------------:|:-----------------:|
 | Everyone in Backend Team   | Watch the Django tutorial | 05 Oct 2017 - 22:00|
-| Bekir Burak Aslan    | Document Meeting #4 | 02 Mar 2017 - 10:00|
+| Enes Hecan, Furkan Senharputlu, Oguzhan Goller    | Integrating AWS CodeDeploy with GitHub | 10 Oct 2017 - 22:00|
 | Elif Guler | Update our diagram on GitHub |  06 Mar 2017 - 10:00 |
 | Everyone      | Revise and update the wiki pages for Diagram and Cases| 06 Mar 2017 - 22:00|
