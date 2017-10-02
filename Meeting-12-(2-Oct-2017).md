@@ -5,7 +5,6 @@ Date: 2 Oct 2017
 
 Time: 17:00 - 19:00
 # Attendees
-* Kemal Berk Kocabagli
 * Elif Güler
 * Enes Hecan
 * Haluk Alper Karaevli
@@ -29,3 +28,4 @@ Time: 17:00 - 19:00
 | Everyone in Backend Team   | Complete the Django tutorial | 05 Oct 2017 - 22:00|
 | Enes Hecan, Furkan Senharputlu, Oguzhan Goller    | Integrating AWS CodeDeploy with GitHub | 10 Oct 2017 - 22:00|
 | Everyone in Frontend Team   | Complete the Angular tutorial | 09 Oct 2017 - 22:00|
+| Everyone   | Learn about Google Maps API | 05 Oct 2017 - 10:00|
