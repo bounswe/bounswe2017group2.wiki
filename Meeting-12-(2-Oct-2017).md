@@ -17,10 +17,18 @@ Time: 17:00 - 19:00
 
 # To-do:
 * Discuss the 2 week plan for frontend, backend & android.
+* Revise the project plan.
 
 # Agenda
-* Reviewed the project plan.
+* Reviewed and revised the project plan.
 * Assigned jobs for two weeks of development.
+* Took a selfie!
+
+<img 
+name="meeting12_selfie"
+src="https://user-images.githubusercontent.com/17977547/31101026-98129ed8-a7d4-11e7-99b5-3815f9d3b14e.JPG"
+height=320>
+
 
 # Actions
 | Who        | What           | (until) When  |
