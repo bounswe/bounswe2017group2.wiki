@@ -42,6 +42,7 @@
 * [Meeting \# 9](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-9-(4-May-2017))
 * [Meeting \# 10](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-10-(25-September-2017))
 * [Meeting \# 11](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-11-(28-Sep-2017))
+* [Meeting \# 12](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-12-(2-Oct-2017))
 
 # Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group2/wiki/API-Research)
