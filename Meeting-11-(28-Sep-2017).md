@@ -15,6 +15,10 @@ Time: 13:00 - 14:00
 * Pınar Baki
 * Alpertunga Ertin
 * Burak Sofu
+# To-do
+* Decide on who is going to work in which team.
+* Decide on the technologies we are going to use.
+
 # Agenda
 ## Sections
 **Android:** Elif, Pınar, Furkan, Oğuzhan
