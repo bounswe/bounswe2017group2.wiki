@@ -16,6 +16,10 @@ Time: 18:00-19:30
 - Burak Sofu
 - Furkan Şenharputlu
 
+# To-do
+- Talk about the revisions.
+- Prepare questions to ask to our customer.
+
 # Agenda 
 - Discussed our requirements document and decided to revise it.
 - Prepared questions for our customer.
