@@ -16,4 +16,15 @@ Time: 17:00 - 19:00
 * Alpertunga Ertin
 * Burak Sofu
 
+# To-do
+- Talk about beginning the development process.
+- Planning on next steps for android and back-end development.
+- Going over Haluk's commit of basic back-end server.
+
+# Agenda 
+- Started on android development and back-end server development.
+- Discussed about how to more effectively use git.
+- Worked and fixed bugs on Haluk's code.
+
+
 
