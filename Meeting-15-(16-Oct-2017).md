@@ -30,7 +30,7 @@ Time: 17:00 - 19:00
 | Who        | What           | (until) When  |
 |:-------------:|:-------------:|:-----------------:|
 | Haluk Alper, Kemal Berk, Enes, Oguzhan | User model implementation in DB | 26 Oct 2017 - 22:00|
-| Enes, Oguzhan | Deploy Database in Amazon | 26 Oct 2017 - 22:00|
+| Enes, Oguzhan | Deploy DB in Amazon | 26 Oct 2017 - 22:00|
 | Elif, Furkan | Registration/Signin Page Android | 26 Oct 2017 - 22:00|
 | Burak, Alper Tunga, Ozan | Registration/Signin Page Web | 26 Oct 2017 - 22:00|
 
