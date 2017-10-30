@@ -15,6 +15,9 @@ Time: 17:00 - 19:00
 * Halil Ozan Akgül
 * Alpertunga Ertin
 * Burak Sofu
+* Kemal Berk Kocabağlı
+
+![Meeting 14](https://pasteboard.co/GRkEdTt.jpg)
 
 # To-do
 - Talk about beginning the development process.
