@@ -1,11 +1,12 @@
 # Shortcuts to the Endpoints:
-* [Sign Up](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
-* [Login](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
-* [Get All Users](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
-* [Get User](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
-* [Get All Concerts](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
-* [Get Concert](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
-* [Comment to A Concert](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Sign Up](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#sign-up)
+* [Login](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#login)
+* [Get All Users](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#get-all-users)
+* [Get User](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#get-user)
+* [Create Concert](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#create-concert)
+* [Get All Concerts](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#get-all-concerts)
+* [Get Concert](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#get-concert)
+* [Comment to A Concert](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#comment-to-a-concert)
 
 # User Related End Points
 ## Sign Up
