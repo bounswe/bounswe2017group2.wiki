@@ -1,4 +1,4 @@
-#User Related End Points
+# User Related End Points
 ## Sign Up
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/API%20screenshots/SignUp.JPG)
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/API%20screenshots/SignUp2.JPG)
