@@ -26,7 +26,7 @@ Our team will work in this repository for CMPE352, Fundamentals of Software Engi
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group2/wiki/Use-Case-Scenarios)
 * [Class Diagram](https://github.com/bounswe/bounswe2017group2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group2/wiki/Sequence-Diagrams)
-
+* [API Documentation](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation)
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group2/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2017group2/wiki/Project-Plan)
