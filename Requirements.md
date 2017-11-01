@@ -84,9 +84,10 @@
 - **3.** Security
    - **3.1** Database system shall be protected from unauthorized access.
    - **3.2** To prevent DoS attacks, a Captcha shall be asked upon sign-up.
-   - **3.3** User account email shall be unique and valid.
-   - **3.4** If the user signs up using another social media account, the system shall check for validity.
-   - **3.5** Personal info shall be kept private for each user.
+   - **3.3** User account email shall be unique.
+   - **3.4** User account email shall be valid.
+   - **3.5** If the user signs up using another social media account, the system shall check for validity.
+   - **3.6** Personal info shall be kept private for each user.
 - **4.** Portability
   - **4.1** The system shall have both Android and Web versions.	
      - **4.1.1** Android version shall be available to versions 4.4 (KitKat) and higher.
