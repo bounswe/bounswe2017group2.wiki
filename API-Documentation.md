@@ -56,4 +56,4 @@
 And the result of the commenting can be seen in this concerts view.
 
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/API%20screenshots/Comment3.JPG)
-### [Go Back](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#shortcuts-to-the-endpoints)# 
+### [Go Back](https://github.com/bounswe/bounswe2017group2/wiki/API-Documentation#shortcuts-to-the-endpoints)
