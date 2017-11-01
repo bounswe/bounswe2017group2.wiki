@@ -31,13 +31,15 @@
        - **1.1.4** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
        - **1.1.5** Users shall see and interact with concert pages.
           - **1.1.5.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, rating and comments.
-          - **1.1.5.2** Users shall be able to create tags about genres, artist’s country of origin, etc. and add them to the concert page.
-          - **1.1.5.3** Users shall be able to rate a concert and comment on it.
-             - **1.1.5.3.1** Users shall be able to upvote/downvote comments.
-       - **1.1.6** Users should be able to report other users and false information (fake concert pages, fake tags, etc.)
-       - **1.1.7** Users shall be able to make suggestions to concert pages.
-          - **1.1.7.1** Users shall be able to suggest merges if two concert pages are for the same concert. Suggestions should be made by reporting the page or upvoting a suggestion. 
-          - **1.1.7.2** Users shall be able to confirm or deny every information (artist name, concert date, venue, etc.) on the concert page. 
+          - **1.1.5.2** Users shall be able add semantic tags about genres, artist’s country of origin, etc. by entering text and then choosing from the presented options retrieved from a 3rd party semantic tag repository such as Wikidata.
+          - **1.1.5.3** Users shall be able to rate a concert.
+          - **1.1.5.4** Users shall be able to comment on a concert.
+             - **1.1.5.4.1** Users shall be able to upvote/downvote comments.
+       - **1.1.6** Users should be able to report other users.
+       - **1.1.7** Users should be able to report false information (fake concert pages, fake tags, etc.).
+       - **1.1.8** Users shall be able to make suggestions to concert pages.
+          - **1.1.8.1** Users shall be able to suggest merges if two concert pages are for the same concert. Suggestions should be made by reporting the page or upvoting a suggestion. 
+          - **1.1.8.2** Users shall be able to confirm or deny every information (artist name, concert date, venue, etc.) on the concert page. 
 
     - **1.2** Non-Registered Users
        - **1.2.1** Non-registered users should be able to sign-up anytime.
@@ -46,8 +48,11 @@
           - **1.2.2.1** In the concert pages, non-registered users shall be able to see the artist, venue, concert date, tags, rating and comments.
           - **1.2.2.2** In user profiles, non-registered users shall only be able to view the name of the user. 
           - **1.2.2.3** Non-registered users shall not be able to interact with the concert pages or user profiles.
-             - **1.2.2.3.1** Non-registered users shall not comment on or rate concerts, or mark a concert as Attended or Will attend. They shall not upvote/downvote comments. 
-             - **1.2.2.3.2** Non-registered users shall not follow registered users.
+             - **1.2.2.3.1** Non-registered users shall not rate concerts.
+             - **1.2.2.3.2** Non-registered users shall not mark a concert as Attended or Will attend.
+             - **1.2.2.3.3** Non-registered users shall not comment on concerts.
+                  - **1.2.2.3.3.1** Non-registered users shall not upvote/downvote comments. 
+             - **1.2.2.3.4** Non-registered users shall not follow registered users.
        - **1.2.3** Non-registered users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
 
 - **2.** System Requirements
