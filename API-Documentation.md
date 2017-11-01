@@ -1,3 +1,12 @@
+# Shortcuts to the Endpoints:
+* [Sign Up](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Login](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Get All Users](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Get User](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Get All Concerts](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Get Concert](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+* [Comment to A Concert](https://github.com/bounswe/bounswe2017group2/wiki/Requirements)
+
 # User Related End Points
 ## Sign Up
 ![](https://github.com/bounswe/bounswe2017group2/blob/master/API%20screenshots/SignUp.JPG)
