@@ -2,7 +2,7 @@
 
 Location: BM Lounge, Boğaziçi University North Campus
 
-Date: 5 Nov 2017
+Date: 6 Nov 2017
 
 Time: 17:30 - 18.15
 
