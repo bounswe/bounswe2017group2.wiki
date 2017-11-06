@@ -28,7 +28,7 @@ Time: 17:30 - 18.15
 - Discussed the first milestone report, things we should do better.
 - Set definite goals for each team and re-assign tasks between team members.
 - We chose November 16 as our intermediate milestone date.
-- We determined new set of questions to be asked to our customer.
+- We determined new set of questions to ask our customer.
 
 # Intermediate Milestone Goals
 - Front-end team should switch their previously assigned pages to React, in addition to missing 'logout' and 'concertCreation' pages.
@@ -38,6 +38,10 @@ Time: 17:30 - 18.15
 - We should be able to add images to concert pages or profile pages.
 - Registered user profile page for both front-end and Android
 - Detailed concert rating for both front-end and Android
-- Optional tasks: Change password, Edit profile page, Delete account and connect with Spotify option.
+- Optional tasks: 
+     - Change password
+     - Edit profile page
+     - Delete account
+     - Connect with Spotify.
 
 
