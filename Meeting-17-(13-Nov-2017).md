@@ -19,6 +19,8 @@ Time: 17:30 - 19:00
 * Furkan Şenharputlu
 * Haluk Alper Karaevli
 
+![](https://user-images.githubusercontent.com/21038896/32915940-93d7cae4-cb2b-11e7-826e-e61ab67c6717.jpeg)
+
 # To-do
 - Divide the goals of the unofficial milestone to each group and developer in those groups,
 - Create an integration with slack and github,
