@@ -81,6 +81,7 @@
    - **1.3** The language of the application shall be in English since it is the most widely used language in the world.
 - **2.** Third Party Integration
    - **2.1** Google Maps API shall be used for location finding.
+   - **2.2** Spotify API shall be used for connecting Users to their Spotify account and giving them recommendations.
 - **3.** Security
    - **3.1** Database system shall be protected from unauthorized access.
    - **3.2** To prevent DoS attacks, a Captcha shall be asked upon sign-up.
