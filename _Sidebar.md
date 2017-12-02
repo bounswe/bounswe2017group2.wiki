@@ -30,6 +30,7 @@
 
 # Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group2/blob/master/Plan/CMPE451_ms1_report.pdf)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2017group2/blob/master/Plan/CMPE451_ms2_report.pdf)
 
 # Meetings
 * [Meeting \# 1](https://github.com/bounswe/bounswe2017group2/wiki/Meeting-1-(9-Feb-2017))
