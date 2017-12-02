@@ -1,6 +1,6 @@
 Welcome to the bounswe2017group2 wiki!
 
-Our team will work in this repository for CMPE352, Fundamentals of Software Engineering course at Bogazici University.
+Our team will work in this repository for CMPE352 and CMPE451, Fundamentals of Software Engineering course at Bogazici University.
 
 # Bogazici University SWE 2017 - Group 2
 
