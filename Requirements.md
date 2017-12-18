@@ -26,27 +26,27 @@
              - **1.1.2.1.2** Users shall be able to edit their profiles whenever they want to.
           - **1.1.2.2** In each profile page, each user shall be able to see his concert history, following/followers, liked artists and liked genres.
              - **1.1.2.2.1** Users shall be able to see the concerts they will attend to and the concerts they have attended in the concert history.
-       - **1.1.3** Registered users shall be able to follow other users.
-          - **1.1.3.1** Users shall get notifications when a user they follow goes to a concert.
-       - **1.1.4** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
-       - **1.1.5** Users shall be able to create concerts by providing required information.
-       - **1.1.6** Users shall see and interact with concert pages.
-          - **1.1.6.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, ratings, minimum and maximum ticket prices and comments.
-          - **1.1.6.2** Users shall be able add semantic tags about genres, artist’s country of origin, etc. by entering text and then choosing from the presented options retrieved from a 3rd party semantic tag repository such as Wikidata.
-          - **1.1.6.3** Users shall be able to rate a concert.
-          - **1.1.6.4** Users shall be able to comment on a concert.
-             - **1.1.6.4.1** Users shall be able to upvote/downvote comments.
-          - **1.1.6.5** Users should be able to report false information on concert pages (fake concert pages, fake tags, etc.) and make suggestions for correction.
-             - **1.1.6.5.1** Suggestions should be made by reporting the page.
-                - **1.1.6.5.1.1** Users should be able to report the whole concert page if they think it is a fake concert.
-                - **1.1.6.5.1.2** Users should be able to report each information (artist,date,venue...) on the concert page separately.
-             - **1.1.6.5.2** Users should be able to upvote a report.
-          - **1.1.6.6** Users shall be able to suggest merges if two concert pages are for the same concert.
-       - **1.1.7** Users should be able to report other users.
+       - **1.1.3** Registered users shall be able to connect their accounts with a Spotify account.
+       - **1.1.4** Registered users shall be able to follow other users.
+          - **1.1.4.1** Users shall get notifications when a user they follow goes to a concert.
+       - **1.1.5** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
+       - **1.1.6** Users shall be able to create concerts by providing required information.
+       - **1.1.7** Users shall see and interact with concert pages.
+          - **1.1.7.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, ratings, minimum and maximum ticket prices and comments.
+          - **1.1.7.2** Users shall be able add semantic tags about genres, artist’s country of origin, etc. by entering text and then choosing from the presented options retrieved from a 3rd party semantic tag repository such as Wikidata.
+          - **1.1.7.3** Users shall be able to rate a concert.
+          - **1.1.7.4** Users shall be able to comment on a concert.
+             - **1.1.7.4.1** Users shall be able to upvote/downvote comments.
+          - **1.1.7.5** Users should be able to report false information on concert pages (fake concert pages, fake tags, etc.) and make suggestions for correction.
+             - **1.1.7.5.1** Suggestions should be made by reporting the page.
+                - **1.1.7.5.1.1** Users should be able to report the whole concert page if they think it is a fake concert.
+                - **1.1.7.5.1.2** Users should be able to report each information (artist,date,venue...) on the concert page separately.
+             - **1.1.7.5.2** Users should be able to upvote a report.
+          - **1.1.7.6** Users shall be able to suggest merges if two concert pages are for the same concert.
+       - **1.1.8** Users should be able to report other users.
 
     - **1.2** Non-Registered Users
-       - **1.2.1** Non-registered users should be able to sign-up anytime.
-          - **1.2.1.1** Users shall be able to use their Facebook account to sign up. 
+       - **1.2.1** Non-registered users shall be able to sign-up anytime.
        - **1.2.2** Non-registered users shall only be able to view concert pages and user profiles.
           - **1.2.2.1** In the concert pages, non-registered users shall be able to see the artist, venue, concert date, tags, rating and comments.
           - **1.2.2.2** In user profiles, non-registered users shall only be able to view the name of the user. 
