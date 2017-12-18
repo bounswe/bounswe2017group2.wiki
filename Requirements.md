@@ -21,7 +21,7 @@
           - **1.1.1.2** Registered users shall stay signed-in until they logout.
           - **1.1.1.3** Users shall be able to use their Facebook account to sign up. 
        - **1.1.2** Registered users shall have a personal profile page.
-          - **1.1.2.1** In each profile page, each user shall have a name, profile picture, age, gender and location.
+          - **1.1.2.1** In each profile page, each user shall have a name, profile picture, birth date and location.
              - **1.1.2.1.1** Users shall enter these pieces of information when signing up. 
              - **1.1.2.1.2** Users shall be able to edit their profiles whenever they want to.
           - **1.1.2.2** In each profile page, each user shall be able to see his concert history, following/followers, liked artists and liked genres.
@@ -30,7 +30,7 @@
           - **1.1.3.1** Users shall get notifications when a user they follow goes to a concert.
        - **1.1.4** Users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
        - **1.1.5** Users shall see and interact with concert pages.
-          - **1.1.5.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, rating and comments.
+          - **1.1.5.1** In the concert page, users shall be able to see the artist, venue, concert date, tags, ratings, minimum and maximum ticket prices and comments.
           - **1.1.5.2** Users shall be able add semantic tags about genres, artist’s country of origin, etc. by entering text and then choosing from the presented options retrieved from a 3rd party semantic tag repository such as Wikidata.
           - **1.1.5.3** Users shall be able to rate a concert.
           - **1.1.5.4** Users shall be able to comment on a concert.
