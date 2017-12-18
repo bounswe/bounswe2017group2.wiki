@@ -56,6 +56,7 @@
              - **1.2.2.3.3** Non-registered users shall not comment on concerts.
                   - **1.2.2.3.3.1** Non-registered users shall not upvote/downvote comments. 
              - **1.2.2.3.4** Non-registered users shall not follow registered users.
+             - **1.2.2.3.5** Non-registered users shall not report concert pages.
        - **1.2.3** Non-registered users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
 
 - **2.** System Requirements
