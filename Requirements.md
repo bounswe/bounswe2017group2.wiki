@@ -35,11 +35,13 @@
           - **1.1.5.3** Users shall be able to rate a concert.
           - **1.1.5.4** Users shall be able to comment on a concert.
              - **1.1.5.4.1** Users shall be able to upvote/downvote comments.
+          - **1.1.5.5** Users should be able to report false information on concert pages (fake concert pages, fake tags, etc.) and make suggestions for correction.
+             - **1.1.5.5.1** Suggestions should be made by reporting the page.
+                - **1.1.5.5.1.1** Users should be able to report the whole concert page if they think it is a fake concert.
+                - **1.1.5.5.1.2** Users should be able to report each information (artist,date,venue...) on the concert page separately.
+             - **1.1.5.5.2** Users should be able to upvote a report.
+          - **1.1.5.6** Users shall be able to suggest merges if two concert pages are for the same concert.
        - **1.1.6** Users should be able to report other users.
-       - **1.1.7** Users should be able to report false information (fake concert pages, fake tags, etc.).
-       - **1.1.8** Users shall be able to make suggestions to concert pages.
-          - **1.1.8.1** Users shall be able to suggest merges if two concert pages are for the same concert. Suggestions should be made by reporting the page or upvoting a suggestion. 
-          - **1.1.8.2** Users shall be able to confirm or deny every information (artist name, concert date, venue, etc.) on the concert page. 
 
     - **1.2** Non-Registered Users
        - **1.2.1** Non-registered users should be able to sign-up anytime.
