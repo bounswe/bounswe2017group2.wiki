@@ -69,7 +69,7 @@
       - **2.2.2** System should decide on the sorting order of comments based on the upvotes/downvotes.   
       - **2.2.3** System shall merge concert pages if the dates and artists of two concerts are the same. It can also merge concert pages based on suggestions provided by users.
          - **2.2.3.1** If 10 users suggest that two concert pages are for the same concert, the system should merge them.
-      - **2.2.4** Each separate information in a concert page should have an option to either confirm or deny (with the user entering a suggestion). If enough denies are collected, the system shall automatically change that information.
+      - **2.2.4** Each separate information in a concert page shall have a Report option (where the user enters a suggestion). If enough votes are collected, the system shall automatically change that information with the suggestion.
    - **2.3** False Information/Inappropriate Behaviour
       - **2.3.1** System should remove inappropriate comments, fake concert pages, etc. based on user feedback.
       - **2.3.2** System should close reported accounts based on user feedback.   
