@@ -17,10 +17,10 @@
 * [Haluk Alper Karaevli](https://github.com/bounswe/bounswe2017group2/wiki/Haluk-Alper-Karaevli)
 * [Furkan Şenharputlu](https://github.com/bounswe/bounswe2017group2/wiki/Furkan-Şenharputlu)
 * [Oğuzhan Göller](https://github.com/bounswe/bounswe2017group2/wiki/Oguzhan-Goller)
-* [Burak Sofu]
-* [Halil Ozan Akgun]
-* [Pinar Baki]
-* [Alpertunga Ertin]
+* Burak Sofu
+* Halil Ozan Akgun
+* Pinar Baki
+* Alpertunga Ertin
 
 # Customers
 - Suzan Uskudarli  
