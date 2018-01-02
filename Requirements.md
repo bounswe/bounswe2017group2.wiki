@@ -20,10 +20,9 @@
           - **1.1.1.1** Registered users shall sign-in using their sign-up information. 
           - **1.1.1.2** Registered users shall stay signed-in until they logout.
        - **1.1.2** Registered users shall have a personal profile page.
-          - **1.1.2.1** In each profile page, each user shall have a name, profile picture, birth date, and location.
-             - **1.1.2.1.1** Users shall enter these pieces of information when signing up. 
-             - **1.1.2.1.2** Users shall be able to edit their profiles whenever they want to.
-          - **1.1.2.2** In each profile page, each user shall be able to see his concert history, following/followers, liked artists and liked genres.
+          - **1.1.2.1** In each profile page, each user shall have a name, profile picture and birth date.
+             - **1.1.2.1.1** Users shall enter these pieces of information when signing up.
+          - **1.1.2.2** In each profile page, each user shall be able to see his concert history, following/followers.
              - **1.1.2.2.1** Users shall be able to see the concerts they will attend to and the concerts they have attended in the concert history.
        - **1.1.3** Registered users shall be able to connect their accounts with a Spotify account.
        - **1.1.4** Registered users shall be able to follow other users.
@@ -48,12 +47,11 @@
        - **1.2.1** Non-registered users shall be able to sign-up anytime.
        - **1.2.2** Non-registered users shall only be able to view concert pages and user profiles.
           - **1.2.2.1** In the concert pages, non-registered users shall be able to see the artist, venue, concert date, tags, rating, and comments.
-          - **1.2.2.2** In user profiles, non-registered users shall only be able to view the name of the user. 
-          - **1.2.2.3** Non-registered users shall not be able to interact with the concert pages or user profiles.
-             - **1.2.2.3.1** Non-registered users shall not rate concerts.
-             - **1.2.2.3.2** Non-registered users shall not mark a concert as Attended or Will attend.
-             - **1.2.2.3.3** Non-registered users shall not comment on concerts.
-                  - **1.2.2.3.3.1** Non-registered users shall not upvote/downvote comments. 
+          - **1.2.2.2** Non-registered users shall not be able to interact with the concert pages or user profiles.
+             - **1.2.2.2.1** Non-registered users shall not rate concerts.
+             - **1.2.2.2.2** Non-registered users shall not mark a concert as Attended or Will attend.
+             - **1.2.2.2.3** Non-registered users shall not comment on concerts.
+                  - **1.2.2.2.3.1** Non-registered users shall not upvote/downvote comments. 
              - **1.2.2.3.4** Non-registered users shall not follow registered users.
              - **1.2.2.3.5** Non-registered users shall not report concert pages.
        - **1.2.3** Non-registered users shall be able to search for concert pages based on one or more of the following: artist name, venue, date, tags and location (city/district).
@@ -66,11 +64,9 @@
    - **2.2** Concert Page
       - **2.2.1** System shall require information about the artist, venue and concert date during the creation of a concert page.
       - **2.2.2** System should decide on the sorting order of comments based on the upvotes/downvotes.   
-      - **2.2.3** System shall merge concert pages if the dates and artists of two concerts are the same. It can also merge concert pages based on suggestions provided by users.
-         - **2.2.3.1** If 10 users suggest that two concert pages are for the same concert, the system should merge them.
-      - **2.2.4** Each separate information in a concert page shall have a Report option (where the user enters a suggestion). If enough votes are collected, the system shall automatically change that information with the suggestion.
+      - **2.2.3** Each separate information in a concert page shall have a Report option (where the user enters a suggestion). If enough votes are collected, the system shall automatically change that information with the suggestion.
    - **2.3** False Information/Inappropriate Behaviour
-      - **2.3.1** System should remove inappropriate comments, fake concert pages, etc. based on user feedback.
+      - **2.3.1** System should remove fake concert pages and users based on user feedback.
       - **2.3.2** System should close reported accounts based on user feedback.   
    - **2.4** Recommendations 
       - **2.4.1** System shall send users recommendations according to their concert history, users they follow, liked artists/genres.
@@ -90,11 +86,10 @@
    - **2.3** Wikidata API shall be used for fetching semantic tags.
 - **3.** Security
    - **3.1** Database system shall be protected from unauthorized access.
-   - **3.2** To prevent DoS attacks, a Captcha shall be asked upon sign-up.
-   - **3.3** User account email shall be unique.
-   - **3.4** User account email shall be valid.
-   - **3.5** If the user signs up using another social media account, the system shall check for validity.
-   - **3.6** Personal info shall be kept private for each user.
+   - **3.2** User account email shall be unique.
+   - **3.3** User account email shall be valid.
+   - **3.4** If the user signs up using another social media account, the system shall check for validity.
+   - **3.5** Personal info shall be kept private for each user.
 - **4.** Portability
   - **4.1** The system shall have both Android and Web versions.	
      - **4.1.1** Android version shall be available to versions 4.4 (KitKat) and higher.
