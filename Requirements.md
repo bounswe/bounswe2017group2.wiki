@@ -75,6 +75,8 @@
    - **2.4** Recommendations 
       - **2.4.1** System shall send users recommendations according to their concert history, users they follow, liked artists/genres.
       - **2.4.2** System should use semantic tags to find concerts that may indirectly match a user’s musical interests.
+   - **2.5** Annotation
+      - **2.5.1** System shall allow users to annotate images or texts which will be used for further enhancements to the system.
 
 ## Non-Functional Requirements
 
