@@ -243,4 +243,48 @@ Postconditions:
 
 - The concert will be marked as attended/will attend by the user.
 
+## Use Case 11: Report Concert
+
+Actor: Registered user
+
+Goal: Create a Concert Report
+
+Preconditions:
+
+- User must be logged in.
+
+Steps:
+
+- User will go to the page of the concert he wants to report.
+- User will click the "Report Concert" button.
+- User will select an option for report type.
+- User will enter a suggestion.
+
+Postconditions:
+
+- A concert report will be created.
+
+## Use Case 12: Upvote Concert Report
+
+Actor: Registered user
+
+Goal: Upvote an existing Concert Report
+
+Preconditions:
+
+- User must be logged in.
+
+Steps:
+
+- User will go to the page of the concert which has the concert report.
+- User will click the "Report Concert" button.
+- User will click "Vote Up" for the concert report he wants to upvote.
+
+Postconditions:
+
+- User will be added to the upvoters of the concert report.
+
+
+
+
 
