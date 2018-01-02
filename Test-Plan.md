@@ -38,7 +38,7 @@
 
 **Designed by:** Elif Güler
 
-**Tested by:** Haluk Alper Karaevli
+**Tested by:**
 
 **Design date:** 08/05/2017
 
@@ -64,7 +64,7 @@
 
 **Designed by:** Kemal Berk Kocabagli
 
-**Tested by:** Furkan Şenharputlu
+**Tested by:**
 
 **Design date:** 05/05/2017
 
