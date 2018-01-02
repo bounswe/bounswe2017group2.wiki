@@ -23,8 +23,8 @@
 
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
-| TC_SIGNUP_V | Check user signup with valid data  | <ul><li>Go to sign-up page</li><li>Enter credentials</li><li>Click submit</li></ul> |  <ul><li>First Name: John</li><li>Last Name: Smith</li><li>email: jsmith@gmail.com</li><li>username: johnsmith</li><li>password = musicl0ve</li> | User shall be registered to the application | --- | --- |
-| TC_SIGNUP_I | Check user signup with invalid data  | <ul><li>Go to sign-up page</li><li>Enter credentials</li><li>Click submit</li></ul> | <ul><li>First Name: Jane</li><li>Last Name: Smith</li><li>email= aaaa</li><li>username: janesmith</li><li>password = musicl0ve</li> | User shall not be registered to the application | --- | --- |
+| TC_SIGNUP_V | Check user signup with valid data  | <ul><li>Go to sign-up page</li><li>Enter credentials</li><li>Click submit</li></ul> |  <ul><li>First Name: John</li><li>Last Name: Smith</li><li>email: jsmith@gmail.com</li><li>username: johnsmith</li><li>password: musicl0ve</li> | User shall be registered to the application | --- | --- |
+| TC_SIGNUP_I | Check user signup with invalid data  | <ul><li>Go to sign-up page</li><li>Enter credentials</li><li>Click submit</li></ul> | <ul><li>First Name: Jane</li><li>Last Name: Smith</li><li>email: aaaa</li><li>username: janesmith</li><li>password: musicl0ve</li> | User shall not be registered to the application | --- | --- |
 
 ## Test Case ID: TC_SIGNIN
 
@@ -49,8 +49,8 @@
 
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
-| TC_SIGNIN_V | Check user signin with valid data  | <ul><li>Go to sign-in page</li><li>Enter credentials</li><li>Click submit</li></ul> |  <ul><li>username: johnsmith</li><li>password = musicl0ve</li> | User shall be logged into the system | --- | --- |
-| TC_SIGNIN_I | Check user signin with invalid/wrong data  | <ul><li>Go to sign-in page</li><li>Enter credentials</li><li>Click submit</li></ul> | <ul><li>username: johnsmith</li><li>password = musicl0ver</li> | User shall not be able to reach their account  | --- | --- |
+| TC_SIGNIN_V | Check user signin with valid data  | <ul><li>Go to sign-in page</li><li>Enter credentials</li><li>Click submit</li></ul> |  <ul><li>username: johnsmith</li><li>password: musicl0ve</li> | User shall be logged into the system | --- | --- |
+| TC_SIGNIN_I | Check user signin with invalid/wrong data  | <ul><li>Go to sign-in page</li><li>Enter credentials</li><li>Click submit</li></ul> | <ul><li>username: johnsmith</li><li>password: musicl0ver</li> | User shall not be able to reach their account  | --- | --- |
 
 ## Test Case ID: TC_CREATE_CONCERT
 
@@ -75,7 +75,7 @@
 
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
-| TC_CREATE_CONCERT_V | Create concert with valid data  | <ul><li>Go to concert creation page</li><li>Enter required info</li><li>Click submit</li></ul> |  <ul><li>Concert name: The Search for Everything World Tour </li><li>Date= 11 May 2017 </li><li>Location =London, UK, O2 Arena </li> <li>Artist: John Mayer </li> <li>Price range: 100-300 TL</li> <li>Description: Don’t miss this unique John Mayer tour! </li> | A new concert page with the entered info shall be created in the system. | --- | --- |
+| TC_CREATE_CONCERT_V | Create concert with valid data  | <ul><li>Go to concert creation page</li><li>Enter required info</li><li>Click submit</li></ul> |  <ul><li>Concert name: The Search for Everything World Tour </li><li>Date: 11 May 2017 </li><li>Location: Zorlu Center </li> <li>Artist: John Mayer </li> <li>Price range: 100-300 TL</li> <li>Description: Don’t miss this unique John Mayer tour! </li> | A new concert page with the entered info shall be created in the system. | --- | --- |
 
 ## Test Case ID: TC_ATTEND_TO_CONCERT
 
@@ -126,7 +126,7 @@
 
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
-| TC_FOLLOW_USER | Follow a user  | <ul><li>Go to user's page</li><li>Click on follow button</li></ul> | <ul><li>A single click on follow button on user's page</li></ul> | <ul><li>User shall be added to the followed user's followed by list and followed user shall be added to the user's following list</li></ul> | --- | --- |
+| TC_FOLLOW_USER | Follow a user  | <ul><li>Go to user's page</li><li>Click on follow button</li></ul> | <ul><li>A single click on follow button on user's page</li></ul> | <ul><li>User shall be added to the followed user's follower by list and followed user shall be added to the user's following list</li></ul> | --- | --- |
 
 ## Test Case ID: TC_SEARCH_CONCERT
 
@@ -202,7 +202,7 @@
 
 | Case ID | Test Scenario | Steps of testing | Test input | Expected output | Actual output | Pass/Fail
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|
-| TC_ADD_COMMENT | Post a text that user writes about a concert he/she will attend or already attended. | <ul><li>Click on give a comment box.</li><li>Write a text which will be posted as a comment. </li><li>Click on post button.</li><li>See whether the new comment appears in the concerts comments or not.</li></ul> |  Comment text. For test case "Amazing concert!"| The new comment "Amazing concert!" shall appear in concert's comments.> | --- | --- |
+| TC_ADD_COMMENT | Post a text that user writes about a concert he/she will attend or already attended. | <ul><li>Click on give a comment box.</li><li>Write a text which will be posted as a comment. </li><li>Click on post button.</li><li>See whether the new comment appears in the concerts comments or not.</li></ul> |  Comment text. For test case "Amazing concert!"| The new comment "Amazing concert!" shall appear in concert's comments. | --- | --- |
 
 
 
