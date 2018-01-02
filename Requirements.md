@@ -37,8 +37,7 @@
              - **1.1.7.4.1** Users shall be able to upvote/downvote comments.
           - **1.1.7.5** Users should be able to report false information on concert pages (fake concert pages, fake tags, etc.) and make suggestions for correction.
              - **1.1.7.5.1** Suggestions should be made by reporting the page.
-                - **1.1.7.5.1.1** Users should be able to report the whole concert page if they think it is a fake concert.
-                - **1.1.7.5.1.2** Users should be able to report each information (artist, date, venue...) on the concert page separately.
+                - **1.1.7.5.1.1** Users should be able to report each information (artist, date, venue...) on the concert page separately.
              - **1.1.7.5.2** Users should be able to upvote a report.
           - **1.1.7.6** Users shall be able to suggest merges if two concert pages are for the same concert.
        - **1.1.8** Users should be able to report other users.
