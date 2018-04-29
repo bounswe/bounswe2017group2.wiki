@@ -1,7 +1,7 @@
 # About me
 Hi,I am Furkan Şenharputlu. I am from Konya.
 
-I live in Istanbul and I am a student in Bogazici University.
+I live in Istanbul and I am a student at Bogazici University.
 My department is Computer Engineering and this is my 4th year in the department.
 
 I am familiar with Java, Php, C/C++, Python, JavaScript, Android, Go etc.
