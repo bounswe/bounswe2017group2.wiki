@@ -1,13 +1,8 @@
 # About me
-Hi,I am Furkan Şenharputlu. I am from Konya.
 
-I live in Istanbul and I am a student at Bogazici University.
-My department is Computer Engineering and this is my 4th year in the department.
-
-I am familiar with Java, Php, C/C++, Python, JavaScript, Android, Go etc.
-
-In Android, I developed some applications which are available on Google Play now.
-I am also dealing with backend programming in some other projects. 
+Hi, I am Furkan Şenharputlu. I live in Konya, Turkey. I graduated from Computer Engineering at Bogazici University in 2018. Currently, I am working at Tyk Technologies as a Software Engineer.
 
 # Contact
-furkan_senharputlu@hotmail.com
+- furkan_senharputlu@hotmail.com
+- [LinkedIn](https://www.linkedin.com/in/furkansenharputlu/)
+- [GitHub](https://github.com/furkansenharputlu)
