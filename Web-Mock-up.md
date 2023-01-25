@@ -14,34 +14,34 @@ src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/3.%20un
 3) He tries to post a comment in the concert page but fails since he is not registered.
 <img 
 name="unregistered user comment page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/concert%20page%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/concert_page.jpeg">
 
 4) He signs up (and then automatically signs in and is taken to the main page).
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/6.%20unregistereduser_signupfillin%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/6.%20unregistereduser_signupfillin.jpeg">
 
 
 5) He goes to his profile page and fills in the details (liked artists, genres...), puts up a cool profile picture.
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/7.%20registereduser_profilepage%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/7.%20registereduser_profilepage.jpeg">
 
 6) He goes to the Recommendations and sees a list of concerts.
 <img 
 name="recommendation and notification"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/8.%20notifications_page%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/8.%20notifications_page.jpeg">
 
 
 7) He clicks on one of the concerts and then selects "Will Attend".
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/7.Will%20Attend%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/7.Will%20Attend.jpeg">
 
 8) He remembers his friend Josephine who suggested the app and goes to Search and types her name.
 <img 
 name="JOsephine searching"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/Josephine%20search%20page%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/Josephine%20search%20page.jpeg">
 
 9) He clicks on her profile and follows her.
 <img 
@@ -51,19 +51,19 @@ src="">
 10) He looks at Josephine's concert history and clicks on a Pink concert.
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/10.%20josephine_profilepage_filled%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/10.%20josephine_profilepage_filled.jpeg">
 
 11) He posts a comment in the concert page: "I was there too! Wish I knew this app back then."
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/11.%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/11.%20concert_page.jpeg">
 
 12) John goes to his profile page and creates a new concert.
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/11.%20registereduser_createconcert%20-%20Page%201.png">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/11.%20registereduser_createconcert.png">
 
 This is how John's profile looks like after his 1st month using the app:
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/9.%20registereduser_profilepagefilled%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/9.%20registereduser_profilepagefilled.jpeg">
