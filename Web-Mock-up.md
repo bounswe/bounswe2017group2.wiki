@@ -5,7 +5,7 @@ Meet John, a 21-year-old student who loves music and is playing the guitar himse
 1) John opens the Web application. He sees the main page for a non-registered user.
 <img 
 name="unregistered user main page"
-src="https://github.com/bounswe/bounswe2017group2/blob/master/Mockups/Web/1.%20unregistereduser_mainpage%20-%20Page%201.jpeg">
+src="https://github.com/bounswe/bounswe2017group2/raw/master/Mockups/Web/1.%20unregistereduser_mainpage.jpeg">
 
 2) He searches a Maroon 5 concert. He clicks on one of the concerts that come up after the search.
 <img 
